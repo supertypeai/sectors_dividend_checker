@@ -24,3 +24,18 @@ currency markers, missing rates, invalid previous dividends.
 
 Upserts insert new rows and update existing rows on their primary key. Historical scrape
 samples are in `records/`.
+
+## Split-adjusted amounts
+
+`dividend` is split-adjusted after the ex-date by the split checker. An existing row whose
+symbol has an applied `idx_stock_split` after the ex-date is updated without `dividend`.
+
+## Stale rows and catch-up
+
+- Rows are keyed by `(symbol, ex-date)`, so a cancelled or rescheduled dividend leaves its old
+  row. After the upsert, rows inside the scraped window that the source no longer lists are
+  deleted (logged as `[STALE]`). Nothing is deleted when a row failed to parse, when the
+  scrape did not reach the window start, or when more than `MAX_STALE_DELETES` rows qualify
+  (the run fails instead).
+- The daily run looks back 30 days; the Sunday run sets `LAST_N_DAY=400` to repair anything
+  missed or stale beyond that.
