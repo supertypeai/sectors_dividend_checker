@@ -3,6 +3,8 @@ name: Check and Update Dividend Weekly
 on:
   schedule:
     - cron: '0 18 * * *'
+    # Sundays: wide catch-up so a row missed or stale beyond the daily window is repaired
+    - cron: '0 17 * * 0'
 
   workflow_dispatch:
 
@@ -30,6 +32,7 @@ jobs:
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+          LAST_N_DAY: ${{ github.event.schedule == '0 17 * * 0' && '400' || '30' }}
         run: python dividend_checker.py
 
       - name: Pull changes

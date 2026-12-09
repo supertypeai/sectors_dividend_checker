@@ -3,6 +3,7 @@ from dotenv     import load_dotenv
 from supabase   import create_client, Client
 from datetime   import datetime, date
 
+import json
 import logging
 import math
 import pandas as pd
@@ -11,10 +12,14 @@ import re
 import time
 import os
 
-from yield_helper import compute_and_upsert_yields, sync_upcoming_dividends
+from yield_helper import compute_and_upsert_yields, fetch_all, index_by_symbol, split_factor, sync_upcoming_dividends
 
 
 load_dotenv()
+
+DEFAULT_LAST_N_DAY = 30
+MAX_STALE_DELETES = 3
+STALE_STATE_PATH = "state/stale_missing.json"
 
 
 # Setup Logging
@@ -192,7 +197,7 @@ def skip_tag(row: dict) -> str:
 
 
 class DividendChecker:
-    def __init__(self, supabase_client: Client, last_n_day: int = 30):
+    def __init__(self, supabase_client: Client, last_n_day: int = DEFAULT_LAST_N_DAY):
         """ 
         DividendChecker class to scrape dividend data from SahamIDX and manage it in a database.
 
@@ -206,6 +211,9 @@ class DividendChecker:
         self.end_date = pd.Timestamp.now("Asia/Bangkok").strftime("%Y-%m-%d")
         self.retrieved_records: list[dict] = []
         self.failed_records: list[dict] = []
+        self.covered_from = None
+        self.stale_state_path = STALE_STATE_PATH
+        self.stale_alert = None
         self._previous_dividends = {}
         self.allowed_symbols = [k['symbol'][:4] for k in
                                 self.supabase_client.from_("idx_company_profile").select("symbol").execute().data]
@@ -327,8 +335,9 @@ class DividendChecker:
             # keys in the upsert payload, which Postgres rejects outright.
             self.retrieved_records = []
             self.failed_records = []
+            self.covered_from = None
             try:
-                page = 1                      
+                page = 1                   
                 keep_scraping = True
 
                 while keep_scraping:
@@ -376,6 +385,7 @@ class DividendChecker:
                             
                             if ex_date < self.start_date:
                                 LOGGER.info(f"Stop condition met: Found Ex-Date {ex_date} which is older than start date {self.start_date}.")
+                                self.covered_from = self.start_date
                                 keep_scraping = False
                                 break
 
@@ -679,25 +689,142 @@ class DividendChecker:
             )
         return collapsed
 
+    def fetch_window_rows(self, columns: str, start: str, end: str) -> list[dict]:
+        rows, offset = [], 0
+        while True:
+            page = (
+                self.supabase_client.from_("idx_dividend").select(columns)
+                .gte("date", start).lte("date", end)
+                .order("symbol").order("date")
+                .range(offset, offset + 999).execute().data
+            ) or []
+            rows += page
+            if len(page) < 1000:
+                return rows
+            offset += 1000
+
     def upsert_to_db(self):
         """
         Upserts the retrieved dividend records to the database.
+
+        `dividend` is split-adjusted by the split checker after the ex-date, so a
+        row whose symbol split afterwards keeps its stored `dividend`; only the
+        announcement fields are refreshed on it. A new row for such a symbol is
+        inserted already adjusted.
         """
         if not self.retrieved_records:
             LOGGER.warning("No records to upsert to database. All data is up to date")
             return
 
         records = self.dedupe_records(self.retrieved_records, ("symbol", "date"))
+        dates = [record["date"] for record in records]
+        existing = {
+            (row["symbol"], row["date"])
+            for row in self.fetch_window_rows("symbol,date", min(dates), max(dates))
+        }
+        splits = index_by_symbol([
+            split for split in fetch_all(
+                self.supabase_client, "idx_stock_split", "symbol,date,split_ratio,applied_on"
+            ) if split["applied_on"]
+        ])
+
+        to_upsert, to_update = [], []
+        for record in records:
+            factor = split_factor(record, splits, log=LOGGER.info)
+            if factor == 1.0:
+                to_upsert.append(record)
+            elif (record["symbol"], record["date"]) in existing:
+                to_update.append(record)
+            else:
+                to_upsert.append({**record, "dividend": round(record["dividend_original"] * factor, 10)})
 
         try:
-            self.supabase_client.table("idx_dividend").upsert(
-                records, on_conflict="symbol,date"
-            ).execute()
+            if to_upsert:
+                self.supabase_client.table("idx_dividend").upsert(
+                    to_upsert, on_conflict="symbol,date"
+                ).execute()
+            for record in to_update:
+                fields = {k: v for k, v in record.items() if k not in ("symbol", "date", "dividend")}
+                (self.supabase_client.table("idx_dividend").update(fields)
+                 .eq("symbol", record["symbol"]).eq("date", record["date"]).execute())
             LOGGER.info(
-                f"Successfully upserted {len(records)} data to database"
+                f"Successfully upserted {len(to_upsert)} data to database, "
+                f"updated {len(to_update)} split-adjusted rows without touching dividend"
             )
         except Exception as error:
             raise Exception(f"Error upserting to database: {error}")
+
+    def find_stale_rows(self) -> list[dict] | None:
+        """idx_dividend rows inside the scraped window that the source no longer lists.
+
+        Rows are keyed by (symbol, ex-date), so a cancelled or rescheduled dividend
+        leaves its old row behind. Returns None (no verdict) when the scrape was
+        partial or a row could not be parsed, because its key is then unknown.
+        """
+        if self.covered_from is None or any(
+            not failure.get("symbol") for failure in self.failed_records
+        ):
+            return None
+        unparsed = {failure["symbol"] for failure in self.failed_records}
+        listed = {(record["symbol"], record["date"]) for record in self.retrieved_records}
+        return [
+            row for row in self.fetch_window_rows("*", self.covered_from, self.end_date)
+            if row["symbol"][:4] in self.allowed_symbols
+            and row["symbol"] not in unparsed
+            and (row["symbol"], row["date"]) not in listed
+        ]
+
+    def load_stale_state(self) -> dict:
+        try:
+            with open(self.stale_state_path) as file:
+                return json.load(file)
+        except FileNotFoundError:
+            return {}
+
+    def delete_stale_rows(self, today: str | None = None):
+        """Delete rows that were already missing from the source on an earlier day.
+
+        `stale_state_path` maps "symbol|date" to the day the row was first seen
+        missing; the workflow commits it. A row that is no longer missing is
+        dropped from it; entries older than this run's coverage are kept as is.
+        A first sighting on the same day never counts. When more than MAX_STALE_DELETES rows are confirmed nothing is
+        deleted and `stale_alert` is set for raise_for_stale_alert at the end.
+        """
+        stale = self.find_stale_rows()
+        if stale is None:
+            return
+        today = today or date.today().isoformat()
+        state = self.load_stale_state()
+        missing = {f"{row['symbol']}|{row['date']}": row for row in stale}
+        confirmed = [row for key, row in missing.items() if state.get(key, today) < today]
+
+        new_state = {
+            key: first_seen for key, first_seen in state.items()
+            if key.split("|")[1] < self.covered_from
+        }
+        new_state.update({key: state.get(key, today) for key in missing})
+
+        if len(confirmed) > MAX_STALE_DELETES:
+            self.stale_alert = (
+                f"{len(confirmed)} idx_dividend rows were missing from the source on "
+                f"two runs (limit {MAX_STALE_DELETES}); none deleted: "
+                f"{[(row['symbol'], row['date']) for row in confirmed]}"
+            )
+            LOGGER.error(f"[STALE] {self.stale_alert}")
+        else:
+            for row in confirmed:
+                LOGGER.warning(f"[STALE] deleting {row}")
+                (self.supabase_client.table("idx_dividend").delete()
+                 .eq("symbol", row["symbol"]).eq("date", row["date"]).execute())
+                del new_state[f"{row['symbol']}|{row['date']}"]
+
+        os.makedirs(os.path.dirname(self.stale_state_path) or ".", exist_ok=True)
+        with open(self.stale_state_path, "w") as file:
+            json.dump(new_state, file, indent=1, sort_keys=True)
+
+    def raise_for_stale_alert(self):
+        if self.stale_alert:
+            raise RuntimeError(self.stale_alert)
 
 
 if __name__ == "__main__":
@@ -707,7 +834,9 @@ if __name__ == "__main__":
     url, key = os.getenv("SUPABASE_URL"), os.getenv("SUPABASE_KEY")
     supabase_client = create_client(url, key)
 
-    stock_split_checker = DividendChecker(supabase_client)
+    stock_split_checker = DividendChecker(
+        supabase_client, last_n_day=int(os.getenv("LAST_N_DAY", DEFAULT_LAST_N_DAY))
+    )
     stock_split_checker.get_dividend_records(include_payment_date=True)
 
     # Run the dividend check and fill missing data
@@ -715,6 +844,7 @@ if __name__ == "__main__":
 
     # Upsert DB
     stock_split_checker.upsert_to_db()
+    stock_split_checker.delete_stale_rows()
 
     # idx_dividend is the source of truth once an ex-date passes
     sync_upcoming_dividends(supabase_client, log=LOGGER.info)
@@ -724,4 +854,5 @@ if __name__ == "__main__":
     LOGGER.info(f"update {date.today()} dividend data")
 
     stock_split_checker.raise_for_failed_records()
-  
+    stock_split_checker.raise_for_stale_alert()
+
