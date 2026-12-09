@@ -28,14 +28,17 @@ samples are in `records/`.
 ## Split-adjusted amounts
 
 `dividend` is split-adjusted after the ex-date by the split checker. An existing row whose
-symbol has an applied `idx_stock_split` after the ex-date is updated without `dividend`.
+symbol has an applied `idx_stock_split` after the ex-date is updated without `dividend`. A new
+row for such a symbol is inserted with `dividend = dividend_original / cumulative split ratio`.
 
 ## Stale rows and catch-up
 
 - Rows are keyed by `(symbol, ex-date)`, so a cancelled or rescheduled dividend leaves its old
   row. After the upsert, rows inside the scraped window that the source no longer lists are
-  deleted (logged as `[STALE]`). Nothing is deleted when a row failed to parse, when the
-  scrape did not reach the window start, or when more than `MAX_STALE_DELETES` rows qualify
-  (the run fails instead).
+  recorded in `state/stale_missing.json` (symbol|ex-date -> first day seen missing; the workflow
+  commits it). A row is deleted (logged as `[STALE]`) only when it is still missing on a later
+  day. Nothing is deleted when a row failed to parse or the scrape did not reach the window
+  start. If more than `MAX_STALE_DELETES` (3) rows are confirmed, none is deleted and the run
+  fails at the very end, after the yield and upcoming-dividend steps.
 - The daily run looks back 30 days; the Sunday run sets `LAST_N_DAY=400` to repair anything
   missed or stale beyond that.

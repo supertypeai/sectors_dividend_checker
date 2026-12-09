@@ -6,6 +6,7 @@ update and delete. If the pipeline ever tries to write through a path other than
 upsert, these tests fail loudly instead of touching the live DB.
 """
 
+import json
 import os
 import pathlib
 import sys
@@ -302,6 +303,27 @@ def test_upsert_never_overwrites_dividend_of_split_symbol():
     assert "dividend" not in update["data"] and update["data"]["dividend_original"] == 50
 
 
+def test_new_row_of_split_symbol_is_inserted_split_adjusted():
+    checker = make_checker()
+    _FAKE.select_data["idx_stock_split"] = [
+        {"symbol": "ABCD.JK", "date": "2026-12-01", "split_ratio": 20, "applied_on": "2026-12-02"},
+        {"symbol": "ABCD.JK", "date": "2026-12-10", "split_ratio": 2, "applied_on": "2026-12-11"},
+        {"symbol": "ABCD.JK", "date": "2027-01-01", "split_ratio": 5, "applied_on": None},
+    ]
+    checker.retrieved_records = [
+        {"symbol": "ABCD.JK", "date": "2026-11-20", "dividend": 400, "dividend_original": 400},
+        {"symbol": "ABCD.JK", "date": "2026-12-05", "dividend": 8, "dividend_original": 8},
+    ]
+
+    checker.upsert_to_db()
+
+    rows = {row["date"]: row for row in _FAKE.upserts[0]["data"]}
+    assert rows["2026-11-20"]["dividend"] == pytest.approx(10.0)
+    assert rows["2026-11-20"]["dividend_original"] == 400
+    assert rows["2026-12-05"]["dividend"] == pytest.approx(4.0)
+    assert _FAKE.updates == []
+
+
 def test_upsert_updates_dividend_of_unsplit_existing_row():
     checker = make_checker()
     _FAKE.select_data["idx_dividend"] = [{"symbol": "ABCD.JK", "date": "2026-11-15"}]
@@ -315,24 +337,83 @@ def test_upsert_updates_dividend_of_unsplit_existing_row():
 
 
 # ------------------------------------------------------------------ stale rows
-def stale_checker(db_rows, scraped_dates, covered_from="2026-11-01"):
+def stale_checker(db_rows, scraped_dates, covered_from="2026-11-01", state=None, tmp_path=None):
     checker = make_checker()
     _FAKE.allow_row_writes = True
     _FAKE.select_data["idx_dividend"] = db_rows
     checker.covered_from = covered_from
     checker.retrieved_records = [{"symbol": "ABCD.JK", "date": d} for d in scraped_dates]
+    checker.stale_state_path = str(STATE_DIR / f"state{len(list(STATE_DIR.iterdir()))}.json")
+    if state is not None:
+        pathlib.Path(checker.stale_state_path).write_text(json.dumps(state))
     return checker
 
 
-def test_rescheduled_row_not_on_source_is_deleted():
-    checker = stale_checker(
-        [{"symbol": "ABCD.JK", "date": "2026-11-10"}, {"symbol": "ABCD.JK", "date": "2026-11-20"}],
-        ["2026-11-20"],
-    )
+@pytest.fixture(autouse=True)
+def state_dir(tmp_path, monkeypatch):
+    global STATE_DIR
+    STATE_DIR = tmp_path
 
-    checker.delete_stale_rows()
 
-    assert [d["where"] for d in _FAKE.deletes] == [{"symbol": "ABCD.JK", "date": "2026-11-10"}]
+def run_twice(checker, rows):
+    """Two consecutive daily runs against the same state file."""
+    checker.delete_stale_rows(today="2026-11-25")
+    first = list(_FAKE.deletes)
+    _FAKE.deletes.clear()
+    second_run = stale_checker(rows, [r["date"] for r in checker.retrieved_records])
+    second_run.stale_state_path = checker.stale_state_path
+    second_run.delete_stale_rows(today="2026-11-26")
+    return first, list(_FAKE.deletes), second_run
+
+
+def test_row_missing_on_two_runs_is_deleted_only_on_the_second():
+    rows = [{"symbol": "ABCD.JK", "date": "2026-11-10"}, {"symbol": "ABCD.JK", "date": "2026-11-20"}]
+    checker = stale_checker(rows, ["2026-11-20"])
+
+    first, second, checker2 = run_twice(checker, rows)
+
+    assert first == []
+    assert [d["where"] for d in second] == [{"symbol": "ABCD.JK", "date": "2026-11-10"}]
+    assert json.loads(pathlib.Path(checker.stale_state_path).read_text()) == {}
+
+
+def test_row_back_on_the_source_resets_its_state():
+    rows = [{"symbol": "ABCD.JK", "date": "2026-11-10"}]
+    checker = stale_checker(rows, [])
+    checker.delete_stale_rows(today="2026-11-25")
+    back = stale_checker(rows, ["2026-11-10"])
+    back.stale_state_path = checker.stale_state_path
+
+    back.delete_stale_rows(today="2026-11-26")
+
+    assert _FAKE.deletes == []
+    assert json.loads(pathlib.Path(back.stale_state_path).read_text()) == {}
+
+
+def test_same_day_second_run_does_not_delete():
+    rows = [{"symbol": "ABCD.JK", "date": "2026-11-10"}]
+    checker = stale_checker(rows, [])
+    checker.delete_stale_rows(today="2026-11-25")
+    checker.delete_stale_rows(today="2026-11-25")
+
+    assert _FAKE.deletes == []
+
+
+def test_state_outside_this_runs_coverage_is_kept():
+    checker = stale_checker([], [], covered_from="2026-11-01",
+                            state={"ABCD.JK|2026-05-10": "2026-11-24"})
+
+    checker.delete_stale_rows(today="2026-11-25")
+
+    assert json.loads(pathlib.Path(checker.stale_state_path).read_text()) == {"ABCD.JK|2026-05-10": "2026-11-24"}
+
+
+def test_unknown_coverage_leaves_state_untouched():
+    checker = stale_checker([], [], covered_from=None, state={"ABCD.JK|2026-11-10": "2026-11-24"})
+
+    checker.delete_stale_rows(today="2026-11-25")
+
+    assert json.loads(pathlib.Path(checker.stale_state_path).read_text()) == {"ABCD.JK|2026-11-10": "2026-11-24"}
 
 
 def test_nothing_deleted_when_scrape_coverage_is_unknown():
@@ -361,14 +442,26 @@ def test_nothing_deleted_when_a_failure_has_no_symbol():
     assert _FAKE.deletes == []
 
 
-def test_mass_deletion_is_refused():
-    rows = [{"symbol": "ABCD.JK", "date": f"2026-11-{d:02d}"} for d in range(1, 12)]
-    checker = stale_checker(rows, [])
+def test_mass_deletion_is_refused_and_alerts_at_the_end():
+    rows = [{"symbol": "ABCD.JK", "date": f"2026-11-{d:02d}"} for d in range(1, 5)]
+    checker = stale_checker(rows, [], state={f"ABCD.JK|2026-11-{d:02d}": "2026-11-24" for d in range(1, 5)})
 
-    with pytest.raises(RuntimeError, match="refusing to delete"):
-        checker.delete_stale_rows()
+    checker.delete_stale_rows(today="2026-11-25")
 
     assert _FAKE.deletes == []
+    assert len(json.loads(pathlib.Path(checker.stale_state_path).read_text())) == 4
+    with pytest.raises(RuntimeError, match="none deleted"):
+        checker.raise_for_stale_alert()
+
+
+def test_up_to_the_cap_is_deleted():
+    rows = [{"symbol": "ABCD.JK", "date": f"2026-11-{d:02d}"} for d in range(1, 4)]
+    checker = stale_checker(rows, [], state={f"ABCD.JK|2026-11-{d:02d}": "2026-11-24" for d in range(1, 4)})
+
+    checker.delete_stale_rows(today="2026-11-25")
+
+    assert len(_FAKE.deletes) == 3
+    checker.raise_for_stale_alert()
 
 
 def test_future_upsert_dedupes_on_symbol_payment_date():
