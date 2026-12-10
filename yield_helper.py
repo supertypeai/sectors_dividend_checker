@@ -1,26 +1,25 @@
 """Yield maintenance shared by the scrapers and the repair scripts.
 
-yield = dividend / mean(Close of the ex-date's calendar year), yfinance
-auto_adjust=False (split-adjusted, dividend-unadjusted — the basis every stored
-yield was written on).
+yield = dividend / mean(close of the ex-date's calendar year), prices read from
+idx_daily_data through the idx_mean_close_yearly view — the same series the
+product displays, so a stored yield is always reproducible from stored data.
+
+Splits are adjusted on both legs (prices and dividend) by update_data_after_split,
+bonuses are left as-reported on both legs, so a bonus-affected row is a normal
+target here. (The old yfinance basis did adjust Close for bonus shares and had to
+skip those rows; idx_daily_data does not, so there is nothing to defer.)
 
 Rows recomputed:
   - split-affected: an applied idx_stock_split row with split.date > ex_date
   - yield IS NULL
   - prior-year rows still on a partial-year basis: ex-date year is
     current_year - 1 and updated_on predates Jan 1 of the following year
-
-Rows never touched here: symbols with an idx_ca_bonus event on or after the
-ex-date. Yahoo already adjusts Close for bonus shares while the source dividend
-stays nominal, so recomputing them would double the yield (MEGA 2025-04-16,
-WGSH 2025-07-09); the bonus basis decision is a separate ticket.
 """
 import datetime as dt
 import logging
 from collections import defaultdict, Counter
 from zoneinfo import ZoneInfo
 
-PRICE_CHUNK = 75        # tickers per yf.download call
 TARGET_TOLERANCE = 0.05
 RELATIVE_SKIP = 1e-5    # ignore moves smaller than this relative to the stored value
 ABS_SKIP = 3e-6         # ...or this in absolute terms (the column rounds to 7 dp)
@@ -69,23 +68,12 @@ def split_factor(row, splits_by_symbol, log=_log.info):
     return factor
 
 
-def bonus_deferred(row, bonus_by_symbol):
-    """Bonus events that change the per-share basis on or after this ex-date."""
-    return any(event["ex_date"] and event["ex_date"] >= row["date"]
-               for event in bonus_by_symbol.get(row["symbol"], []))
-
-
-def select_targets(dividends, splits, bonus, current_year):
-    splits_by_symbol, bonus_by_symbol = index_by_symbol(splits), index_by_symbol(bonus)
-    targets, skipped = {}, []
+def select_targets(dividends, splits, current_year):
+    splits_by_symbol = index_by_symbol(splits)
+    targets = {}
 
     def add(row, reason):
-        key = (row["symbol"], row["date"])
-        if bonus_deferred(row, bonus_by_symbol):
-            if key not in targets:
-                skipped.append((row["symbol"], row["date"], reason))
-            return
-        targets.setdefault(key, {**row, "reason": reason})
+        targets.setdefault((row["symbol"], row["date"]), {**row, "reason": reason})
 
     for row in dividends:
         if row["dividend"] is None:
@@ -98,35 +86,37 @@ def select_targets(dividends, splits, bonus, current_year):
         if (year == current_year - 1 and row["yield"] is not None
                 and (row["updated_on"] or "")[:10] < f"{year + 1}-01-01"):
             add(row, "prior-year")
-    return list(targets.values()), skipped
+    return list(targets.values())
 
 
-def fetch_mean_closes(pairs, log=_log.info):
-    """mean Close per (symbol, year); symbols with no history are returned as no_price."""
-    import yfinance as yf  # imported lazily so the selection helpers stay testable
+def year_backfill_targets(dividends, targets, year):
+    """Every dividend row of `year` not already selected — the one-off basis repin.
 
-    by_year = defaultdict(list)
-    for symbol, year in pairs:
-        by_year[year].append(symbol)
+    The daily rules only pick split-affected, NULL and not-yet-settled prior-year
+    rows, so a plain year keeps whatever basis it has until #5 rewrites it.
+    """
+    planned = {(row["symbol"], row["date"]) for row in targets}
+    forced = [{**row, "reason": "backfill"} for row in dividends
+              if row["dividend"] is not None and row["date"][:4] == str(year)
+              and (row["symbol"], row["date"]) not in planned]
+    return targets + forced
 
-    means, no_price = {}, []
-    for year in sorted(by_year):
-        symbols = sorted(set(by_year[year]))
-        for start in range(0, len(symbols), PRICE_CHUNK):
-            chunk = symbols[start:start + PRICE_CHUNK]
-            frame = yf.download(chunk, start=f"{year}-01-01", end=f"{year}-12-31",
-                                progress=False, auto_adjust=False, threads=True)
-            for symbol in chunk:
-                try:
-                    series = frame[("Close", symbol)].dropna()
-                except KeyError:
-                    no_price.append((symbol, year))
-                    continue
-                if series.empty:
-                    no_price.append((symbol, year))
-                    continue
-                means[(symbol, year)] = float(series.mean())
-            log(f"[YIELD] priced {year} {start + len(chunk)}/{len(symbols)} symbols")
+
+def fetch_mean_closes(client, pairs, log=_log.info):
+    """mean close per (symbol, year) from idx_daily_data; no history → no_price.
+
+    Reads the idx_mean_close_yearly view (one row per symbol-year, date = Jan 1)
+    instead of the 1.4M-row table: the aggregate runs server-side.
+    """
+    wanted = set(pairs)
+    if not wanted:
+        return {}, []
+    rows = fetch_all(client, "idx_mean_close_yearly", "symbol,date,mean_close")
+    means = {(row["symbol"], int(row["date"][:4])): float(row["mean_close"])
+             for row in rows
+             if row["mean_close"] and (row["symbol"], int(row["date"][:4])) in wanted}
+    no_price = sorted(key for key in wanted if key not in means)
+    log(f"[YIELD] priced {len(means)}/{len(wanted)} symbol-years from idx_daily_data")
     return means, no_price
 
 
@@ -137,9 +127,9 @@ def is_change(new_yield, old_yield):
     return abs(new_yield - old_yield) > max(ABS_SKIP, RELATIVE_SKIP * abs(old_yield))
 
 
-def build_plan(targets, log=_log.info):
+def build_plan(client, targets, log=_log.info):
     means, no_price = fetch_mean_closes(
-        {(row["symbol"], int(row["date"][:4])) for row in targets}, log=log)
+        client, {(row["symbol"], int(row["date"][:4])) for row in targets}, log=log)
     plan, missing = [], []
     for row in targets:
         mean_close = means.get((row["symbol"], int(row["date"][:4])))
@@ -148,13 +138,18 @@ def build_plan(targets, log=_log.info):
             continue
         new_yield = round(float(row["dividend"]) / mean_close, 10)
         old_yield = row["yield"]
+        stamp_only = False
         if old_yield is not None and not is_change(new_yield, old_yield):
             # A prior-year row is only a target because it was computed mid-year.
-            # Rewrite it unchanged so updated_on settles it out of the trigger;
-            # otherwise every run refetches prices for rows that never move.
+            # Restamp it so updated_on settles it out of the trigger; otherwise every
+            # run refetches prices for rows that never move. stamp_only keeps the
+            # stored value untouched: old_yield comes back from PostgREST rounded to
+            # 6 significant digits (the column is real), so writing it back would
+            # shift the stored float4 by one ulp.
             if row["reason"] != "prior-year":
                 continue
             new_yield = old_yield
+            stamp_only = True
         plan.append({
             "symbol": row["symbol"],
             "date": row["date"],
@@ -163,23 +158,42 @@ def build_plan(targets, log=_log.info):
             "mean_close": round(mean_close, 4),
             "old_yield": old_yield,
             "new_yield": round(new_yield, 10),
+            "stamp_only": stamp_only,
             "old_updated_on": row["updated_on"],
         })
     return plan, missing, no_price, means
 
 
 def apply_yields(client, plan, now, log=_log.info):
-    """PATCH each row by (symbol, date).
+    """PATCH each row by (symbol, date); return the number of rows actually updated.
 
     A partial-column upsert cannot work here: Postgres validates NOT NULL on the
     proposed tuple before ON CONFLICT runs, and idx_dividend has NOT NULL columns
     this payload does not carry.
+
+    update() defaults to `returning=representation`, so the response carries the
+    rows PostgREST actually touched. Checking it is the whole point: with RLS
+    blocking the key, PostgREST still answers 200 and an unchecked run reports
+    every row as written while the table stays untouched.
+
+    Raising mid-plan leaves a partial write. `repair_yields.py` dumps the plan
+    before applying (so --undo covers it) and the daily job recomputes from source,
+    so a rerun converges; nothing here is half-applied silently.
     """
     written = 0
     for row in plan:
-        (client.table("idx_dividend")
-         .update({"yield": row["new_yield"], "updated_on": now})
-         .eq("symbol", row["symbol"]).eq("date", row["date"]).execute())
+        payload = {"updated_on": now}
+        if not row.get("stamp_only"):
+            payload["yield"] = row["new_yield"]
+        updated = (client.table("idx_dividend")
+                   .update(payload)
+                   .eq("symbol", row["symbol"]).eq("date", row["date"])
+                   .execute().data)
+        if not updated:
+            raise RuntimeError(
+                f"PATCH {row['symbol']} {row['date']} matched 0 rows — the key has no "
+                "write access (RLS blocks anon; the pipelines use the service key). "
+                f"{written} row(s) already written this run; roll back with --undo.")
         written += 1
         if written % 200 == 0:
             log(f"[YIELD] updated {written}/{len(plan)}")
@@ -190,26 +204,25 @@ def compute_and_upsert_yields(client, current_year=None, log=_log.info):
     """Recompute every stale yield and write it. Returns (written, no_price_rows).
 
     Split-affected rows stay targets forever (the split join is structural), so
-    each run refetches prices for them: ~180 symbol-years, ~3 yf.download chunks,
-    roughly two minutes. Writes are suppressed by is_change; drop the split
-    trigger only if that fetch ever needs to go away.
+    each run refetches the means for them: ~200 symbol-years, one indexed read of
+    the idx_mean_close_yearly view. Writes are suppressed by is_change; drop the
+    split trigger only if that read ever needs to go away.
     """
     current_year = current_year or dt.date.today().year
     dividends = fetch_all(client, "idx_dividend", "symbol,date,dividend,yield,updated_on")
     splits = [s for s in fetch_all(client, "idx_stock_split", "symbol,date,split_ratio,applied_on")
               if s["applied_on"]]
-    bonus = fetch_all(client, "idx_ca_bonus", "symbol,ex_date")
 
-    targets, skipped = select_targets(dividends, splits, bonus, current_year)
+    targets = select_targets(dividends, splits, current_year)
     if not targets:
         log("[YIELD] nothing to recompute")
         return 0, []
 
-    plan, missing, _no_price, _means = build_plan(targets, log=log)
+    plan, missing, _no_price, _means = build_plan(client, targets, log=log)
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
     written = apply_yields(client, plan, now, log=log)
     log(f"[YIELD] targets={len(targets)} {dict(Counter(t['reason'] for t in targets))} "
-        f"written={written} deferred_bonus={len(skipped)} no_price={len(missing)}")
+        f"written={written} no_price={len(missing)}")
     return written, missing
 
 

@@ -81,7 +81,7 @@ class FakeTable:
     def update(self, data):
         if not self.client.allow_row_writes:
             raise WriteAttempted("update is not expected in these tests")
-        return FakeRowWrite(self.client.updates, self.name, data)
+        return FakeRowWrite(self.client.updates, self.name, data, self.client)
 
     def delete(self):
         if not self.client.allow_row_writes:
@@ -90,16 +90,21 @@ class FakeTable:
 
 
 class FakeRowWrite:
-    def __init__(self, log, table, data):
+    def __init__(self, log, table, data, client=None):
         self.log, self.entry = log, {"table": table, "data": data, "where": {}}
+        self.client = client
 
     def eq(self, column, value):
         self.entry["where"][column] = value
         return self
 
     def execute(self):
+        # PostgREST replies with the touched rows (returning=representation), and
+        # with an empty body when RLS filtered the row away.
         self.log.append(self.entry)
-        return FakeResult([])
+        if self.client is not None and self.client.update_returns_empty:
+            return FakeResult([])
+        return FakeResult([{"symbol": self.entry["where"].get("symbol")}])
 
 
 class FakeClient:
@@ -108,6 +113,7 @@ class FakeClient:
         self.updates = []
         self.deletes = []
         self.allow_row_writes = False
+        self.update_returns_empty = False
         self.select_data = {
             "idx_company_profile": [{"symbol": "ABCD.JK"}],
             "idx_dividend": [],
@@ -592,7 +598,9 @@ def test_fake_client_blocks_writes():
 
 
 # ------------------------------------------------------------- yield selection
-from yield_helper import select_targets, split_factor, sync_upcoming_dividends  # noqa: E402
+from yield_helper import (apply_yields, build_plan, fetch_mean_closes, select_targets,
+                          split_factor, sync_upcoming_dividends,
+                          year_backfill_targets)  # noqa: E402
 
 
 def _div(symbol, date, dividend, yield_=0.02, updated_on="2024-01-05T00:00:00"):
@@ -608,31 +616,83 @@ def test_select_targets_marks_split_null_and_prior_year_rows():
     ]
     splits = [{"symbol": "AAAA.JK", "date": "2024-08-01", "split_ratio": 2,
                "applied_on": "2024-08-01T00:00:00"}]
-    targets, skipped = select_targets(dividends, splits, [], current_year=2026)
+    targets = select_targets(dividends, splits, current_year=2026)
     reasons = {(t["symbol"], t["date"]): t["reason"] for t in targets}
     assert reasons == {("AAAA.JK", "2024-05-02"): "split",
                        ("BBBB.JK", "2025-05-02"): "prior-year"}
-    assert skipped == []
 
 
-def test_select_targets_defers_bonus_affected_rows():
+def test_select_targets_keeps_bonus_affected_rows():
+    """idx_daily_data prices are not bonus-adjusted, so a bonus row is a normal target.
+
+    The old yfinance basis adjusted Close for bonus shares and had to skip these;
+    dropping that is what unblocks the 22 rows it used to defer.
+    """
     dividends = [_div("KEJU.JK", "2024-05-06", 53.0),
                  _div("WGSH.JK", "2025-07-09", 1.0, updated_on="2025-07-14")]
-    bonus = [{"symbol": "KEJU.JK", "ex_date": "2024-12-30"},
-             {"symbol": "WGSH.JK", "ex_date": "2026-04-06"}]
     splits = [{"symbol": "KEJU.JK", "date": "2025-01-02", "split_ratio": 2,
                "applied_on": "2025-01-02T00:00:00"}]
-    targets, skipped = select_targets(dividends, splits, bonus, current_year=2026)
-    assert targets == []
-    assert {(s, d) for s, d, _ in skipped} == {("KEJU.JK", "2024-05-06"),
-                                               ("WGSH.JK", "2025-07-09")}
+    targets = select_targets(dividends, splits, current_year=2026)
+    assert {(t["symbol"], t["date"]) for t in targets} == {
+        ("KEJU.JK", "2024-05-06"), ("WGSH.JK", "2025-07-09")}
 
 
-def test_bonus_on_ex_date_counts_as_bonus_affected():
-    row = _div("CLEO.JK", "2025-06-10", 5.0)
-    bonus = [{"symbol": "CLEO.JK", "ex_date": "2025-06-10"}]
-    targets, skipped = select_targets([row], [], bonus, current_year=2026)
-    assert targets == [] and len(skipped) == 1
+def test_fetch_mean_closes_reads_the_view_and_reports_missing_symbols():
+    client = FakeClient()
+    client.select_data["idx_mean_close_yearly"] = [
+        {"symbol": "MEGA.JK", "date": "2025-01-01", "mean_close": 1720.4},
+        {"symbol": "MEGA.JK", "date": "2026-01-01", "mean_close": None},
+        {"symbol": "OTHER.JK", "date": "2025-01-01", "mean_close": 99.0},
+    ]
+    means, no_price = fetch_mean_closes(
+        client, {("MEGA.JK", 2025), ("MEGA.JK", 2026), ("TURI.JK", 2025)},
+        log=lambda *_: None)
+    assert means == {("MEGA.JK", 2025): 1720.4}
+    assert no_price == [("MEGA.JK", 2026), ("TURI.JK", 2025)]
+
+
+def test_apply_yields_counts_rows_and_fails_when_a_patch_matches_nothing():
+    """A 200 with no body means RLS dropped the row: that must not count as written."""
+    client = FakeClient()
+    client.allow_row_writes = True
+    plan = [{"symbol": "AAAA.JK", "date": "2026-06-01", "new_yield": 0.02}]
+    assert apply_yields(client, plan, "2026-12-10 00:00:00", log=lambda *_: None) == 1
+
+    client.update_returns_empty = True
+    try:
+        apply_yields(client, plan, "2026-12-10 00:00:00", log=lambda *_: None)
+    except RuntimeError as exc:
+        assert "matched 0 rows" in str(exc)
+    else:
+        raise AssertionError("a zero-row PATCH must raise, not report success")
+
+
+def test_restamp_row_patches_only_updated_on():
+    """A within-noise prior-year row must not rewrite the stored float4."""
+    client = FakeClient()
+    client.allow_row_writes = True
+    client.select_data["idx_mean_close_yearly"] = [
+        {"symbol": "BBBB.JK", "date": "2025-01-01", "mean_close": 2500.0}]
+    dividends = [_div("BBBB.JK", "2025-05-02", 50.0, yield_=0.02)]  # 50/2500 == 0.02
+    targets = select_targets(dividends, [], current_year=2026)
+    plan, _missing, _no_price, _means = build_plan(client, targets, log=lambda *_: None)
+    assert [p["stamp_only"] for p in plan] == [True]
+    apply_yields(client, plan, "2026-12-10 00:00:00", log=lambda *_: None)
+    assert "yield" not in client.updates[-1]["data"]
+    assert client.updates[-1]["data"]["updated_on"] == "2026-12-10 00:00:00"
+
+def test_year_backfill_targets_adds_only_unselected_rows_of_that_year():
+    dividends = [_div("AAAA.JK", "2026-01-05", 10.0),        # already a target (split)
+                 _div("BBBB.JK", "2026-03-05", 10.0),        # plain 2026 row
+                 _div("CCCC.JK", "2026-04-05", None),        # no dividend
+                 _div("DDDD.JK", "2025-04-05", 10.0)]        # other year
+    splits = [{"symbol": "AAAA.JK", "date": "2026-08-01", "split_ratio": 2,
+               "applied_on": "2026-08-01T00:00:00"}]
+    targets = select_targets(dividends, splits, current_year=2026)
+    forced = year_backfill_targets(dividends, targets, "2026")
+    added = {(t["symbol"], t["date"]) for t in forced} - {(t["symbol"], t["date"]) for t in targets}
+    assert added == {("BBBB.JK", "2026-03-05")}
+    assert all(t["reason"] == "split" for t in forced if t["symbol"] == "AAAA.JK")
 
 
 def test_split_factor_ignores_zero_and_future_ratios():

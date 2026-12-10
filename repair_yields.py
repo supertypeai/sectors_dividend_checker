@@ -5,6 +5,11 @@ replays that plan without refetching prices, --undo restores the dumped old
 values. Selection rules live in yield_helper.
 
 Usage: python repair_yields.py [--dump FILE] [--apply] [--apply-dump FILE] [--undo FILE]
+                          [--year YYYY]
+
+--year forces every dividend row of that year into the plan (one-off backfill): the
+daily rules only select split-affected, NULL and not-yet-settled prior-year rows, so
+a year that is neither would otherwise keep its old basis until #5 rewrites it.
 """
 import argparse
 import datetime as dt
@@ -17,7 +22,7 @@ from dotenv import load_dotenv
 from supabase import create_client
 
 from yield_helper import (TARGET_TOLERANCE, apply_yields, build_plan, fetch_all,
-                          select_targets)
+                          select_targets, year_backfill_targets)
 
 load_dotenv()
 
@@ -43,21 +48,20 @@ def verify_preview(targets, plan, means):
     return fails
 
 
-def report(targets, plan, skipped, missing, means):
+def report(targets, plan, missing, means):
     filled = [p for p in plan if p["reason"] == "null"]
     prior = [p for p in plan if p["reason"] == "prior-year"]
     split_rows = [p for p in plan if p["reason"] == "split"]
+    backfill = [p for p in plan if p["reason"] == "backfill"]
     moves = [p for p in split_rows if p["old_yield"] is not None
              and abs(p["new_yield"] / p["old_yield"] - 1) > TARGET_TOLERANCE]
 
     print(f"targets: {len(targets)} {dict(Counter(t['reason'] for t in targets))}")
-    print(f"deferred (idx_ca_bonus on/after ex-date): {len(skipped)}")
     print(f"no price data (left unchanged): {len(missing)} "
           f"{sorted({(r['symbol'], r['date']) for r in missing})}")
     print(f"writes planned: {len(plan)}  split={len(split_rows)} "
-          f"null={len(filled)} prior-year={len(prior)} "
-          f"(prior-year rows whose value is within noise are written unchanged "
-          f"to settle them out of the trigger)")
+          f"null={len(filled)} prior-year={len(prior)} backfill={len(backfill)} "
+          f"(prior-year rows whose value is within noise are only restamped)")
     print(f"\nsplit rows moving > {TARGET_TOLERANCE:.0%}: {len(moves)}")
     for row in sorted(moves, key=lambda r: r["new_yield"] / r["old_yield"]):
         print(f"  {row['symbol']:<9} {row['date']} div={row['dividend']!s:<11} "
@@ -88,6 +92,7 @@ def main():
     parser.add_argument("--dump", help="write the plan to a JSON rollback file")
     parser.add_argument("--apply-dump", help="write the plan stored in a dump file")
     parser.add_argument("--undo", help="restore the values listed in a dump file")
+    parser.add_argument("--year", help="force-include every dividend row of this year")
     args = parser.parse_args()
 
     url, key = os.getenv("SUPABASE_URL"), os.getenv("SUPABASE_KEY")
@@ -122,10 +127,14 @@ def main():
     dividends = fetch_all(client, "idx_dividend", "symbol,date,dividend,yield,updated_on")
     splits = [s for s in fetch_all(client, "idx_stock_split", "symbol,date,split_ratio,applied_on")
               if s["applied_on"]]
-    bonus = fetch_all(client, "idx_ca_bonus", "symbol,ex_date")
-    targets, skipped = select_targets(dividends, splits, bonus, dt.date.today().year)
-    plan, missing, _no_price, means = build_plan(targets, log=print)
-    report(targets, plan, skipped, missing, means)
+    targets = select_targets(dividends, splits, dt.date.today().year)
+    if args.year:
+        before = len(targets)
+        targets = year_backfill_targets(dividends, targets, args.year)
+        if len(targets) > before:
+            print(f"--year {args.year}: +{len(targets) - before} rows forced into the plan")
+    plan, missing, _no_price, means = build_plan(client, targets, log=print)
+    report(targets, plan, missing, means)
 
     if args.dump:
         with open(args.dump, "w") as handle:
