@@ -12613,3 +12613,6 @@
 2026-12-10 07:20:11 [INFO] - [YIELD] priced 2026 6/6 symbols
 2026-12-10 07:20:34 [INFO] - [YIELD] targets=190 {'split': 185, 'null': 5} written=91 deferred_bonus=9 no_price=5
 2026-12-10 07:20:34 [INFO] - update 2026-12-10 dividend data
+2026-12-10 07:27:54,651 - INFO: Program started
+2026-12-10 07:27:59,347 - INFO: Successfully upserted 4 data to database
+2026-12-10 07:27:59,576 - INFO: update 2026-12-10 upcoming dividend data
