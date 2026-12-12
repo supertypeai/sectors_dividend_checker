@@ -12781,3 +12781,6 @@
 2026-12-12 09:08:59 [INFO] - [YIELD] priced 173/176 symbol-years from idx_daily_data
 2026-12-12 09:09:01 [INFO] - [YIELD] targets=198 {'split': 194, 'null': 4} written=7 no_price=4
 2026-12-12 09:09:01 [INFO] - update 2026-12-12 dividend data
+2026-12-12 09:17:21,252 - INFO: Program started
+2026-12-12 09:17:25,408 - INFO: Successfully upserted 2 data to database
+2026-12-12 09:17:25,641 - INFO: update 2026-12-12 upcoming dividend data
