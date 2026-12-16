@@ -3,7 +3,6 @@ import os
 import time
 import pandas as pd
 import logging
-from imp import reload
 
 from dotenv import load_dotenv
 import requests
@@ -15,8 +14,6 @@ from dividend_checker import DividendChecker
 LOG_FILENAME = 'scrapper.log'
 
 def initiate_logging(LOG_FILENAME):
-    reload(logging)
-
     formatLOG = '%(asctime)s - %(levelname)s: %(message)s'
     logging.basicConfig(filename=LOG_FILENAME,level=logging.INFO, format=formatLOG)
     logging.info('Program started')

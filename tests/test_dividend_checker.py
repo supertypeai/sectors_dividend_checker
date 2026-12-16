@@ -196,6 +196,16 @@ def test_page_one_empty_raises(monkeypatch):
         checker.get_dividend_records()
 
 
+def test_challenge_page_is_reported_and_retried(monkeypatch):
+    checker = make_checker()
+    challenge = "<html><script>window.location.reload()</script></html>"
+    monkeypatch.setattr(
+        dividend_checker.requests, "get", lambda *a, **k: Resp(challenge)
+    )
+
+    with pytest.raises(RuntimeError, match="anti-bot JS challenge page"):
+        checker.get_dividend_records()
+
 def test_retry_does_not_duplicate_accumulated_records(monkeypatch):
     checker = make_checker()
     calls = {"n": 0}
@@ -250,7 +260,7 @@ def test_all_attempts_exhausted_raises(monkeypatch):
         dividend_checker.requests, "get", lambda *a, **k: Resp("", status=503)
     )
 
-    with pytest.raises(RuntimeError, match="Failed to fetch dividends after 3 attempts"):
+    with pytest.raises(RuntimeError, match="Failed to fetch dividends after 5 attempts"):
         checker.get_dividend_records()
 
 

@@ -20,6 +20,14 @@ load_dotenv()
 DEFAULT_LAST_N_DAY = 30
 MAX_STALE_DELETES = 3
 STALE_STATE_PATH = "state/stale_missing.json"
+MAX_SCRAPE_ATTEMPTS = 5
+RETRY_BACKOFF_SECONDS = 5
+SOURCE_HEADERS = {
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7",
+    "Referer": "https://www.new.sahamidx.com/",
+}
+CHALLENGE_MARKER = "window.location.reload"
 
 
 # Setup Logging
@@ -324,7 +332,7 @@ class DividendChecker:
             include_payment_date (bool): If True, includes payment date in the retrieved records. Default is False.
         """
         attempt = 1
-        max_attempt = 3
+        max_attempt = MAX_SCRAPE_ATTEMPTS
         last_error = None
         
         LOGGER.info(f'Scrape for start date: {self.start_date} and end date: {self.end_date}')
@@ -344,9 +352,17 @@ class DividendChecker:
                     current_url = self.url.format(page=page)
                     LOGGER.info(f"Fetching page {page}...")
                     
-                    response = requests.get(current_url, timeout=15)
+                    response = requests.get(current_url, headers=SOURCE_HEADERS, timeout=15)
                     if response.status_code != 200:
                         raise Exception("Error retrieving data from SahamIDX")
+
+                    preview = response.text[:160].replace("\n", "\\n")
+                    if CHALLENGE_MARKER in response.text:
+                        raise RuntimeError(
+                            "Source served anti-bot JS challenge page "
+                            f"(status={response.status_code} len={len(response.text)} "
+                            f"preview={preview!r})"
+                        )
 
                     soup = BeautifulSoup(response.text, "lxml")
                     rows = soup.find_all("tr")
@@ -460,7 +476,9 @@ class DividendChecker:
                             # dividends. Fail loudly instead of upserting nothing.
                             raise RuntimeError(
                                 "Page 1 returned no dividend rows; source layout "
-                                "changed or the request was blocked"
+                                "changed or the request was blocked "
+                                f"(status={response.status_code} len={len(response.text)} "
+                                f"preview={preview!r})"
                             )
                         LOGGER.info("No more data rows found on this page. Stopping scrape")
                         keep_scraping = False
@@ -475,8 +493,9 @@ class DividendChecker:
                 if (attempt == max_attempt):
                     LOGGER.error(f"\t[ATTEMPTS FAILED] Failed after {max_attempt} attempts. | {error}")
                 else:
-                    LOGGER.error(f"\t[FAILED] Failed after {attempt} attempt(s). Retrying after 2 seconds... | {error}")
-                    time.sleep(2)
+                    delay = RETRY_BACKOFF_SECONDS * attempt
+                    LOGGER.error(f"\t[FAILED] Failed after {attempt} attempt(s). Retrying after {delay} seconds... | {error}")
+                    time.sleep(delay)
                 attempt += 1
 
         else:
