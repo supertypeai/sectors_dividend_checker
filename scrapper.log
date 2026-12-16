@@ -14274,3 +14274,27 @@
 2026-12-16 23:44:20 [INFO] - [YIELD] priced 175/178 symbol-years from idx_daily_data
 2026-12-16 23:44:23 [INFO] - [YIELD] targets=200 {'split': 194, 'null': 6} written=9 no_price=4
 2026-12-16 23:44:23 [INFO] - update 2026-12-16 dividend data
+2026-12-16 23:53:50,182 - INFO: Program started
+2026-12-16 23:53:51,015 - INFO: HTTP Request: GET https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_company_profile?select=symbol "HTTP/2 200 OK"
+2026-12-16 23:53:51,017 - INFO: Scrape for start date: 2026-12-17 and end date: 2026-12-31
+2026-12-16 23:53:51,017 - INFO: Fetching page 1...
+2026-12-16 23:53:52,735 - INFO: HTTP Request: GET https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_dividend?select=date%2Cdividend&symbol=eq.CITA.JK&order=date.desc "HTTP/2 200 OK"
+2026-12-16 23:53:52,736 - INFO: [AMOUNT] CITA.JK 2026-12-21 raw=116.0 previous=351.0 ratio=3.305e-01 -> IDR
+2026-12-16 23:53:52,736 - INFO: [FETCHING] {'symbol': 'CITA.JK', 'date': '2026-12-21', 'dividend_original': 116.0, 'dividend': 116.0, 'recording_date': '2026-12-22', 'cum_date': '2026-12-18', 'updated_on': '2026-12-16 23:53:52', 'payment_date': '2026-12-30'}
+2026-12-16 23:53:53,352 - INFO: HTTP Request: GET https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_dividend?select=date%2Cdividend&symbol=eq.NCKL.JK&order=date.desc "HTTP/2 200 OK"
+2026-12-16 23:53:53,353 - INFO: [AMOUNT] NCKL.JK 2026-12-21 raw=29.35 previous=42.64 ratio=6.883e-01 -> IDR
+2026-12-16 23:53:53,353 - INFO: [FETCHING] {'symbol': 'NCKL.JK', 'date': '2026-12-21', 'dividend_original': 29.35, 'dividend': 29.35, 'recording_date': '2026-12-22', 'cum_date': '2026-12-18', 'updated_on': '2026-12-16 23:53:53', 'payment_date': '2026-12-30'}
+2026-12-16 23:53:53,944 - INFO: HTTP Request: GET https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_dividend?select=date%2Cdividend&symbol=eq.GEMS.JK&order=date.desc "HTTP/2 200 OK"
+2026-12-16 23:53:53,944 - INFO: [AMOUNT] GEMS.JK 2026-12-18 raw=312.46 previous=611.93 ratio=5.106e-01 -> IDR
+2026-12-16 23:53:53,944 - INFO: [FETCHING] {'symbol': 'GEMS.JK', 'date': '2026-12-18', 'dividend_original': 312.46, 'dividend': 312.46, 'recording_date': '2026-12-21', 'cum_date': '2026-12-17', 'updated_on': '2026-12-16 23:53:53', 'payment_date': '2026-12-30'}
+2026-12-16 23:53:54,173 - INFO: HTTP Request: GET https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_dividend?select=date%2Cdividend&symbol=eq.BSBK.JK&order=date.desc "HTTP/2 200 OK"
+2026-12-16 23:53:54,174 - INFO: [AMOUNT] BSBK.JK 2026-12-17 raw=2.0 previous=1.0 ratio=2.000e+00 -> IDR
+2026-12-16 23:53:54,174 - INFO: [FETCHING] {'symbol': 'BSBK.JK', 'date': '2026-12-17', 'dividend_original': 2.0, 'dividend': 2.0, 'recording_date': '2026-12-18', 'cum_date': '2026-12-16', 'updated_on': '2026-12-16 23:53:54', 'payment_date': '2026-12-23'}
+2026-12-16 23:53:54,766 - INFO: HTTP Request: GET https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_dividend?select=date%2Cdividend&symbol=eq.TOWR.JK&order=date.desc "HTTP/2 200 OK"
+2026-12-16 23:53:54,767 - INFO: [AMOUNT] TOWR.JK 2026-12-17 raw=7.81 previous=6.89 ratio=1.134e+00 -> IDR
+2026-12-16 23:53:54,767 - INFO: [FETCHING] {'symbol': 'TOWR.JK', 'date': '2026-12-17', 'dividend_original': 7.81, 'dividend': 7.81, 'recording_date': '2026-12-18', 'cum_date': '2026-12-16', 'updated_on': '2026-12-16 23:53:54', 'payment_date': '2026-12-23'}
+2026-12-16 23:53:54,767 - INFO: Stop condition met: Found Ex-Date 2026-12-16 which is older than start date 2026-12-17.
+2026-12-16 23:53:56,006 - INFO: HTTP Request: POST https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_upcoming_dividend?on_conflict=symbol%2Cpayment_date&columns=%22payment_date%22%2C%22updated_on%22%2C%22ex_date%22%2C%22recording_date%22%2C%22symbol%22%2C%22dividend_amount%22%2C%22cum_date%22 "HTTP/2 201 Created"
+2026-12-16 23:53:56,006 - INFO: Successfully upserted 5 data to database
+2026-12-16 23:53:56,222 - INFO: HTTP Request: DELETE https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_upcoming_dividend?payment_date=lt.2026-12-03 "HTTP/2 200 OK"
+2026-12-16 23:53:56,223 - INFO: update 2026-12-17 upcoming dividend data
