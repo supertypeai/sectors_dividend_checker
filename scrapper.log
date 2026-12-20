@@ -14532,3 +14532,1034 @@
 2026-12-19 20:51:09 [INFO] - [YIELD] priced 180/183 symbol-years from idx_daily_data
 2026-12-19 20:51:09 [INFO] - [YIELD] targets=205 {'split': 201, 'null': 4} written=0 no_price=4
 2026-12-19 20:51:09 [INFO] - update 2026-12-19 dividend data
+2026-12-20 20:23:00 [INFO] - Init Global Variable
+2026-12-20 20:23:01 [INFO] - Scrape for start date: 2025-11-17 and end date: 2026-12-21
+2026-12-20 20:23:01 [INFO] - Fetching page 1...
+2026-12-20 20:23:02 [INFO] - [AMOUNT] CITA.JK 2026-12-21 raw=116.0 previous=351.0 ratio=3.305e-01 -> IDR
+2026-12-20 20:23:02 [INFO] - [FETCHING] {'symbol': 'CITA.JK', 'date': '2026-12-21', 'dividend_original': 116.0, 'dividend': 116.0, 'recording_date': '2026-12-22', 'cum_date': '2026-12-18', 'updated_on': '2026-12-20 20:23:02', 'payment_date': '2026-12-30'}
+2026-12-20 20:23:02 [INFO] - [AMOUNT] NCKL.JK 2026-12-21 raw=29.35 previous=42.64 ratio=6.883e-01 -> IDR
+2026-12-20 20:23:02 [INFO] - [FETCHING] {'symbol': 'NCKL.JK', 'date': '2026-12-21', 'dividend_original': 29.35, 'dividend': 29.35, 'recording_date': '2026-12-22', 'cum_date': '2026-12-18', 'updated_on': '2026-12-20 20:23:02', 'payment_date': '2026-12-30'}
+2026-12-20 20:23:02 [INFO] - [AMOUNT] GEMS.JK 2026-12-18 raw=312.46 previous=611.93 ratio=5.106e-01 -> IDR
+2026-12-20 20:23:02 [INFO] - [FETCHING] {'symbol': 'GEMS.JK', 'date': '2026-12-18', 'dividend_original': 312.46, 'dividend': 312.46, 'recording_date': '2026-12-21', 'cum_date': '2026-12-17', 'updated_on': '2026-12-20 20:23:02', 'payment_date': '2026-12-30'}
+2026-12-20 20:23:02 [INFO] - [AMOUNT] BSBK.JK 2026-12-17 raw=2.0 previous=1.0 ratio=2.000e+00 -> IDR
+2026-12-20 20:23:02 [INFO] - [FETCHING] {'symbol': 'BSBK.JK', 'date': '2026-12-17', 'dividend_original': 2.0, 'dividend': 2.0, 'recording_date': '2026-12-18', 'cum_date': '2026-12-16', 'updated_on': '2026-12-20 20:23:02', 'payment_date': '2026-12-23'}
+2026-12-20 20:23:03 [INFO] - [AMOUNT] TOWR.JK 2026-12-17 raw=7.81 previous=6.89 ratio=1.134e+00 -> IDR
+2026-12-20 20:23:03 [INFO] - [FETCHING] {'symbol': 'TOWR.JK', 'date': '2026-12-17', 'dividend_original': 7.81, 'dividend': 7.81, 'recording_date': '2026-12-18', 'cum_date': '2026-12-16', 'updated_on': '2026-12-20 20:23:03', 'payment_date': '2026-12-23'}
+2026-12-20 20:23:03 [INFO] - [AMOUNT] ARCI.JK 2026-12-16 raw=6.0 previous=20.69 ratio=2.900e-01 -> IDR
+2026-12-20 20:23:03 [INFO] - [FETCHING] {'symbol': 'ARCI.JK', 'date': '2026-12-16', 'dividend_original': 6.0, 'dividend': 6.0, 'recording_date': '2026-12-17', 'cum_date': '2026-12-15', 'updated_on': '2026-12-20 20:23:03', 'payment_date': '2026-12-22'}
+2026-12-20 20:23:04 [INFO] - [AMOUNT] SKRN.JK 2026-12-16 raw=6.0 previous=18.0 ratio=3.333e-01 -> IDR
+2026-12-20 20:23:04 [INFO] - [FETCHING] {'symbol': 'SKRN.JK', 'date': '2026-12-16', 'dividend_original': 6.0, 'dividend': 6.0, 'recording_date': '2026-12-17', 'cum_date': '2026-12-15', 'updated_on': '2026-12-20 20:23:04', 'payment_date': '2026-12-22'}
+2026-12-20 20:23:04 [INFO] - [AMOUNT] CFIN.JK 2026-12-15 raw=38.0 previous=50.0 ratio=7.600e-01 -> IDR
+2026-12-20 20:23:04 [INFO] - [FETCHING] {'symbol': 'CFIN.JK', 'date': '2026-12-15', 'dividend_original': 38.0, 'dividend': 38.0, 'recording_date': '2026-12-16', 'cum_date': '2026-12-14', 'updated_on': '2026-12-20 20:23:04', 'payment_date': '2026-12-22'}
+2026-12-20 20:23:05 [INFO] - [AMOUNT] UNVR.JK 2026-12-14 raw=60.0 previous=114.0 ratio=5.263e-01 -> IDR
+2026-12-20 20:23:05 [INFO] - [FETCHING] {'symbol': 'UNVR.JK', 'date': '2026-12-14', 'dividend_original': 60.0, 'dividend': 60.0, 'recording_date': '2026-12-15', 'cum_date': '2026-12-11', 'updated_on': '2026-12-20 20:23:05', 'payment_date': '2026-12-29'}
+2026-12-20 20:23:05 [INFO] - [AMOUNT] BLES.JK 2026-12-11 raw=10.1 previous=1.89 ratio=5.344e+00 -> IDR
+2026-12-20 20:23:05 [INFO] - [FETCHING] {'symbol': 'BLES.JK', 'date': '2026-12-11', 'dividend_original': 10.1, 'dividend': 10.1, 'recording_date': '2026-12-14', 'cum_date': '2026-12-10', 'updated_on': '2026-12-20 20:23:05', 'payment_date': '2026-12-23'}
+2026-12-20 20:23:05 [INFO] - [AMOUNT] BNGA.JK 2026-12-10 raw=53.59 previous=161.77 ratio=3.313e-01 -> IDR
+2026-12-20 20:23:05 [INFO] - [FETCHING] {'symbol': 'BNGA.JK', 'date': '2026-12-10', 'dividend_original': 53.59, 'dividend': 53.59, 'recording_date': '2026-12-11', 'cum_date': '2026-12-09', 'updated_on': '2026-12-20 20:23:05', 'payment_date': '2026-12-16'}
+2026-12-20 20:23:05 [INFO] - [AMOUNT] ADRO.JK 2026-12-09 raw=223.52 previous=118.26 ratio=1.890e+00 -> IDR
+2026-12-20 20:23:05 [INFO] - [FETCHING] {'symbol': 'ADRO.JK', 'date': '2026-12-09', 'dividend_original': 223.52, 'dividend': 223.52, 'recording_date': '2026-12-10', 'cum_date': '2026-12-08', 'updated_on': '2026-12-20 20:23:05', 'payment_date': '2026-12-17'}
+2026-12-20 20:23:05 [INFO] - [AMOUNT] DVLA.JK 2026-12-09 raw=80.0 previous=64.0 ratio=1.250e+00 -> IDR
+2026-12-20 20:23:05 [INFO] - [FETCHING] {'symbol': 'DVLA.JK', 'date': '2026-12-09', 'dividend_original': 80.0, 'dividend': 80.0, 'recording_date': '2026-12-10', 'cum_date': '2026-12-08', 'updated_on': '2026-12-20 20:23:05', 'payment_date': '2026-12-30'}
+2026-12-20 20:23:06 [INFO] - [AMOUNT] AADI.JK 2026-12-04 raw=1182.74 previous=463.32 ratio=2.553e+00 -> IDR
+2026-12-20 20:23:06 [INFO] - [FETCHING] {'symbol': 'AADI.JK', 'date': '2026-12-04', 'dividend_original': 1182.74, 'dividend': 1182.74, 'recording_date': '2026-12-07', 'cum_date': '2026-12-03', 'updated_on': '2026-12-20 20:23:06', 'payment_date': '2026-12-11'}
+2026-12-20 20:23:06 [INFO] - [AMOUNT] VAST.JK 2026-12-04 raw=1.6362664456473 no previous dividend, treated as IDR
+2026-12-20 20:23:06 [INFO] - [FETCHING] {'symbol': 'VAST.JK', 'date': '2026-12-04', 'dividend_original': 1.6362664456473, 'dividend': 1.6362664456473, 'recording_date': '2026-12-07', 'cum_date': '2026-12-03', 'updated_on': '2026-12-20 20:23:06', 'payment_date': '2026-12-21'}
+2026-12-20 20:23:06 [INFO] - [AMOUNT] BAIK.JK 2026-12-03 raw=1.1 no previous dividend, treated as IDR
+2026-12-20 20:23:06 [INFO] - [FETCHING] {'symbol': 'BAIK.JK', 'date': '2026-12-03', 'dividend_original': 1.1, 'dividend': 1.1, 'recording_date': '2026-12-04', 'cum_date': '2026-12-02', 'updated_on': '2026-12-20 20:23:06', 'payment_date': '2026-12-22'}
+2026-12-20 20:23:07 [INFO] - [AMOUNT] VICI.JK 2026-12-02 raw=7.7 previous=5.0 ratio=1.540e+00 -> IDR
+2026-12-20 20:23:07 [INFO] - [FETCHING] {'symbol': 'VICI.JK', 'date': '2026-12-02', 'dividend_original': 7.7, 'dividend': 7.7, 'recording_date': '2026-12-03', 'cum_date': '2026-12-01', 'updated_on': '2026-12-20 20:23:07', 'payment_date': '2026-12-16'}
+2026-12-20 20:23:07 [INFO] - [AMOUNT] ASGR.JK 2026-12-01 raw=297.0 previous=211.0 ratio=1.408e+00 -> IDR
+2026-12-20 20:23:07 [INFO] - [FETCHING] {'symbol': 'ASGR.JK', 'date': '2026-12-01', 'dividend_original': 297.0, 'dividend': 297.0, 'recording_date': '2026-12-02', 'cum_date': '2026-11-30', 'updated_on': '2026-12-20 20:23:07', 'payment_date': '2026-12-11'}
+2026-12-20 20:23:07 [INFO] - [AMOUNT] BFIN.JK 2026-12-01 raw=35.0 previous=35.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:07 [INFO] - [FETCHING] {'symbol': 'BFIN.JK', 'date': '2026-12-01', 'dividend_original': 35.0, 'dividend': 35.0, 'recording_date': '2026-12-02', 'cum_date': '2026-11-30', 'updated_on': '2026-12-20 20:23:07', 'payment_date': '2026-12-17'}
+2026-12-20 20:23:07 [INFO] - [AMOUNT] BBCA.JK 2026-11-30 raw=35.0 previous=25.0 ratio=1.400e+00 -> IDR
+2026-12-20 20:23:07 [INFO] - [FETCHING] {'symbol': 'BBCA.JK', 'date': '2026-11-30', 'dividend_original': 35.0, 'dividend': 35.0, 'recording_date': '2026-12-01', 'cum_date': '2026-11-27', 'updated_on': '2026-12-20 20:23:07', 'payment_date': '2026-12-16'}
+2026-12-20 20:23:07 [INFO] - [AMOUNT] JTPE.JK 2026-11-30 raw=10.0 previous=31.0 ratio=3.226e-01 -> IDR
+2026-12-20 20:23:07 [INFO] - [FETCHING] {'symbol': 'JTPE.JK', 'date': '2026-11-30', 'dividend_original': 10.0, 'dividend': 10.0, 'recording_date': '2026-12-01', 'cum_date': '2026-11-27', 'updated_on': '2026-12-20 20:23:07', 'payment_date': '2026-12-17'}
+2026-12-20 20:23:08 [INFO] - [AMOUNT] PSGO.JK 2026-11-30 raw=6.0 previous=6.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:08 [INFO] - [FETCHING] {'symbol': 'PSGO.JK', 'date': '2026-11-30', 'dividend_original': 6.0, 'dividend': 6.0, 'recording_date': '2026-12-01', 'cum_date': '2026-11-27', 'updated_on': '2026-12-20 20:23:08', 'payment_date': '2026-12-18'}
+2026-12-20 20:23:08 [INFO] - [AMOUNT] BOBA.JK 2026-11-27 raw=2.0 previous=6.0 ratio=3.333e-01 -> IDR
+2026-12-20 20:23:08 [INFO] - [FETCHING] {'symbol': 'BOBA.JK', 'date': '2026-11-27', 'dividend_original': 2.0, 'dividend': 2.0, 'recording_date': '2026-11-30', 'cum_date': '2026-11-26', 'updated_on': '2026-12-20 20:23:08', 'payment_date': '2026-12-18'}
+2026-12-20 20:23:08 [INFO] - [AMOUNT] IPCC.JK 2026-11-27 raw=38.975 previous=86.6901 ratio=4.496e-01 -> IDR
+2026-12-20 20:23:08 [INFO] - [FETCHING] {'symbol': 'IPCC.JK', 'date': '2026-11-27', 'dividend_original': 38.975, 'dividend': 38.975, 'recording_date': '2026-11-30', 'cum_date': '2026-11-26', 'updated_on': '2026-12-20 20:23:08', 'payment_date': '2026-12-18'}
+2026-12-20 20:23:08 [INFO] - [AMOUNT] MLBI.JK 2026-11-27 raw=228.0 previous=371.0 ratio=6.146e-01 -> IDR
+2026-12-20 20:23:08 [INFO] - [FETCHING] {'symbol': 'MLBI.JK', 'date': '2026-11-27', 'dividend_original': 228.0, 'dividend': 228.0, 'recording_date': '2026-11-30', 'cum_date': '2026-11-26', 'updated_on': '2026-12-20 20:23:08', 'payment_date': '2026-12-15'}
+2026-12-20 20:23:08 [INFO] - [AMOUNT] DGWG.JK 2026-11-26 raw=19.5 previous=6.5 ratio=3.000e+00 -> IDR
+2026-12-20 20:23:08 [INFO] - [FETCHING] {'symbol': 'DGWG.JK', 'date': '2026-11-26', 'dividend_original': 19.5, 'dividend': 19.5, 'recording_date': '2026-11-27', 'cum_date': '2026-11-25', 'updated_on': '2026-12-20 20:23:08', 'payment_date': '2026-12-17'}
+2026-12-20 20:23:09 [INFO] - [AMOUNT] SPTO.JK 2026-11-25 raw=35.0 previous=35.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:09 [INFO] - [FETCHING] {'symbol': 'SPTO.JK', 'date': '2026-11-25', 'dividend_original': 35.0, 'dividend': 35.0, 'recording_date': '2026-11-26', 'cum_date': '2026-11-24', 'updated_on': '2026-12-20 20:23:09', 'payment_date': '2026-12-10'}
+2026-12-20 20:23:09 [INFO] - [AMOUNT] TOTO.JK 2026-11-25 raw=10.0 previous=13.0 ratio=7.692e-01 -> IDR
+2026-12-20 20:23:09 [INFO] - [FETCHING] {'symbol': 'TOTO.JK', 'date': '2026-11-25', 'dividend_original': 10.0, 'dividend': 10.0, 'recording_date': '2026-11-26', 'cum_date': '2026-11-24', 'updated_on': '2026-12-20 20:23:09', 'payment_date': '2026-12-15'}
+2026-12-20 20:23:09 [INFO] - [AMOUNT] WINS.JK 2026-11-25 raw=5.0 previous=2.0 ratio=2.500e+00 -> IDR
+2026-12-20 20:23:09 [INFO] - [FETCHING] {'symbol': 'WINS.JK', 'date': '2026-11-25', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-11-26', 'cum_date': '2026-11-24', 'updated_on': '2026-12-20 20:23:09', 'payment_date': '2026-12-11'}
+2026-12-20 20:23:09 [INFO] - [AMOUNT] KMDS.JK 2026-11-24 raw=16.0 previous=26.0 ratio=6.154e-01 -> IDR
+2026-12-20 20:23:09 [INFO] - [FETCHING] {'symbol': 'KMDS.JK', 'date': '2026-11-24', 'dividend_original': 16.0, 'dividend': 16.0, 'recording_date': '2026-11-25', 'cum_date': '2026-11-23', 'updated_on': '2026-12-20 20:23:09', 'payment_date': '2026-12-11'}
+2026-12-20 20:23:09 [INFO] - [AMOUNT] MSTI.JK 2026-11-23 raw=48.0 previous=106.0 ratio=4.528e-01 -> IDR
+2026-12-20 20:23:09 [INFO] - [FETCHING] {'symbol': 'MSTI.JK', 'date': '2026-11-23', 'dividend_original': 48.0, 'dividend': 48.0, 'recording_date': '2026-11-24', 'cum_date': '2026-11-20', 'updated_on': '2026-12-20 20:23:09', 'payment_date': '2026-12-10'}
+2026-12-20 20:23:10 [INFO] - [AMOUNT] POWR.JK 2026-11-23 raw=31.27592 previous=49.5272 ratio=6.315e-01 -> IDR
+2026-12-20 20:23:10 [INFO] - [FETCHING] {'symbol': 'POWR.JK', 'date': '2026-11-23', 'dividend_original': 31.27592, 'dividend': 31.27592, 'recording_date': '2026-11-24', 'cum_date': '2026-11-20', 'updated_on': '2026-12-20 20:23:10', 'payment_date': '2026-12-11'}
+2026-12-20 20:23:10 [INFO] - [AMOUNT] SKBM.JK 2026-11-19 raw=17.5 previous=9.97 ratio=1.755e+00 -> IDR
+2026-12-20 20:23:10 [INFO] - [FETCHING] {'symbol': 'SKBM.JK', 'date': '2026-11-19', 'dividend_original': 17.5, 'dividend': 17.5, 'recording_date': '2026-11-20', 'cum_date': '2026-11-18', 'updated_on': '2026-12-20 20:23:10', 'payment_date': '2026-11-30'}
+2026-12-20 20:23:10 [INFO] - [AMOUNT] TGKA.JK 2026-11-19 raw=100.0 previous=285.0 ratio=3.509e-01 -> IDR
+2026-12-20 20:23:10 [INFO] - [FETCHING] {'symbol': 'TGKA.JK', 'date': '2026-11-19', 'dividend_original': 100.0, 'dividend': 100.0, 'recording_date': '2026-11-20', 'cum_date': '2026-11-18', 'updated_on': '2026-12-20 20:23:10', 'payment_date': '2026-11-30'}
+2026-12-20 20:23:10 [INFO] - [AMOUNT] EAST.JK 2026-11-18 raw=1.6 previous=2.0 ratio=8.000e-01 -> IDR
+2026-12-20 20:23:10 [INFO] - [FETCHING] {'symbol': 'EAST.JK', 'date': '2026-11-18', 'dividend_original': 1.6, 'dividend': 1.6, 'recording_date': '2026-11-19', 'cum_date': '2026-11-17', 'updated_on': '2026-12-20 20:23:10', 'payment_date': '2026-11-30'}
+2026-12-20 20:23:11 [INFO] - [AMOUNT] KINO.JK 2026-11-18 raw=52.0 previous=45.0 ratio=1.156e+00 -> IDR
+2026-12-20 20:23:11 [INFO] - [FETCHING] {'symbol': 'KINO.JK', 'date': '2026-11-18', 'dividend_original': 52.0, 'dividend': 52.0, 'recording_date': '2026-11-19', 'cum_date': '2026-11-17', 'updated_on': '2026-12-20 20:23:11', 'payment_date': '2026-12-09'}
+2026-12-20 20:23:11 [INFO] - [AMOUNT] PORT.JK 2026-11-17 raw=35.6 no previous dividend, treated as IDR
+2026-12-20 20:23:11 [INFO] - [FETCHING] {'symbol': 'PORT.JK', 'date': '2026-11-17', 'dividend_original': 35.6, 'dividend': 35.6, 'recording_date': '2026-11-18', 'cum_date': '2026-11-16', 'updated_on': '2026-12-20 20:23:11', 'payment_date': '2026-12-03'}
+2026-12-20 20:23:11 [INFO] - [AMOUNT] TOTL.JK 2026-11-17 raw=40.0 previous=110.0 ratio=3.636e-01 -> IDR
+2026-12-20 20:23:11 [INFO] - [FETCHING] {'symbol': 'TOTL.JK', 'date': '2026-11-17', 'dividend_original': 40.0, 'dividend': 40.0, 'recording_date': '2026-11-18', 'cum_date': '2026-11-16', 'updated_on': '2026-12-20 20:23:11', 'payment_date': '2026-12-04'}
+2026-12-20 20:23:11 [INFO] - [AMOUNT] ULTJ.JK 2026-11-17 raw=100.0 previous=130.0 ratio=7.692e-01 -> IDR
+2026-12-20 20:23:11 [INFO] - [FETCHING] {'symbol': 'ULTJ.JK', 'date': '2026-11-17', 'dividend_original': 100.0, 'dividend': 100.0, 'recording_date': '2026-11-18', 'cum_date': '2026-11-16', 'updated_on': '2026-12-20 20:23:11', 'payment_date': '2026-12-09'}
+2026-12-20 20:23:12 [INFO] - [AMOUNT] YUPI.JK 2026-11-17 raw=14.8347396372 previous=17.0149 ratio=8.719e-01 -> IDR
+2026-12-20 20:23:12 [INFO] - [FETCHING] {'symbol': 'YUPI.JK', 'date': '2026-11-17', 'dividend_original': 14.8347396372, 'dividend': 14.8347396372, 'recording_date': '2026-11-18', 'cum_date': '2026-11-16', 'updated_on': '2026-12-20 20:23:12', 'payment_date': '2026-11-26'}
+2026-12-20 20:23:12 [INFO] - [AMOUNT] AMOR.JK 2026-11-13 raw=23.0 previous=13.0 ratio=1.769e+00 -> IDR
+2026-12-20 20:23:12 [INFO] - [FETCHING] {'symbol': 'AMOR.JK', 'date': '2026-11-13', 'dividend_original': 23.0, 'dividend': 23.0, 'recording_date': '2026-11-16', 'cum_date': '2026-11-12', 'updated_on': '2026-12-20 20:23:12', 'payment_date': '2026-11-24'}
+2026-12-20 20:23:13 [INFO] - Fetching page 2...
+2026-12-20 20:23:14 [INFO] - [AMOUNT] ASSA.JK 2026-11-13 raw=20.0 previous=30.0 ratio=6.667e-01 -> IDR
+2026-12-20 20:23:14 [INFO] - [FETCHING] {'symbol': 'ASSA.JK', 'date': '2026-11-13', 'dividend_original': 20.0, 'dividend': 20.0, 'recording_date': '2026-11-16', 'cum_date': '2026-11-12', 'updated_on': '2026-12-20 20:23:14', 'payment_date': '2026-11-20'}
+2026-12-20 20:23:14 [INFO] - [AMOUNT] MARK.JK 2026-11-13 raw=20.0 previous=20.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:14 [INFO] - [FETCHING] {'symbol': 'MARK.JK', 'date': '2026-11-13', 'dividend_original': 20.0, 'dividend': 20.0, 'recording_date': '2026-11-16', 'cum_date': '2026-11-12', 'updated_on': '2026-12-20 20:23:14', 'payment_date': '2026-12-04'}
+2026-12-20 20:23:14 [INFO] - [AMOUNT] SMAR.JK 2026-11-13 raw=490.0 previous=270.0 ratio=1.815e+00 -> IDR
+2026-12-20 20:23:14 [INFO] - [FETCHING] {'symbol': 'SMAR.JK', 'date': '2026-11-13', 'dividend_original': 490.0, 'dividend': 490.0, 'recording_date': '2026-11-16', 'cum_date': '2026-11-12', 'updated_on': '2026-12-20 20:23:14', 'payment_date': '2026-11-26'}
+2026-12-20 20:23:15 [INFO] - [AMOUNT] IFII.JK 2026-11-12 raw=5.0 previous=5.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:15 [INFO] - [FETCHING] {'symbol': 'IFII.JK', 'date': '2026-11-12', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-11-13', 'cum_date': '2026-11-11', 'updated_on': '2026-12-20 20:23:15', 'payment_date': '2026-11-26'}
+2026-12-20 20:23:15 [INFO] - [AMOUNT] META.JK 2026-11-12 raw=3.5 previous=2.62 ratio=1.336e+00 -> IDR
+2026-12-20 20:23:15 [INFO] - [FETCHING] {'symbol': 'META.JK', 'date': '2026-11-12', 'dividend_original': 3.5, 'dividend': 3.5, 'recording_date': '2026-11-13', 'cum_date': '2026-11-11', 'updated_on': '2026-12-20 20:23:15', 'payment_date': '2026-12-03'}
+2026-12-20 20:23:15 [INFO] - [AMOUNT] MIDI.JK 2026-11-12 raw=3.8 previous=11.85 ratio=3.207e-01 -> IDR
+2026-12-20 20:23:15 [INFO] - [FETCHING] {'symbol': 'MIDI.JK', 'date': '2026-11-12', 'dividend_original': 3.8, 'dividend': 3.8, 'recording_date': '2026-11-13', 'cum_date': '2026-11-11', 'updated_on': '2026-12-20 20:23:15', 'payment_date': '2026-12-01'}
+2026-12-20 20:23:15 [INFO] - [AMOUNT] AVIA.JK 2026-11-11 raw=12.0 previous=12.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:15 [INFO] - [FETCHING] {'symbol': 'AVIA.JK', 'date': '2026-11-11', 'dividend_original': 12.0, 'dividend': 12.0, 'recording_date': '2026-11-12', 'cum_date': '2026-11-10', 'updated_on': '2026-12-20 20:23:15', 'payment_date': '2026-11-19'}
+2026-12-20 20:23:15 [INFO] - [AMOUNT] BWPT.JK 2026-11-11 raw=1.0 no previous dividend, treated as IDR
+2026-12-20 20:23:15 [INFO] - [FETCHING] {'symbol': 'BWPT.JK', 'date': '2026-11-11', 'dividend_original': 1.0, 'dividend': 1.0, 'recording_date': '2026-11-12', 'cum_date': '2026-11-10', 'updated_on': '2026-12-20 20:23:15', 'payment_date': '2026-11-25'}
+2026-12-20 20:23:16 [INFO] - [AMOUNT] ITMG.JK 2026-11-11 raw=1286.83 previous=992.0 ratio=1.297e+00 -> IDR
+2026-12-20 20:23:16 [INFO] - [FETCHING] {'symbol': 'ITMG.JK', 'date': '2026-11-11', 'dividend_original': 1286.83, 'dividend': 1286.83, 'recording_date': '2026-11-12', 'cum_date': '2026-11-10', 'updated_on': '2026-12-20 20:23:16', 'payment_date': '2026-11-18'}
+2026-12-20 20:23:16 [INFO] - [AMOUNT] MEDC.JK 2026-11-11 raw=22.0252 previous=32.252 ratio=6.829e-01 -> IDR
+2026-12-20 20:23:16 [INFO] - [FETCHING] {'symbol': 'MEDC.JK', 'date': '2026-11-11', 'dividend_original': 22.0252, 'dividend': 22.0252, 'recording_date': '2026-11-12', 'cum_date': '2026-11-10', 'updated_on': '2026-12-20 20:23:16', 'payment_date': '2026-12-02'}
+2026-12-20 20:23:16 [INFO] - [AMOUNT] SSMS.JK 2026-11-11 raw=52.49 previous=83.99 ratio=6.250e-01 -> IDR
+2026-12-20 20:23:16 [INFO] - [FETCHING] {'symbol': 'SSMS.JK', 'date': '2026-11-11', 'dividend_original': 52.49, 'dividend': 52.49, 'recording_date': '2026-11-12', 'cum_date': '2026-11-10', 'updated_on': '2026-12-20 20:23:16', 'payment_date': '2026-12-02'}
+2026-12-20 20:23:16 [INFO] - [AMOUNT] TAPG.JK 2026-11-11 raw=70.0 previous=60.0 ratio=1.167e+00 -> IDR
+2026-12-20 20:23:16 [INFO] - [FETCHING] {'symbol': 'TAPG.JK', 'date': '2026-11-11', 'dividend_original': 70.0, 'dividend': 70.0, 'recording_date': '2026-11-12', 'cum_date': '2026-11-10', 'updated_on': '2026-12-20 20:23:16', 'payment_date': '2026-11-27'}
+2026-12-20 20:23:16 [INFO] - [AMOUNT] SMSM.JK 2026-11-10 raw=45.0 previous=40.0 ratio=1.125e+00 -> IDR
+2026-12-20 20:23:16 [INFO] - [FETCHING] {'symbol': 'SMSM.JK', 'date': '2026-11-10', 'dividend_original': 45.0, 'dividend': 45.0, 'recording_date': '2026-11-11', 'cum_date': '2026-11-09', 'updated_on': '2026-12-20 20:23:16', 'payment_date': '2026-11-26'}
+2026-12-20 20:23:17 [INFO] - [AMOUNT] CNMA.JK 2026-11-09 raw=4.0 previous=7.0 ratio=5.714e-01 -> IDR
+2026-12-20 20:23:17 [INFO] - [FETCHING] {'symbol': 'CNMA.JK', 'date': '2026-11-09', 'dividend_original': 4.0, 'dividend': 4.0, 'recording_date': '2026-11-10', 'cum_date': '2026-11-06', 'updated_on': '2026-12-20 20:23:17', 'payment_date': '2026-11-19'}
+2026-12-20 20:23:17 [INFO] - [AMOUNT] JPFA.JK 2026-11-06 raw=90.0 previous=140.0 ratio=6.429e-01 -> IDR
+2026-12-20 20:23:17 [INFO] - [FETCHING] {'symbol': 'JPFA.JK', 'date': '2026-11-06', 'dividend_original': 90.0, 'dividend': 90.0, 'recording_date': '2026-11-09', 'cum_date': '2026-11-05', 'updated_on': '2026-12-20 20:23:17', 'payment_date': '2026-11-12'}
+2026-12-20 20:23:17 [INFO] - [AMOUNT] PTPS.JK 2026-11-06 raw=2.0 previous=4.5 ratio=4.444e-01 -> IDR
+2026-12-20 20:23:17 [INFO] - [FETCHING] {'symbol': 'PTPS.JK', 'date': '2026-11-06', 'dividend_original': 2.0, 'dividend': 2.0, 'recording_date': '2026-11-09', 'cum_date': '2026-11-05', 'updated_on': '2026-12-20 20:23:17', 'payment_date': '2026-11-18'}
+2026-12-20 20:23:17 [INFO] - [AMOUNT] UNTR.JK 2026-11-06 raw=430.0 previous=1096.0 ratio=3.923e-01 -> IDR
+2026-12-20 20:23:17 [INFO] - [FETCHING] {'symbol': 'UNTR.JK', 'date': '2026-11-06', 'dividend_original': 430.0, 'dividend': 430.0, 'recording_date': '2026-11-09', 'cum_date': '2026-11-05', 'updated_on': '2026-12-20 20:23:17', 'payment_date': '2026-11-23'}
+2026-12-20 20:23:17 [INFO] - [AMOUNT] SIDO.JK 2026-11-03 raw=10.0 previous=15.0 ratio=6.667e-01 -> IDR
+2026-12-20 20:23:17 [INFO] - [FETCHING] {'symbol': 'SIDO.JK', 'date': '2026-11-03', 'dividend_original': 10.0, 'dividend': 10.0, 'recording_date': '2026-11-04', 'cum_date': '2026-11-02', 'updated_on': '2026-12-20 20:23:17', 'payment_date': '2026-11-20'}
+2026-12-20 20:23:18 [INFO] - [AMOUNT] TSPC.JK 2026-11-02 raw=75.0 previous=50.0 ratio=1.500e+00 -> IDR
+2026-12-20 20:23:18 [INFO] - [FETCHING] {'symbol': 'TSPC.JK', 'date': '2026-11-02', 'dividend_original': 75.0, 'dividend': 75.0, 'recording_date': '2026-11-03', 'cum_date': '2026-10-30', 'updated_on': '2026-12-20 20:23:18', 'payment_date': '2026-11-20'}
+2026-12-20 20:23:18 [INFO] - [AMOUNT] AXIO.JK 2026-10-29 raw=8.0 previous=4.0 ratio=2.000e+00 -> IDR
+2026-12-20 20:23:18 [INFO] - [FETCHING] {'symbol': 'AXIO.JK', 'date': '2026-10-29', 'dividend_original': 8.0, 'dividend': 8.0, 'recording_date': '2026-10-30', 'cum_date': '2026-10-28', 'updated_on': '2026-12-20 20:23:18', 'payment_date': '2026-11-19'}
+2026-12-20 20:23:18 [INFO] - [AMOUNT] DMAS.JK 2026-10-29 raw=29.0 previous=16.5 ratio=1.758e+00 -> IDR
+2026-12-20 20:23:18 [INFO] - [FETCHING] {'symbol': 'DMAS.JK', 'date': '2026-10-29', 'dividend_original': 29.0, 'dividend': 29.0, 'recording_date': '2026-10-30', 'cum_date': '2026-10-28', 'updated_on': '2026-12-20 20:23:18', 'payment_date': '2026-11-16'}
+2026-12-20 20:23:18 [INFO] - [AMOUNT] SCMA.JK 2026-10-28 raw=8.4 previous=12.0 ratio=7.000e-01 -> IDR
+2026-12-20 20:23:18 [INFO] - [FETCHING] {'symbol': 'SCMA.JK', 'date': '2026-10-28', 'dividend_original': 8.4, 'dividend': 8.4, 'recording_date': '2026-10-29', 'cum_date': '2026-10-27', 'updated_on': '2026-12-20 20:23:18', 'payment_date': '2026-11-18'}
+2026-12-20 20:23:19 [INFO] - [AMOUNT] CSRA.JK 2026-10-23 raw=15.0 previous=12.2 ratio=1.230e+00 -> IDR
+2026-12-20 20:23:19 [INFO] - [FETCHING] {'symbol': 'CSRA.JK', 'date': '2026-10-23', 'dividend_original': 15.0, 'dividend': 15.0, 'recording_date': '2026-10-26', 'cum_date': '2026-10-22', 'updated_on': '2026-12-20 20:23:19', 'payment_date': '2026-11-13'}
+2026-12-20 20:23:19 [INFO] - [AMOUNT] IMPC.JK 2026-10-22 raw=5.0 previous=4.5 ratio=1.111e+00 -> IDR
+2026-12-20 20:23:19 [INFO] - [FETCHING] {'symbol': 'IMPC.JK', 'date': '2026-10-22', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-10-23', 'cum_date': '2026-10-21', 'updated_on': '2026-12-20 20:23:19', 'payment_date': '2026-10-30'}
+2026-12-20 20:23:19 [INFO] - [AMOUNT] BUAH.JK 2026-10-19 raw=10.0 previous=12.5 ratio=8.000e-01 -> IDR
+2026-12-20 20:23:19 [INFO] - [FETCHING] {'symbol': 'BUAH.JK', 'date': '2026-10-19', 'dividend_original': 10.0, 'dividend': 10.0, 'recording_date': '2026-10-20', 'cum_date': '2026-10-16', 'updated_on': '2026-12-20 20:23:19', 'payment_date': '2026-11-06'}
+2026-12-20 20:23:20 [INFO] - [AMOUNT] PLIN.JK 2026-10-16 raw=76.0 previous=79.0 ratio=9.620e-01 -> IDR
+2026-12-20 20:23:20 [INFO] - [FETCHING] {'symbol': 'PLIN.JK', 'date': '2026-10-16', 'dividend_original': 76.0, 'dividend': 76.0, 'recording_date': '2026-10-19', 'cum_date': '2026-10-15', 'updated_on': '2026-12-20 20:23:20', 'payment_date': '2026-10-27'}
+2026-12-20 20:23:20 [INFO] - [AMOUNT] AMRT.JK 2026-10-14 raw=14.5 previous=41.5 ratio=3.494e-01 -> IDR
+2026-12-20 20:23:20 [INFO] - [FETCHING] {'symbol': 'AMRT.JK', 'date': '2026-10-14', 'dividend_original': 14.5, 'dividend': 14.5, 'recording_date': '2026-10-15', 'cum_date': '2026-10-13', 'updated_on': '2026-12-20 20:23:20', 'payment_date': '2026-10-27'}
+2026-12-20 20:23:20 [INFO] - [AMOUNT] AUTO.JK 2026-10-14 raw=72.52 previous=170.0 ratio=4.266e-01 -> IDR
+2026-12-20 20:23:20 [INFO] - [FETCHING] {'symbol': 'AUTO.JK', 'date': '2026-10-14', 'dividend_original': 72.52, 'dividend': 72.52, 'recording_date': '2026-10-15', 'cum_date': '2026-10-13', 'updated_on': '2026-12-20 20:23:20', 'payment_date': '2026-10-26'}
+2026-12-20 20:23:20 [INFO] - [AMOUNT] BSBK.JK 2026-10-14 raw=1.0 previous=1.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:20 [INFO] - [FETCHING] {'symbol': 'BSBK.JK', 'date': '2026-10-14', 'dividend_original': 1.0, 'dividend': 1.0, 'recording_date': '2026-10-15', 'cum_date': '2026-10-13', 'updated_on': '2026-12-20 20:23:20', 'payment_date': '2026-10-20'}
+2026-12-20 20:23:20 [INFO] - [AMOUNT] ASII.JK 2026-10-13 raw=98.0 previous=292.0 ratio=3.356e-01 -> IDR
+2026-12-20 20:23:20 [INFO] - [FETCHING] {'symbol': 'ASII.JK', 'date': '2026-10-13', 'dividend_original': 98.0, 'dividend': 98.0, 'recording_date': '2026-10-14', 'cum_date': '2026-10-12', 'updated_on': '2026-12-20 20:23:20', 'payment_date': '2026-10-30'}
+2026-12-20 20:23:20 [INFO] - [AMOUNT] TLDN.JK 2026-10-13 raw=20.0 previous=38.65 ratio=5.175e-01 -> IDR
+2026-12-20 20:23:20 [INFO] - [FETCHING] {'symbol': 'TLDN.JK', 'date': '2026-10-13', 'dividend_original': 20.0, 'dividend': 20.0, 'recording_date': '2026-10-14', 'cum_date': '2026-10-12', 'updated_on': '2026-12-20 20:23:20', 'payment_date': '2026-10-22'}
+2026-12-20 20:23:21 [INFO] - [AMOUNT] AALI.JK 2026-10-09 raw=233.0 previous=335.0 ratio=6.955e-01 -> IDR
+2026-12-20 20:23:21 [INFO] - [FETCHING] {'symbol': 'AALI.JK', 'date': '2026-10-09', 'dividend_original': 233.0, 'dividend': 233.0, 'recording_date': '2026-10-12', 'cum_date': '2026-10-08', 'updated_on': '2026-12-20 20:23:21', 'payment_date': '2026-10-26'}
+2026-12-20 20:23:21 [INFO] - [AMOUNT] GEMS.JK 2026-10-09 raw=611.93 previous=237.95 ratio=2.572e+00 -> IDR
+2026-12-20 20:23:21 [INFO] - [FETCHING] {'symbol': 'GEMS.JK', 'date': '2026-10-09', 'dividend_original': 611.93, 'dividend': 611.93, 'recording_date': '2026-10-12', 'cum_date': '2026-10-08', 'updated_on': '2026-12-20 20:23:21', 'payment_date': '2026-10-22'}
+2026-12-20 20:23:21 [INFO] - [AMOUNT] CRAB.JK 2026-10-06 raw=2.0 previous=2.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:21 [INFO] - [FETCHING] {'symbol': 'CRAB.JK', 'date': '2026-10-06', 'dividend_original': 2.0, 'dividend': 2.0, 'recording_date': '2026-10-07', 'cum_date': '2026-10-05', 'updated_on': '2026-12-20 20:23:21', 'payment_date': '2026-10-29'}
+2026-12-20 20:23:21 [INFO] - [AMOUNT] DADA.JK 2026-10-05 raw=0.27 previous=0.14 ratio=1.929e+00 -> IDR
+2026-12-20 20:23:21 [INFO] - [FETCHING] {'symbol': 'DADA.JK', 'date': '2026-10-05', 'dividend_original': 0.27, 'dividend': 0.27, 'recording_date': '2026-10-06', 'cum_date': '2026-10-02', 'updated_on': '2026-12-20 20:23:21', 'payment_date': '2026-10-28'}
+2026-12-20 20:23:21 [INFO] - [AMOUNT] NICL.JK 2026-10-05 raw=6.0 previous=6.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:21 [INFO] - [FETCHING] {'symbol': 'NICL.JK', 'date': '2026-10-05', 'dividend_original': 6.0, 'dividend': 6.0, 'recording_date': '2026-10-06', 'cum_date': '2026-10-02', 'updated_on': '2026-12-20 20:23:21', 'payment_date': '2026-10-14'}
+2026-12-20 20:23:21 [INFO] - [AMOUNT] CDIA.JK 2026-10-01 raw=1.422181 previous=5.56343 ratio=2.556e-01 -> IDR
+2026-12-20 20:23:21 [INFO] - [FETCHING] {'symbol': 'CDIA.JK', 'date': '2026-10-01', 'dividend_original': 1.422181, 'dividend': 1.422181, 'recording_date': '2026-10-02', 'cum_date': '2026-09-30', 'updated_on': '2026-12-20 20:23:21', 'payment_date': '2026-10-22'}
+2026-12-20 20:23:22 [INFO] - [AMOUNT] BSSR.JK 2026-09-30 raw=406.1609 previous=486.13 ratio=8.355e-01 -> IDR
+2026-12-20 20:23:22 [INFO] - [FETCHING] {'symbol': 'BSSR.JK', 'date': '2026-09-30', 'dividend_original': 406.1609, 'dividend': 406.1609, 'recording_date': '2026-10-01', 'cum_date': '2026-09-29', 'updated_on': '2026-12-20 20:23:22', 'payment_date': '2026-10-09'}
+2026-12-20 20:23:22 [INFO] - [AMOUNT] IFII.JK 2026-09-29 raw=5.0 previous=6.0 ratio=8.333e-01 -> IDR
+2026-12-20 20:23:22 [INFO] - [FETCHING] {'symbol': 'IFII.JK', 'date': '2026-09-29', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-09-30', 'cum_date': '2026-09-28', 'updated_on': '2026-12-20 20:23:22', 'payment_date': '2026-10-15'}
+2026-12-20 20:23:22 [INFO] - [AMOUNT] VICO.JK 2026-09-29 raw=8.0 no previous dividend, treated as IDR
+2026-12-20 20:23:22 [INFO] - [FETCHING] {'symbol': 'VICO.JK', 'date': '2026-09-29', 'dividend_original': 8.0, 'dividend': 8.0, 'recording_date': '2026-09-30', 'cum_date': '2026-09-28', 'updated_on': '2026-12-20 20:23:22', 'payment_date': '2026-10-22'}
+2026-12-20 20:23:22 [INFO] - [AMOUNT] HEXA.JK 2026-09-28 raw=239.3 previous=433.6 ratio=5.519e-01 -> IDR
+2026-12-20 20:23:22 [INFO] - [FETCHING] {'symbol': 'HEXA.JK', 'date': '2026-09-28', 'dividend_original': 239.3, 'dividend': 239.3, 'recording_date': '2026-09-29', 'cum_date': '2026-09-25', 'updated_on': '2026-12-20 20:23:22', 'payment_date': '2026-10-21'}
+2026-12-20 20:23:22 [INFO] - [AMOUNT] KKGI.JK 2026-09-24 raw=20.0 previous=12.0 ratio=1.667e+00 -> IDR
+2026-12-20 20:23:22 [INFO] - [FETCHING] {'symbol': 'KKGI.JK', 'date': '2026-09-24', 'dividend_original': 20.0, 'dividend': 20.0, 'recording_date': '2026-09-25', 'cum_date': '2026-09-23', 'updated_on': '2026-12-20 20:23:22', 'payment_date': '2026-10-15'}
+2026-12-20 20:23:22 [INFO] - [AMOUNT] BMRI.JK 2026-09-16 raw=66.0 previous=376.957 ratio=1.751e-01 -> IDR
+2026-12-20 20:23:22 [INFO] - [FETCHING] {'symbol': 'BMRI.JK', 'date': '2026-09-16', 'dividend_original': 66.0, 'dividend': 66.0, 'recording_date': '2026-09-17', 'cum_date': '2026-09-15', 'updated_on': '2026-12-20 20:23:22', 'payment_date': '2026-10-02'}
+2026-12-20 20:23:23 [INFO] - [AMOUNT] PSAB.JK 2026-09-16 raw=30.0 previous=105.0 ratio=2.857e-01 -> IDR
+2026-12-20 20:23:23 [INFO] - [FETCHING] {'symbol': 'PSAB.JK', 'date': '2026-09-16', 'dividend_original': 30.0, 'dividend': 30.0, 'recording_date': '2026-09-17', 'cum_date': '2026-09-15', 'updated_on': '2026-12-20 20:23:23', 'payment_date': '2026-09-29'}
+2026-12-20 20:23:23 [INFO] - [AMOUNT] DKFT.JK 2026-09-14 raw=30.0 previous=35.0 ratio=8.571e-01 -> IDR
+2026-12-20 20:23:23 [INFO] - [FETCHING] {'symbol': 'DKFT.JK', 'date': '2026-09-14', 'dividend_original': 30.0, 'dividend': 30.0, 'recording_date': '2026-09-15', 'cum_date': '2026-09-11', 'updated_on': '2026-12-20 20:23:23', 'payment_date': '2026-09-21'}
+2026-12-20 20:23:23 [INFO] - [AMOUNT] TRIS.JK 2026-09-10 raw=2.27 previous=7.74436 ratio=2.931e-01 -> IDR
+2026-12-20 20:23:23 [INFO] - [FETCHING] {'symbol': 'TRIS.JK', 'date': '2026-09-10', 'dividend_original': 2.27, 'dividend': 2.27, 'recording_date': '2026-09-11', 'cum_date': '2026-09-09', 'updated_on': '2026-12-20 20:23:23', 'payment_date': '2026-09-23'}
+2026-12-20 20:23:23 [INFO] - [AMOUNT] CMRY.JK 2026-09-04 raw=100.0 previous=100.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:23 [INFO] - [FETCHING] {'symbol': 'CMRY.JK', 'date': '2026-09-04', 'dividend_original': 100.0, 'dividend': 100.0, 'recording_date': '2026-09-07', 'cum_date': '2026-09-03', 'updated_on': '2026-12-20 20:23:23', 'payment_date': '2026-09-18'}
+2026-12-20 20:23:24 [INFO] - Fetching page 3...
+2026-12-20 20:23:25 [INFO] - [AMOUNT] YUPI.JK 2026-09-01 raw=17.0148608178 previous=16.5742 ratio=1.027e+00 -> IDR
+2026-12-20 20:23:25 [INFO] - [FETCHING] {'symbol': 'YUPI.JK', 'date': '2026-09-01', 'dividend_original': 17.0148608178, 'dividend': 17.0148608178, 'recording_date': '2026-09-02', 'cum_date': '2026-08-31', 'updated_on': '2026-12-20 20:23:25', 'payment_date': '2026-09-10'}
+2026-12-20 20:23:25 [INFO] - [AMOUNT] BBCA.JK 2026-08-31 raw=25.0 previous=20.0 ratio=1.250e+00 -> IDR
+2026-12-20 20:23:25 [INFO] - [FETCHING] {'symbol': 'BBCA.JK', 'date': '2026-08-31', 'dividend_original': 25.0, 'dividend': 25.0, 'recording_date': '2026-09-01', 'cum_date': '2026-08-28', 'updated_on': '2026-12-20 20:23:25', 'payment_date': '2026-09-16'}
+2026-12-20 20:23:25 [INFO] - [AMOUNT] BPII.JK 2026-08-27 raw=3.54 previous=2.78 ratio=1.273e+00 -> IDR
+2026-12-20 20:23:25 [INFO] - [FETCHING] {'symbol': 'BPII.JK', 'date': '2026-08-27', 'dividend_original': 3.54, 'dividend': 3.54, 'recording_date': '2026-08-28', 'cum_date': '2026-08-26', 'updated_on': '2026-12-20 20:23:25', 'payment_date': '2026-09-11'}
+2026-12-20 20:23:26 [INFO] - [AMOUNT] INPP.JK 2026-08-21 raw=4.5 previous=5.0 ratio=9.000e-01 -> IDR
+2026-12-20 20:23:26 [INFO] - [FETCHING] {'symbol': 'INPP.JK', 'date': '2026-08-21', 'dividend_original': 4.5, 'dividend': 4.5, 'recording_date': '2026-08-24', 'cum_date': '2026-08-20', 'updated_on': '2026-12-20 20:23:26', 'payment_date': '2026-09-10'}
+2026-12-20 20:23:26 [INFO] - [AMOUNT] MARK.JK 2026-08-14 raw=20.0 previous=50.0 ratio=4.000e-01 -> IDR
+2026-12-20 20:23:26 [INFO] - [FETCHING] {'symbol': 'MARK.JK', 'date': '2026-08-14', 'dividend_original': 20.0, 'dividend': 20.0, 'recording_date': '2026-08-17', 'cum_date': '2026-08-13', 'updated_on': '2026-12-20 20:23:26', 'payment_date': '2026-09-04'}
+2026-12-20 20:23:26 [INFO] - [AMOUNT] AMAR.JK 2026-08-12 raw=3.9 previous=6.11 ratio=6.383e-01 -> IDR
+2026-12-20 20:23:26 [INFO] - [FETCHING] {'symbol': 'AMAR.JK', 'date': '2026-08-12', 'dividend_original': 3.9, 'dividend': 3.9, 'recording_date': '2026-08-13', 'cum_date': '2026-08-11', 'updated_on': '2026-12-20 20:23:26', 'payment_date': '2026-08-28'}
+2026-12-20 20:23:26 [INFO] - [AMOUNT] TAPG.JK 2026-08-12 raw=60.0 previous=91.0 ratio=6.593e-01 -> IDR
+2026-12-20 20:23:26 [INFO] - [FETCHING] {'symbol': 'TAPG.JK', 'date': '2026-08-12', 'dividend_original': 60.0, 'dividend': 60.0, 'recording_date': '2026-08-13', 'cum_date': '2026-08-11', 'updated_on': '2026-12-20 20:23:26', 'payment_date': '2026-08-31'}
+2026-12-20 20:23:26 [INFO] - [AMOUNT] EAST.JK 2026-08-11 raw=2.0 previous=3.8 ratio=5.263e-01 -> IDR
+2026-12-20 20:23:26 [INFO] - [FETCHING] {'symbol': 'EAST.JK', 'date': '2026-08-11', 'dividend_original': 2.0, 'dividend': 2.0, 'recording_date': '2026-08-12', 'cum_date': '2026-08-10', 'updated_on': '2026-12-20 20:23:26', 'payment_date': '2026-08-28'}
+2026-12-20 20:23:26 [INFO] - [AMOUNT] IKBI.JK 2026-08-11 raw=44.31 previous=27.69 ratio=1.600e+00 -> IDR
+2026-12-20 20:23:26 [INFO] - [FETCHING] {'symbol': 'IKBI.JK', 'date': '2026-08-11', 'dividend_original': 44.31, 'dividend': 44.31, 'recording_date': '2026-08-12', 'cum_date': '2026-08-10', 'updated_on': '2026-12-20 20:23:26', 'payment_date': '2026-08-28'}
+2026-12-20 20:23:26 [INFO] - [AMOUNT] NPGF.JK 2026-08-10 raw=0.3 previous=0.2764 ratio=1.085e+00 -> IDR
+2026-12-20 20:23:26 [INFO] - [FETCHING] {'symbol': 'NPGF.JK', 'date': '2026-08-10', 'dividend_original': 0.3, 'dividend': 0.3, 'recording_date': '2026-08-11', 'cum_date': '2026-08-07', 'updated_on': '2026-12-20 20:23:26', 'payment_date': '2026-09-02'}
+2026-12-20 20:23:26 [INFO] - [AMOUNT] SMDR.JK 2026-08-10 raw=2.5 previous=9.5 ratio=2.632e-01 -> IDR
+2026-12-20 20:23:26 [INFO] - [FETCHING] {'symbol': 'SMDR.JK', 'date': '2026-08-10', 'dividend_original': 2.5, 'dividend': 2.5, 'recording_date': '2026-08-11', 'cum_date': '2026-08-07', 'updated_on': '2026-12-20 20:23:26', 'payment_date': '2026-08-28'}
+2026-12-20 20:23:27 [INFO] - [AMOUNT] HUMI.JK 2026-08-07 raw=0.166 previous=1.0 ratio=1.660e-01 -> IDR
+2026-12-20 20:23:27 [INFO] - [FETCHING] {'symbol': 'HUMI.JK', 'date': '2026-08-07', 'dividend_original': 0.166, 'dividend': 0.166, 'recording_date': '2026-08-10', 'cum_date': '2026-08-06', 'updated_on': '2026-12-20 20:23:27', 'payment_date': '2026-08-28'}
+2026-12-20 20:23:27 [INFO] - [AMOUNT] SMSM.JK 2026-08-07 raw=40.0 previous=40.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:27 [INFO] - [FETCHING] {'symbol': 'SMSM.JK', 'date': '2026-08-07', 'dividend_original': 40.0, 'dividend': 40.0, 'recording_date': '2026-08-10', 'cum_date': '2026-08-06', 'updated_on': '2026-12-20 20:23:27', 'payment_date': '2026-08-27'}
+2026-12-20 20:23:27 [INFO] - [AMOUNT] AKRA.JK 2026-08-03 raw=50.0 previous=50.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:27 [INFO] - [FETCHING] {'symbol': 'AKRA.JK', 'date': '2026-08-03', 'dividend_original': 50.0, 'dividend': 50.0, 'recording_date': '2026-08-04', 'cum_date': '2026-07-31', 'updated_on': '2026-12-20 20:23:27', 'payment_date': '2026-08-14'}
+2026-12-20 20:23:27 [INFO] - [AMOUNT] ESIP.JK 2026-07-09 raw=0.5 previous=0.5 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:27 [INFO] - [FETCHING] {'symbol': 'ESIP.JK', 'date': '2026-07-09', 'dividend_original': 0.5, 'dividend': 0.5, 'recording_date': '2026-07-10', 'cum_date': '2026-07-08', 'updated_on': '2026-12-20 20:23:27', 'payment_date': '2026-07-30'}
+2026-12-20 20:23:27 [INFO] - [AMOUNT] MICE.JK 2026-07-09 raw=10.0 previous=10.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:27 [INFO] - [FETCHING] {'symbol': 'MICE.JK', 'date': '2026-07-09', 'dividend_original': 10.0, 'dividend': 10.0, 'recording_date': '2026-07-10', 'cum_date': '2026-07-08', 'updated_on': '2026-12-20 20:23:27', 'payment_date': '2026-07-31'}
+2026-12-20 20:23:27 [INFO] - [AMOUNT] MTEL.JK 2026-07-09 raw=25.6457 previous=25.3343 ratio=1.012e+00 -> IDR
+2026-12-20 20:23:27 [INFO] - [FETCHING] {'symbol': 'MTEL.JK', 'date': '2026-07-09', 'dividend_original': 25.6457, 'dividend': 25.6457, 'recording_date': '2026-07-10', 'cum_date': '2026-07-08', 'updated_on': '2026-12-20 20:23:27', 'payment_date': '2026-07-31'}
+2026-12-20 20:23:27 [INFO] - [AMOUNT] NCKL.JK 2026-07-09 raw=42.64 previous=30.357 ratio=1.405e+00 -> IDR
+2026-12-20 20:23:27 [INFO] - [FETCHING] {'symbol': 'NCKL.JK', 'date': '2026-07-09', 'dividend_original': 42.64, 'dividend': 42.64, 'recording_date': '2026-07-10', 'cum_date': '2026-07-08', 'updated_on': '2026-12-20 20:23:27', 'payment_date': '2026-07-31'}
+2026-12-20 20:23:28 [INFO] - [AMOUNT] PBSA.JK 2026-07-09 raw=60.0 previous=27.5 ratio=2.182e+00 -> IDR
+2026-12-20 20:23:28 [INFO] - [FETCHING] {'symbol': 'PBSA.JK', 'date': '2026-07-09', 'dividend_original': 60.0, 'dividend': 60.0, 'recording_date': '2026-07-10', 'cum_date': '2026-07-08', 'updated_on': '2026-12-20 20:23:28', 'payment_date': '2026-07-31'}
+2026-12-20 20:23:28 [INFO] - [AMOUNT] TRST.JK 2026-07-09 raw=5.0 previous=5.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:28 [INFO] - [FETCHING] {'symbol': 'TRST.JK', 'date': '2026-07-09', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-07-10', 'cum_date': '2026-07-08', 'updated_on': '2026-12-20 20:23:28', 'payment_date': '2026-07-27'}
+2026-12-20 20:23:28 [INFO] - [AMOUNT] WIFI.JK 2026-07-09 raw=2.0 previous=2.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:28 [INFO] - [FETCHING] {'symbol': 'WIFI.JK', 'date': '2026-07-09', 'dividend_original': 2.0, 'dividend': 2.0, 'recording_date': '2026-07-10', 'cum_date': '2026-07-08', 'updated_on': '2026-12-20 20:23:28', 'payment_date': '2026-07-31'}
+2026-12-20 20:23:28 [INFO] - [AMOUNT] CHIP.JK 2026-07-08 raw=1.43 previous=2.01 ratio=7.114e-01 -> IDR
+2026-12-20 20:23:28 [INFO] - [FETCHING] {'symbol': 'CHIP.JK', 'date': '2026-07-08', 'dividend_original': 1.43, 'dividend': 1.43, 'recording_date': '2026-07-09', 'cum_date': '2026-07-07', 'updated_on': '2026-12-20 20:23:28', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:28 [INFO] - [AMOUNT] DEPO.JK 2026-07-08 raw=1.5 previous=4.2 ratio=3.571e-01 -> IDR
+2026-12-20 20:23:28 [INFO] - [FETCHING] {'symbol': 'DEPO.JK', 'date': '2026-07-08', 'dividend_original': 1.5, 'dividend': 1.5, 'recording_date': '2026-07-09', 'cum_date': '2026-07-07', 'updated_on': '2026-12-20 20:23:28', 'payment_date': '2026-07-30'}
+2026-12-20 20:23:29 [INFO] - [AMOUNT] DEWA.JK 2026-07-08 raw=1.5 no previous dividend, treated as IDR
+2026-12-20 20:23:29 [INFO] - [FETCHING] {'symbol': 'DEWA.JK', 'date': '2026-07-08', 'dividend_original': 1.5, 'dividend': 1.5, 'recording_date': '2026-07-09', 'cum_date': '2026-07-07', 'updated_on': '2026-12-20 20:23:29', 'payment_date': '2026-07-31'}
+2026-12-20 20:23:29 [INFO] - [AMOUNT] ERAA.JK 2026-07-08 raw=25.0 previous=19.0 ratio=1.316e+00 -> IDR
+2026-12-20 20:23:29 [INFO] - [FETCHING] {'symbol': 'ERAA.JK', 'date': '2026-07-08', 'dividend_original': 25.0, 'dividend': 25.0, 'recording_date': '2026-07-09', 'cum_date': '2026-07-07', 'updated_on': '2026-12-20 20:23:29', 'payment_date': '2026-07-31'}
+2026-12-20 20:23:29 [INFO] - [AMOUNT] GPRA.JK 2026-07-08 raw=1.0 previous=5.0 ratio=2.000e-01 -> IDR
+2026-12-20 20:23:29 [INFO] - [FETCHING] {'symbol': 'GPRA.JK', 'date': '2026-07-08', 'dividend_original': 1.0, 'dividend': 1.0, 'recording_date': '2026-07-09', 'cum_date': '2026-07-07', 'updated_on': '2026-12-20 20:23:29', 'payment_date': '2026-07-31'}
+2026-12-20 20:23:29 [INFO] - [AMOUNT] IMAS.JK 2026-07-08 raw=4.0 previous=4.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:29 [INFO] - [FETCHING] {'symbol': 'IMAS.JK', 'date': '2026-07-08', 'dividend_original': 4.0, 'dividend': 4.0, 'recording_date': '2026-07-09', 'cum_date': '2026-07-07', 'updated_on': '2026-12-20 20:23:29', 'payment_date': '2026-07-31'}
+2026-12-20 20:23:29 [INFO] - [AMOUNT] IMJS.JK 2026-07-08 raw=0.35 previous=0.35 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:29 [INFO] - [FETCHING] {'symbol': 'IMJS.JK', 'date': '2026-07-08', 'dividend_original': 0.35, 'dividend': 0.35, 'recording_date': '2026-07-09', 'cum_date': '2026-07-07', 'updated_on': '2026-12-20 20:23:29', 'payment_date': '2026-07-31'}
+2026-12-20 20:23:30 [INFO] - [AMOUNT] REAL.JK 2026-07-08 raw=0.005 previous=0.16 ratio=3.125e-02 -> IDR
+2026-12-20 20:23:30 [INFO] - [FETCHING] {'symbol': 'REAL.JK', 'date': '2026-07-08', 'dividend_original': 0.005, 'dividend': 0.005, 'recording_date': '2026-07-09', 'cum_date': '2026-07-07', 'updated_on': '2026-12-20 20:23:30', 'payment_date': '2026-07-21'}
+2026-12-20 20:23:30 [INFO] - [AMOUNT] RUIS.JK 2026-07-08 raw=6.0 previous=3.5 ratio=1.714e+00 -> IDR
+2026-12-20 20:23:30 [INFO] - [FETCHING] {'symbol': 'RUIS.JK', 'date': '2026-07-08', 'dividend_original': 6.0, 'dividend': 6.0, 'recording_date': '2026-07-09', 'cum_date': '2026-07-07', 'updated_on': '2026-12-20 20:23:30', 'payment_date': '2026-07-30'}
+2026-12-20 20:23:30 [INFO] - [AMOUNT] AMFG.JK 2026-07-07 raw=80.0 previous=80.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:30 [INFO] - [FETCHING] {'symbol': 'AMFG.JK', 'date': '2026-07-07', 'dividend_original': 80.0, 'dividend': 80.0, 'recording_date': '2026-07-08', 'cum_date': '2026-07-06', 'updated_on': '2026-12-20 20:23:30', 'payment_date': '2026-07-29'}
+2026-12-20 20:23:30 [INFO] - [AMOUNT] ASDM.JK 2026-07-07 raw=32.0 previous=50.0 ratio=6.400e-01 -> IDR
+2026-12-20 20:23:30 [INFO] - [FETCHING] {'symbol': 'ASDM.JK', 'date': '2026-07-07', 'dividend_original': 32.0, 'dividend': 32.0, 'recording_date': '2026-07-08', 'cum_date': '2026-07-06', 'updated_on': '2026-12-20 20:23:30', 'payment_date': '2026-07-30'}
+2026-12-20 20:23:30 [INFO] - [AMOUNT] CTRA.JK 2026-07-07 raw=36.0 previous=24.0 ratio=1.500e+00 -> IDR
+2026-12-20 20:23:30 [INFO] - [FETCHING] {'symbol': 'CTRA.JK', 'date': '2026-07-07', 'dividend_original': 36.0, 'dividend': 36.0, 'recording_date': '2026-07-08', 'cum_date': '2026-07-06', 'updated_on': '2026-12-20 20:23:30', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:31 [INFO] - [AMOUNT] FAPA.JK 2026-07-07 raw=70.0 no previous dividend, treated as IDR
+2026-12-20 20:23:31 [INFO] - [FETCHING] {'symbol': 'FAPA.JK', 'date': '2026-07-07', 'dividend_original': 70.0, 'dividend': 70.0, 'recording_date': '2026-07-08', 'cum_date': '2026-07-06', 'updated_on': '2026-12-20 20:23:31', 'payment_date': '2026-07-22'}
+2026-12-20 20:23:31 [INFO] - [AMOUNT] ICBP.JK 2026-07-07 raw=265.0 previous=250.0 ratio=1.060e+00 -> IDR
+2026-12-20 20:23:31 [INFO] - [FETCHING] {'symbol': 'ICBP.JK', 'date': '2026-07-07', 'dividend_original': 265.0, 'dividend': 265.0, 'recording_date': '2026-07-08', 'cum_date': '2026-07-06', 'updated_on': '2026-12-20 20:23:31', 'payment_date': '2026-07-28'}
+2026-12-20 20:23:31 [INFO] - [AMOUNT] INDF.JK 2026-07-07 raw=290.0 previous=280.0 ratio=1.036e+00 -> IDR
+2026-12-20 20:23:31 [INFO] - [FETCHING] {'symbol': 'INDF.JK', 'date': '2026-07-07', 'dividend_original': 290.0, 'dividend': 290.0, 'recording_date': '2026-07-08', 'cum_date': '2026-07-06', 'updated_on': '2026-12-20 20:23:31', 'payment_date': '2026-07-29'}
+2026-12-20 20:23:31 [INFO] - [AMOUNT] PTPW.JK 2026-07-07 raw=5.694 previous=5.694 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:31 [INFO] - [FETCHING] {'symbol': 'PTPW.JK', 'date': '2026-07-07', 'dividend_original': 5.694, 'dividend': 5.694, 'recording_date': '2026-07-08', 'cum_date': '2026-07-06', 'updated_on': '2026-12-20 20:23:31', 'payment_date': '2026-07-30'}
+2026-12-20 20:23:31 [INFO] - [AMOUNT] SGRO.JK 2026-07-07 raw=193.0 previous=330.0 ratio=5.848e-01 -> IDR
+2026-12-20 20:23:31 [INFO] - [FETCHING] {'symbol': 'SGRO.JK', 'date': '2026-07-07', 'dividend_original': 193.0, 'dividend': 193.0, 'recording_date': '2026-07-08', 'cum_date': '2026-07-06', 'updated_on': '2026-12-20 20:23:31', 'payment_date': '2026-07-28'}
+2026-12-20 20:23:32 [INFO] - [AMOUNT] TCPI.JK 2026-07-07 raw=6.5 previous=5.0 ratio=1.300e+00 -> IDR
+2026-12-20 20:23:32 [INFO] - [FETCHING] {'symbol': 'TCPI.JK', 'date': '2026-07-07', 'dividend_original': 6.5, 'dividend': 6.5, 'recording_date': '2026-07-08', 'cum_date': '2026-07-06', 'updated_on': '2026-12-20 20:23:32', 'payment_date': '2026-07-30'}
+2026-12-20 20:23:32 [INFO] - [AMOUNT] TRUS.JK 2026-07-07 raw=60.0 previous=15.0 ratio=4.000e+00 -> IDR
+2026-12-20 20:23:32 [INFO] - [FETCHING] {'symbol': 'TRUS.JK', 'date': '2026-07-07', 'dividend_original': 60.0, 'dividend': 60.0, 'recording_date': '2026-07-08', 'cum_date': '2026-07-06', 'updated_on': '2026-12-20 20:23:32', 'payment_date': '2026-07-30'}
+2026-12-20 20:23:32 [INFO] - [AMOUNT] APII.JK 2026-07-06 raw=4.0 no previous dividend, treated as IDR
+2026-12-20 20:23:32 [INFO] - [FETCHING] {'symbol': 'APII.JK', 'date': '2026-07-06', 'dividend_original': 4.0, 'dividend': 4.0, 'recording_date': '2026-07-07', 'cum_date': '2026-07-03', 'updated_on': '2026-12-20 20:23:32', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:32 [INFO] - [AMOUNT] BBHI.JK 2026-07-06 raw=13.28 previous=10.74 ratio=1.236e+00 -> IDR
+2026-12-20 20:23:32 [INFO] - [FETCHING] {'symbol': 'BBHI.JK', 'date': '2026-07-06', 'dividend_original': 13.28, 'dividend': 13.28, 'recording_date': '2026-07-07', 'cum_date': '2026-07-03', 'updated_on': '2026-12-20 20:23:32', 'payment_date': '2026-07-15'}
+2026-12-20 20:23:32 [INFO] - [AMOUNT] BRPT.JK 2026-07-06 raw=1.63 previous=0.873 ratio=1.867e+00 -> IDR
+2026-12-20 20:23:32 [INFO] - [FETCHING] {'symbol': 'BRPT.JK', 'date': '2026-07-06', 'dividend_original': 1.63, 'dividend': 1.63, 'recording_date': '2026-07-07', 'cum_date': '2026-07-03', 'updated_on': '2026-12-20 20:23:32', 'payment_date': '2026-07-29'}
+2026-12-20 20:23:33 [INFO] - [AMOUNT] CBPE.JK 2026-07-06 raw=1.0 previous=1.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:33 [INFO] - [FETCHING] {'symbol': 'CBPE.JK', 'date': '2026-07-06', 'dividend_original': 1.0, 'dividend': 1.0, 'recording_date': '2026-07-07', 'cum_date': '2026-07-03', 'updated_on': '2026-12-20 20:23:33', 'payment_date': '2026-07-29'}
+2026-12-20 20:23:33 [INFO] - [AMOUNT] CSAP.JK 2026-07-06 raw=4.0 previous=6.5 ratio=6.154e-01 -> IDR
+2026-12-20 20:23:33 [INFO] - [FETCHING] {'symbol': 'CSAP.JK', 'date': '2026-07-06', 'dividend_original': 4.0, 'dividend': 4.0, 'recording_date': '2026-07-07', 'cum_date': '2026-07-03', 'updated_on': '2026-12-20 20:23:33', 'payment_date': '2026-07-29'}
+2026-12-20 20:23:33 [INFO] - [AMOUNT] CSIS.JK 2026-07-06 raw=3.0 no previous dividend, treated as IDR
+2026-12-20 20:23:33 [INFO] - [FETCHING] {'symbol': 'CSIS.JK', 'date': '2026-07-06', 'dividend_original': 3.0, 'dividend': 3.0, 'recording_date': '2026-07-07', 'cum_date': '2026-07-03', 'updated_on': '2026-12-20 20:23:33', 'payment_date': '2026-07-15'}
+2026-12-20 20:23:33 [INFO] - [AMOUNT] DLTA.JK 2026-07-06 raw=181.0 previous=172.0 ratio=1.052e+00 -> IDR
+2026-12-20 20:23:33 [INFO] - [FETCHING] {'symbol': 'DLTA.JK', 'date': '2026-07-06', 'dividend_original': 181.0, 'dividend': 181.0, 'recording_date': '2026-07-07', 'cum_date': '2026-07-03', 'updated_on': '2026-12-20 20:23:33', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:33 [INFO] - [AMOUNT] GTSI.JK 2026-07-06 raw=1.0 previous=1.5 ratio=6.667e-01 -> IDR
+2026-12-20 20:23:33 [INFO] - [FETCHING] {'symbol': 'GTSI.JK', 'date': '2026-07-06', 'dividend_original': 1.0, 'dividend': 1.0, 'recording_date': '2026-07-07', 'cum_date': '2026-07-03', 'updated_on': '2026-12-20 20:23:33', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:34 [INFO] - [AMOUNT] LSIP.JK 2026-07-06 raw=83.0 previous=65.0 ratio=1.277e+00 -> IDR
+2026-12-20 20:23:34 [INFO] - [FETCHING] {'symbol': 'LSIP.JK', 'date': '2026-07-06', 'dividend_original': 83.0, 'dividend': 83.0, 'recording_date': '2026-07-07', 'cum_date': '2026-07-03', 'updated_on': '2026-12-20 20:23:34', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:35 [INFO] - Fetching page 4...
+2026-12-20 20:23:36 [INFO] - [AMOUNT] PART.JK 2026-07-06 raw=2.119352444983 previous=1.709 ratio=1.240e+00 -> IDR
+2026-12-20 20:23:36 [INFO] - [FETCHING] {'symbol': 'PART.JK', 'date': '2026-07-06', 'dividend_original': 2.119352444983, 'dividend': 2.119352444983, 'recording_date': '2026-07-07', 'cum_date': '2026-07-03', 'updated_on': '2026-12-20 20:23:36', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:36 [INFO] - [AMOUNT] SIMP.JK 2026-07-06 raw=26.0 previous=20.0 ratio=1.300e+00 -> IDR
+2026-12-20 20:23:36 [INFO] - [FETCHING] {'symbol': 'SIMP.JK', 'date': '2026-07-06', 'dividend_original': 26.0, 'dividend': 26.0, 'recording_date': '2026-07-07', 'cum_date': '2026-07-03', 'updated_on': '2026-12-20 20:23:36', 'payment_date': '2026-07-28'}
+2026-12-20 20:23:36 [INFO] - [AMOUNT] ALDO.JK 2026-07-03 raw=0.5 previous=0.5 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:36 [INFO] - [FETCHING] {'symbol': 'ALDO.JK', 'date': '2026-07-03', 'dividend_original': 0.5, 'dividend': 0.5, 'recording_date': '2026-07-06', 'cum_date': '2026-07-02', 'updated_on': '2026-12-20 20:23:36', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:36 [INFO] - [AMOUNT] BPFI.JK 2026-07-03 raw=7.96 previous=9.89 ratio=8.049e-01 -> IDR
+2026-12-20 20:23:36 [INFO] - [FETCHING] {'symbol': 'BPFI.JK', 'date': '2026-07-03', 'dividend_original': 7.96, 'dividend': 7.96, 'recording_date': '2026-07-06', 'cum_date': '2026-07-02', 'updated_on': '2026-12-20 20:23:36', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:36 [INFO] - [AMOUNT] BREN.JK 2026-07-03 raw=4.0933 previous=3.78334 ratio=1.082e+00 -> IDR
+2026-12-20 20:23:36 [INFO] - [FETCHING] {'symbol': 'BREN.JK', 'date': '2026-07-03', 'dividend_original': 4.0933, 'dividend': 4.0933, 'recording_date': '2026-07-06', 'cum_date': '2026-07-02', 'updated_on': '2026-12-20 20:23:36', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:37 [INFO] - [AMOUNT] INDS.JK 2026-07-03 raw=5.0 previous=8.0 ratio=6.250e-01 -> IDR
+2026-12-20 20:23:37 [INFO] - [FETCHING] {'symbol': 'INDS.JK', 'date': '2026-07-03', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-07-06', 'cum_date': '2026-07-02', 'updated_on': '2026-12-20 20:23:37', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:37 [INFO] - [AMOUNT] JECC.JK 2026-07-03 raw=40.0 previous=10.0 ratio=4.000e+00 -> IDR
+2026-12-20 20:23:37 [INFO] - [FETCHING] {'symbol': 'JECC.JK', 'date': '2026-07-03', 'dividend_original': 40.0, 'dividend': 40.0, 'recording_date': '2026-07-06', 'cum_date': '2026-07-02', 'updated_on': '2026-12-20 20:23:37', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:37 [INFO] - [AMOUNT] KBLI.JK 2026-07-03 raw=20.0 previous=17.0 ratio=1.176e+00 -> IDR
+2026-12-20 20:23:37 [INFO] - [FETCHING] {'symbol': 'KBLI.JK', 'date': '2026-07-03', 'dividend_original': 20.0, 'dividend': 20.0, 'recording_date': '2026-07-06', 'cum_date': '2026-07-02', 'updated_on': '2026-12-20 20:23:37', 'payment_date': '2026-07-23'}
+2026-12-20 20:23:37 [INFO] - [AMOUNT] MAPA.JK 2026-07-03 raw=4.0 previous=4.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:37 [INFO] - [FETCHING] {'symbol': 'MAPA.JK', 'date': '2026-07-03', 'dividend_original': 4.0, 'dividend': 4.0, 'recording_date': '2026-07-06', 'cum_date': '2026-07-02', 'updated_on': '2026-12-20 20:23:37', 'payment_date': '2026-07-22'}
+2026-12-20 20:23:37 [INFO] - [AMOUNT] MAPI.JK 2026-07-03 raw=10.0 previous=10.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:37 [INFO] - [FETCHING] {'symbol': 'MAPI.JK', 'date': '2026-07-03', 'dividend_original': 10.0, 'dividend': 10.0, 'recording_date': '2026-07-06', 'cum_date': '2026-07-02', 'updated_on': '2026-12-20 20:23:37', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:38 [INFO] - [AMOUNT] PDPP.JK 2026-07-03 raw=2.257983007 previous=1.17 ratio=1.930e+00 -> IDR
+2026-12-20 20:23:38 [INFO] - [FETCHING] {'symbol': 'PDPP.JK', 'date': '2026-07-03', 'dividend_original': 2.257983007, 'dividend': 2.257983007, 'recording_date': '2026-07-06', 'cum_date': '2026-07-02', 'updated_on': '2026-12-20 20:23:38', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:38 [INFO] - [AMOUNT] PMJS.JK 2026-07-03 raw=3.5 previous=3.2 ratio=1.094e+00 -> IDR
+2026-12-20 20:23:38 [INFO] - [FETCHING] {'symbol': 'PMJS.JK', 'date': '2026-07-03', 'dividend_original': 3.5, 'dividend': 3.5, 'recording_date': '2026-07-06', 'cum_date': '2026-07-02', 'updated_on': '2026-12-20 20:23:38', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:38 [INFO] - [AMOUNT] SMDR.JK 2026-07-03 raw=9.5 previous=2.5 ratio=3.800e+00 -> IDR
+2026-12-20 20:23:38 [INFO] - [FETCHING] {'symbol': 'SMDR.JK', 'date': '2026-07-03', 'dividend_original': 9.5, 'dividend': 9.5, 'recording_date': '2026-07-06', 'cum_date': '2026-07-02', 'updated_on': '2026-12-20 20:23:38', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:38 [INFO] - [AMOUNT] SOCI.JK 2026-07-03 raw=2.0 previous=2.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:38 [INFO] - [FETCHING] {'symbol': 'SOCI.JK', 'date': '2026-07-03', 'dividend_original': 2.0, 'dividend': 2.0, 'recording_date': '2026-07-06', 'cum_date': '2026-07-02', 'updated_on': '2026-12-20 20:23:38', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:38 [INFO] - [AMOUNT] ERAL.JK 2026-07-02 raw=8.0 previous=8.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:38 [INFO] - [FETCHING] {'symbol': 'ERAL.JK', 'date': '2026-07-02', 'dividend_original': 8.0, 'dividend': 8.0, 'recording_date': '2026-07-03', 'cum_date': '2026-07-01', 'updated_on': '2026-12-20 20:23:38', 'payment_date': '2026-07-23'}
+2026-12-20 20:23:38 [INFO] - [AMOUNT] GGRM.JK 2026-07-02 raw=800.0 previous=500.0 ratio=1.600e+00 -> IDR
+2026-12-20 20:23:38 [INFO] - [FETCHING] {'symbol': 'GGRM.JK', 'date': '2026-07-02', 'dividend_original': 800.0, 'dividend': 800.0, 'recording_date': '2026-07-03', 'cum_date': '2026-07-01', 'updated_on': '2026-12-20 20:23:38', 'payment_date': '2026-07-23'}
+2026-12-20 20:23:39 [INFO] - [AMOUNT] INKP.JK 2026-07-02 raw=75.0 previous=50.0 ratio=1.500e+00 -> IDR
+2026-12-20 20:23:39 [INFO] - [FETCHING] {'symbol': 'INKP.JK', 'date': '2026-07-02', 'dividend_original': 75.0, 'dividend': 75.0, 'recording_date': '2026-07-03', 'cum_date': '2026-07-01', 'updated_on': '2026-12-20 20:23:39', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:39 [INFO] - [AMOUNT] IPCM.JK 2026-07-02 raw=19.35 previous=4.4 ratio=4.398e+00 -> IDR
+2026-12-20 20:23:39 [INFO] - [FETCHING] {'symbol': 'IPCM.JK', 'date': '2026-07-02', 'dividend_original': 19.35, 'dividend': 19.35, 'recording_date': '2026-07-03', 'cum_date': '2026-07-01', 'updated_on': '2026-12-20 20:23:39', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:39 [INFO] - [AMOUNT] MDKA.JK 2026-07-02 raw=12.285192 no previous dividend, treated as IDR
+2026-12-20 20:23:39 [INFO] - [FETCHING] {'symbol': 'MDKA.JK', 'date': '2026-07-02', 'dividend_original': 12.285192, 'dividend': 12.285192, 'recording_date': '2026-07-03', 'cum_date': '2026-07-01', 'updated_on': '2026-12-20 20:23:39', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:39 [INFO] - [AMOUNT] RAJA.JK 2026-07-02 raw=40.0 previous=5.0 ratio=8.000e+00 -> IDR
+2026-12-20 20:23:39 [INFO] - [FETCHING] {'symbol': 'RAJA.JK', 'date': '2026-07-02', 'dividend_original': 40.0, 'dividend': 40.0, 'recording_date': '2026-07-03', 'cum_date': '2026-07-01', 'updated_on': '2026-12-20 20:23:39', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:40 [INFO] - [AMOUNT] RDTX.JK 2026-07-02 raw=388.0 previous=10.0 ratio=3.880e+01 -> IDR
+2026-12-20 20:23:40 [INFO] - [FETCHING] {'symbol': 'RDTX.JK', 'date': '2026-07-02', 'dividend_original': 388.0, 'dividend': 388.0, 'recording_date': '2026-07-03', 'cum_date': '2026-07-01', 'updated_on': '2026-12-20 20:23:40', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:40 [INFO] - [AMOUNT] TALF.JK 2026-07-02 raw=8.0 previous=3.0 ratio=2.667e+00 -> IDR
+2026-12-20 20:23:40 [INFO] - [FETCHING] {'symbol': 'TALF.JK', 'date': '2026-07-02', 'dividend_original': 8.0, 'dividend': 8.0, 'recording_date': '2026-07-03', 'cum_date': '2026-07-01', 'updated_on': '2026-12-20 20:23:40', 'payment_date': '2026-07-23'}
+2026-12-20 20:23:40 [INFO] - [AMOUNT] TKIM.JK 2026-07-02 raw=30.0 previous=25.0 ratio=1.200e+00 -> IDR
+2026-12-20 20:23:40 [INFO] - [FETCHING] {'symbol': 'TKIM.JK', 'date': '2026-07-02', 'dividend_original': 30.0, 'dividend': 30.0, 'recording_date': '2026-07-03', 'cum_date': '2026-07-01', 'updated_on': '2026-12-20 20:23:40', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:40 [INFO] - [AMOUNT] ACRO.JK 2026-07-01 raw=3.13 previous=10.14 ratio=3.087e-01 -> IDR
+2026-12-20 20:23:40 [INFO] - [FETCHING] {'symbol': 'ACRO.JK', 'date': '2026-07-01', 'dividend_original': 3.13, 'dividend': 3.13, 'recording_date': '2026-07-02', 'cum_date': '2026-06-30', 'updated_on': '2026-12-20 20:23:40', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:40 [INFO] - [AMOUNT] CLEO.JK 2026-07-01 raw=2.5 previous=5.0 ratio=5.000e-01 -> IDR
+2026-12-20 20:23:40 [INFO] - [FETCHING] {'symbol': 'CLEO.JK', 'date': '2026-07-01', 'dividend_original': 2.5, 'dividend': 2.5, 'recording_date': '2026-07-02', 'cum_date': '2026-06-30', 'updated_on': '2026-12-20 20:23:40', 'payment_date': '2026-07-22'}
+2026-12-20 20:23:41 [INFO] - [AMOUNT] MHKI.JK 2026-07-01 raw=2.66 previous=2.15 ratio=1.237e+00 -> IDR
+2026-12-20 20:23:41 [INFO] - [FETCHING] {'symbol': 'MHKI.JK', 'date': '2026-07-01', 'dividend_original': 2.66, 'dividend': 2.66, 'recording_date': '2026-07-02', 'cum_date': '2026-06-30', 'updated_on': '2026-12-20 20:23:41', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:41 [INFO] - [AMOUNT] MKAP.JK 2026-07-01 raw=5.0 previous=3.0 ratio=1.667e+00 -> IDR
+2026-12-20 20:23:41 [INFO] - [FETCHING] {'symbol': 'MKAP.JK', 'date': '2026-07-01', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-07-02', 'cum_date': '2026-06-30', 'updated_on': '2026-12-20 20:23:41', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:41 [INFO] - [AMOUNT] SUNI.JK 2026-07-01 raw=10.39 previous=20.78 ratio=5.000e-01 -> IDR
+2026-12-20 20:23:41 [INFO] - [FETCHING] {'symbol': 'SUNI.JK', 'date': '2026-07-01', 'dividend_original': 10.39, 'dividend': 10.39, 'recording_date': '2026-07-02', 'cum_date': '2026-06-30', 'updated_on': '2026-12-20 20:23:41', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:41 [INFO] - [AMOUNT] TRIM.JK 2026-07-01 raw=1.0 no previous dividend, treated as IDR
+2026-12-20 20:23:41 [INFO] - [FETCHING] {'symbol': 'TRIM.JK', 'date': '2026-07-01', 'dividend_original': 1.0, 'dividend': 1.0, 'recording_date': '2026-07-02', 'cum_date': '2026-06-30', 'updated_on': '2026-12-20 20:23:41', 'payment_date': '2026-07-24'}
+2026-12-20 20:23:41 [INFO] - [AMOUNT] BESS.JK 2026-06-30 raw=4.36 no previous dividend, treated as IDR
+2026-12-20 20:23:41 [INFO] - [FETCHING] {'symbol': 'BESS.JK', 'date': '2026-06-30', 'dividend_original': 4.36, 'dividend': 4.36, 'recording_date': '2026-07-01', 'cum_date': '2026-06-29', 'updated_on': '2026-12-20 20:23:41', 'payment_date': '2026-07-21'}
+2026-12-20 20:23:42 [INFO] - [AMOUNT] DMND.JK 2026-06-30 raw=7.5 previous=7.0 ratio=1.071e+00 -> IDR
+2026-12-20 20:23:42 [INFO] - [FETCHING] {'symbol': 'DMND.JK', 'date': '2026-06-30', 'dividend_original': 7.5, 'dividend': 7.5, 'recording_date': '2026-07-01', 'cum_date': '2026-06-29', 'updated_on': '2026-12-20 20:23:42', 'payment_date': '2026-07-22'}
+2026-12-20 20:23:42 [INFO] - [AMOUNT] DVLA.JK 2026-06-30 raw=64.0 previous=41.0 ratio=1.561e+00 -> IDR
+2026-12-20 20:23:42 [INFO] - [FETCHING] {'symbol': 'DVLA.JK', 'date': '2026-06-30', 'dividend_original': 64.0, 'dividend': 64.0, 'recording_date': '2026-07-01', 'cum_date': '2026-06-29', 'updated_on': '2026-12-20 20:23:42', 'payment_date': '2026-07-22'}
+2026-12-20 20:23:42 [INFO] - [AMOUNT] IDPR.JK 2026-06-30 raw=5.0 previous=5.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:42 [INFO] - [FETCHING] {'symbol': 'IDPR.JK', 'date': '2026-06-30', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-07-01', 'cum_date': '2026-06-29', 'updated_on': '2026-12-20 20:23:42', 'payment_date': '2026-07-17'}
+2026-12-20 20:23:42 [INFO] - [AMOUNT] PANS.JK 2026-06-30 raw=250.0 previous=150.0 ratio=1.667e+00 -> IDR
+2026-12-20 20:23:42 [INFO] - [FETCHING] {'symbol': 'PANS.JK', 'date': '2026-06-30', 'dividend_original': 250.0, 'dividend': 250.0, 'recording_date': '2026-07-01', 'cum_date': '2026-06-29', 'updated_on': '2026-12-20 20:23:42', 'payment_date': '2026-07-15'}
+2026-12-20 20:23:42 [INFO] - [AMOUNT] SSIA.JK 2026-06-30 raw=5.0 previous=15.0 ratio=3.333e-01 -> IDR
+2026-12-20 20:23:42 [INFO] - [FETCHING] {'symbol': 'SSIA.JK', 'date': '2026-06-30', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-07-01', 'cum_date': '2026-06-29', 'updated_on': '2026-12-20 20:23:42', 'payment_date': '2026-07-23'}
+2026-12-20 20:23:43 [INFO] - [AMOUNT] SWID.JK 2026-06-30 raw=2.24 previous=0.93924 ratio=2.385e+00 -> IDR
+2026-12-20 20:23:43 [INFO] - [FETCHING] {'symbol': 'SWID.JK', 'date': '2026-06-30', 'dividend_original': 2.24, 'dividend': 2.24, 'recording_date': '2026-07-01', 'cum_date': '2026-06-29', 'updated_on': '2026-12-20 20:23:43', 'payment_date': '2026-07-22'}
+2026-12-20 20:23:43 [INFO] - [AMOUNT] TBLA.JK 2026-06-30 raw=60.0 previous=12.0 ratio=5.000e+00 -> IDR
+2026-12-20 20:23:43 [INFO] - [FETCHING] {'symbol': 'TBLA.JK', 'date': '2026-06-30', 'dividend_original': 60.0, 'dividend': 60.0, 'recording_date': '2026-07-01', 'cum_date': '2026-06-29', 'updated_on': '2026-12-20 20:23:43', 'payment_date': '2026-07-22'}
+2026-12-20 20:23:43 [INFO] - [AMOUNT] ALII.JK 2026-06-29 raw=13.0 previous=4.5 ratio=2.889e+00 -> IDR
+2026-12-20 20:23:43 [INFO] - [FETCHING] {'symbol': 'ALII.JK', 'date': '2026-06-29', 'dividend_original': 13.0, 'dividend': 13.0, 'recording_date': '2026-06-30', 'cum_date': '2026-06-26', 'updated_on': '2026-12-20 20:23:43', 'payment_date': '2026-07-20'}
+2026-12-20 20:23:43 [INFO] - [AMOUNT] AMAR.JK 2026-06-29 raw=6.11 previous=1.54 ratio=3.968e+00 -> IDR
+2026-12-20 20:23:43 [INFO] - [FETCHING] {'symbol': 'AMAR.JK', 'date': '2026-06-29', 'dividend_original': 6.11, 'dividend': 6.11, 'recording_date': '2026-06-30', 'cum_date': '2026-06-26', 'updated_on': '2026-12-20 20:23:43', 'payment_date': '2026-07-17'}
+2026-12-20 20:23:43 [INFO] - [AMOUNT] BIRD.JK 2026-06-29 raw=166.0 previous=120.0 ratio=1.383e+00 -> IDR
+2026-12-20 20:23:43 [INFO] - [FETCHING] {'symbol': 'BIRD.JK', 'date': '2026-06-29', 'dividend_original': 166.0, 'dividend': 166.0, 'recording_date': '2026-06-30', 'cum_date': '2026-06-26', 'updated_on': '2026-12-20 20:23:43', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:43 [INFO] - [AMOUNT] CFIN.JK 2026-06-29 raw=50.0 previous=50.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:43 [INFO] - [FETCHING] {'symbol': 'CFIN.JK', 'date': '2026-06-29', 'dividend_original': 50.0, 'dividend': 50.0, 'recording_date': '2026-06-30', 'cum_date': '2026-06-26', 'updated_on': '2026-12-20 20:23:43', 'payment_date': '2026-07-22'}
+2026-12-20 20:23:43 [INFO] - [AMOUNT] DMMX.JK 2026-06-29 raw=5.5 no previous dividend, treated as IDR
+2026-12-20 20:23:43 [INFO] - [FETCHING] {'symbol': 'DMMX.JK', 'date': '2026-06-29', 'dividend_original': 5.5, 'dividend': 5.5, 'recording_date': '2026-06-30', 'cum_date': '2026-06-26', 'updated_on': '2026-12-20 20:23:43', 'payment_date': '2026-07-22'}
+2026-12-20 20:23:44 [INFO] - [AMOUNT] ESSA.JK 2026-06-29 raw=52.0 previous=10.0 ratio=5.200e+00 -> IDR
+2026-12-20 20:23:44 [INFO] - [FETCHING] {'symbol': 'ESSA.JK', 'date': '2026-06-29', 'dividend_original': 52.0, 'dividend': 52.0, 'recording_date': '2026-06-30', 'cum_date': '2026-06-26', 'updated_on': '2026-12-20 20:23:44', 'payment_date': '2026-07-15'}
+2026-12-20 20:23:44 [INFO] - [AMOUNT] KKGI.JK 2026-06-29 raw=12.0 previous=17.0 ratio=7.059e-01 -> IDR
+2026-12-20 20:23:44 [INFO] - [FETCHING] {'symbol': 'KKGI.JK', 'date': '2026-06-29', 'dividend_original': 12.0, 'dividend': 12.0, 'recording_date': '2026-06-30', 'cum_date': '2026-06-26', 'updated_on': '2026-12-20 20:23:44', 'payment_date': '2026-07-20'}
+2026-12-20 20:23:44 [INFO] - [AMOUNT] SAMF.JK 2026-06-29 raw=10.5 previous=19.0 ratio=5.526e-01 -> IDR
+2026-12-20 20:23:44 [INFO] - [FETCHING] {'symbol': 'SAMF.JK', 'date': '2026-06-29', 'dividend_original': 10.5, 'dividend': 10.5, 'recording_date': '2026-06-30', 'cum_date': '2026-06-26', 'updated_on': '2026-12-20 20:23:44', 'payment_date': '2026-07-22'}
+2026-12-20 20:23:44 [INFO] - [AMOUNT] ASSA.JK 2026-06-26 raw=30.0 previous=20.0 ratio=1.500e+00 -> IDR
+2026-12-20 20:23:44 [INFO] - [FETCHING] {'symbol': 'ASSA.JK', 'date': '2026-06-26', 'dividend_original': 30.0, 'dividend': 30.0, 'recording_date': '2026-06-29', 'cum_date': '2026-06-25', 'updated_on': '2026-12-20 20:23:44', 'payment_date': '2026-07-17'}
+2026-12-20 20:23:44 [INFO] - [AMOUNT] CLPI.JK 2026-06-26 raw=170.51 previous=139.21 ratio=1.225e+00 -> IDR
+2026-12-20 20:23:44 [INFO] - [FETCHING] {'symbol': 'CLPI.JK', 'date': '2026-06-26', 'dividend_original': 170.51, 'dividend': 170.51, 'recording_date': '2026-06-29', 'cum_date': '2026-06-25', 'updated_on': '2026-12-20 20:23:44', 'payment_date': '2026-07-17'}
+2026-12-20 20:23:44 [INFO] - [AMOUNT] DOSS.JK 2026-06-26 raw=3.0 previous=3.75 ratio=8.000e-01 -> IDR
+2026-12-20 20:23:44 [INFO] - [FETCHING] {'symbol': 'DOSS.JK', 'date': '2026-06-26', 'dividend_original': 3.0, 'dividend': 3.0, 'recording_date': '2026-06-29', 'cum_date': '2026-06-25', 'updated_on': '2026-12-20 20:23:44', 'payment_date': '2026-07-17'}
+2026-12-20 20:23:44 [INFO] - [AMOUNT] DUTI.JK 2026-06-26 raw=480.0 previous=380.0 ratio=1.263e+00 -> IDR
+2026-12-20 20:23:44 [INFO] - [FETCHING] {'symbol': 'DUTI.JK', 'date': '2026-06-26', 'dividend_original': 480.0, 'dividend': 480.0, 'recording_date': '2026-06-29', 'cum_date': '2026-06-25', 'updated_on': '2026-12-20 20:23:44', 'payment_date': '2026-07-16'}
+2026-12-20 20:23:45 [INFO] - [AMOUNT] JARR.JK 2026-06-26 raw=6.5 previous=5.65 ratio=1.150e+00 -> IDR
+2026-12-20 20:23:45 [INFO] - [FETCHING] {'symbol': 'JARR.JK', 'date': '2026-06-26', 'dividend_original': 6.5, 'dividend': 6.5, 'recording_date': '2026-06-29', 'cum_date': '2026-06-25', 'updated_on': '2026-12-20 20:23:45', 'payment_date': '2026-07-17'}
+2026-12-20 20:23:46 [INFO] - Fetching page 5...
+2026-12-20 20:23:47 [INFO] - [AMOUNT] PALM.JK 2026-06-26 raw=3.2 previous=43.0 ratio=7.442e-02 -> IDR
+2026-12-20 20:23:47 [INFO] - [FETCHING] {'symbol': 'PALM.JK', 'date': '2026-06-26', 'dividend_original': 3.2, 'dividend': 3.2, 'recording_date': '2026-06-29', 'cum_date': '2026-06-25', 'updated_on': '2026-12-20 20:23:47', 'payment_date': '2026-07-17'}
+2026-12-20 20:23:47 [INFO] - [AMOUNT] PNBN.JK 2026-06-26 raw=42.0 previous=42.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:47 [INFO] - [FETCHING] {'symbol': 'PNBN.JK', 'date': '2026-06-26', 'dividend_original': 42.0, 'dividend': 42.0, 'recording_date': '2026-06-29', 'cum_date': '2026-06-25', 'updated_on': '2026-12-20 20:23:47', 'payment_date': '2026-07-17'}
+2026-12-20 20:23:47 [INFO] - [AMOUNT] BSSR.JK 2026-06-25 raw=486.13 previous=127.414 ratio=3.815e+00 -> IDR
+2026-12-20 20:23:47 [INFO] - [FETCHING] {'symbol': 'BSSR.JK', 'date': '2026-06-25', 'dividend_original': 486.13, 'dividend': 486.13, 'recording_date': '2026-06-26', 'cum_date': '2026-06-24', 'updated_on': '2026-12-20 20:23:47', 'payment_date': '2026-07-08'}
+2026-12-20 20:23:47 [INFO] - [AMOUNT] CGAS.JK 2026-06-25 raw=4.0 previous=2.65 ratio=1.509e+00 -> IDR
+2026-12-20 20:23:47 [INFO] - [FETCHING] {'symbol': 'CGAS.JK', 'date': '2026-06-25', 'dividend_original': 4.0, 'dividend': 4.0, 'recording_date': '2026-06-26', 'cum_date': '2026-06-24', 'updated_on': '2026-12-20 20:23:47', 'payment_date': '2026-07-16'}
+2026-12-20 20:23:47 [INFO] - [AMOUNT] DMAS.JK 2026-06-25 raw=16.5 previous=29.0 ratio=5.690e-01 -> IDR
+2026-12-20 20:23:47 [INFO] - [FETCHING] {'symbol': 'DMAS.JK', 'date': '2026-06-25', 'dividend_original': 16.5, 'dividend': 16.5, 'recording_date': '2026-06-26', 'cum_date': '2026-06-24', 'updated_on': '2026-12-20 20:23:47', 'payment_date': '2026-07-09'}
+2026-12-20 20:23:47 [INFO] - [AMOUNT] SONA.JK 2026-06-25 raw=52.83 no previous dividend, treated as IDR
+2026-12-20 20:23:47 [INFO] - [FETCHING] {'symbol': 'SONA.JK', 'date': '2026-06-25', 'dividend_original': 52.83, 'dividend': 52.83, 'recording_date': '2026-06-26', 'cum_date': '2026-06-24', 'updated_on': '2026-12-20 20:23:47', 'payment_date': '2026-07-17'}
+2026-12-20 20:23:47 [INFO] - [AMOUNT] UCID.JK 2026-06-25 raw=6.6718435 previous=16.8621 ratio=3.957e-01 -> IDR
+2026-12-20 20:23:47 [INFO] - [FETCHING] {'symbol': 'UCID.JK', 'date': '2026-06-25', 'dividend_original': 6.6718435, 'dividend': 6.6718435, 'recording_date': '2026-06-26', 'cum_date': '2026-06-24', 'updated_on': '2026-12-20 20:23:47', 'payment_date': '2026-07-02'}
+2026-12-20 20:23:48 [INFO] - [AMOUNT] WINE.JK 2026-06-25 raw=3.5 previous=3.5 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:48 [INFO] - [FETCHING] {'symbol': 'WINE.JK', 'date': '2026-06-25', 'dividend_original': 3.5, 'dividend': 3.5, 'recording_date': '2026-06-26', 'cum_date': '2026-06-24', 'updated_on': '2026-12-20 20:23:48', 'payment_date': '2026-07-17'}
+2026-12-20 20:23:48 [INFO] - [AMOUNT] BDKR.JK 2026-06-24 raw=2.65 previous=1.0 ratio=2.650e+00 -> IDR
+2026-12-20 20:23:48 [INFO] - [FETCHING] {'symbol': 'BDKR.JK', 'date': '2026-06-24', 'dividend_original': 2.65, 'dividend': 2.65, 'recording_date': '2026-06-25', 'cum_date': '2026-06-23', 'updated_on': '2026-12-20 20:23:48', 'payment_date': '2026-07-17'}
+2026-12-20 20:23:48 [INFO] - [AMOUNT] GLVA.JK 2026-06-24 raw=10.0 previous=15.0 ratio=6.667e-01 -> IDR
+2026-12-20 20:23:48 [INFO] - [FETCHING] {'symbol': 'GLVA.JK', 'date': '2026-06-24', 'dividend_original': 10.0, 'dividend': 10.0, 'recording_date': '2026-06-25', 'cum_date': '2026-06-23', 'updated_on': '2026-12-20 20:23:48', 'payment_date': '2026-07-16'}
+2026-12-20 20:23:48 [INFO] - [AMOUNT] MTMH.JK 2026-06-24 raw=2.42 no previous dividend, treated as IDR
+2026-12-20 20:23:48 [INFO] - [FETCHING] {'symbol': 'MTMH.JK', 'date': '2026-06-24', 'dividend_original': 2.42, 'dividend': 2.42, 'recording_date': '2026-06-25', 'cum_date': '2026-06-23', 'updated_on': '2026-12-20 20:23:48', 'payment_date': '2026-07-15'}
+2026-12-20 20:23:48 [INFO] - [AMOUNT] NSSS.JK 2026-06-24 raw=5.0 previous=3.0 ratio=1.667e+00 -> IDR
+2026-12-20 20:23:48 [INFO] - [FETCHING] {'symbol': 'NSSS.JK', 'date': '2026-06-24', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-06-25', 'cum_date': '2026-06-23', 'updated_on': '2026-12-20 20:23:48', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:49 [INFO] - [AMOUNT] TBMS.JK 2026-06-24 raw=28.73 previous=57.29 ratio=5.015e-01 -> IDR
+2026-12-20 20:23:49 [INFO] - [FETCHING] {'symbol': 'TBMS.JK', 'date': '2026-06-24', 'dividend_original': 28.73, 'dividend': 28.73, 'recording_date': '2026-06-25', 'cum_date': '2026-06-23', 'updated_on': '2026-12-20 20:23:49', 'payment_date': '2026-07-15'}
+2026-12-20 20:23:49 [INFO] - [AMOUNT] TINS.JK 2026-06-24 raw=88.189 previous=63.73 ratio=1.384e+00 -> IDR
+2026-12-20 20:23:49 [INFO] - [FETCHING] {'symbol': 'TINS.JK', 'date': '2026-06-24', 'dividend_original': 88.189, 'dividend': 88.189, 'recording_date': '2026-06-25', 'cum_date': '2026-06-23', 'updated_on': '2026-12-20 20:23:49', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:49 [INFO] - [AMOUNT] AGII.JK 2026-06-23 raw=11.42 previous=8.56 ratio=1.334e+00 -> IDR
+2026-12-20 20:23:49 [INFO] - [FETCHING] {'symbol': 'AGII.JK', 'date': '2026-06-23', 'dividend_original': 11.42, 'dividend': 11.42, 'recording_date': '2026-06-24', 'cum_date': '2026-06-22', 'updated_on': '2026-12-20 20:23:49', 'payment_date': '2026-07-15'}
+2026-12-20 20:23:49 [INFO] - [AMOUNT] BATR.JK 2026-06-23 raw=2.0 previous=1.41 ratio=1.418e+00 -> IDR
+2026-12-20 20:23:49 [INFO] - [FETCHING] {'symbol': 'BATR.JK', 'date': '2026-06-23', 'dividend_original': 2.0, 'dividend': 2.0, 'recording_date': '2026-06-24', 'cum_date': '2026-06-22', 'updated_on': '2026-12-20 20:23:49', 'payment_date': '2026-07-15'}
+2026-12-20 20:23:49 [INFO] - [AMOUNT] BMHS.JK 2026-06-23 raw=1.03 previous=0.65 ratio=1.585e+00 -> IDR
+2026-12-20 20:23:49 [INFO] - [FETCHING] {'symbol': 'BMHS.JK', 'date': '2026-06-23', 'dividend_original': 1.03, 'dividend': 1.03, 'recording_date': '2026-06-24', 'cum_date': '2026-06-22', 'updated_on': '2026-12-20 20:23:49', 'payment_date': '2026-07-14'}
+2026-12-20 20:23:50 [INFO] - [AMOUNT] CEKA.JK 2026-06-23 raw=150.0 previous=150.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:50 [INFO] - [FETCHING] {'symbol': 'CEKA.JK', 'date': '2026-06-23', 'dividend_original': 150.0, 'dividend': 150.0, 'recording_date': '2026-06-24', 'cum_date': '2026-06-22', 'updated_on': '2026-12-20 20:23:50', 'payment_date': '2026-07-15'}
+2026-12-20 20:23:50 [INFO] - [AMOUNT] DGWG.JK 2026-06-23 raw=6.5 previous=9.0 ratio=7.222e-01 -> IDR
+2026-12-20 20:23:50 [INFO] - [FETCHING] {'symbol': 'DGWG.JK', 'date': '2026-06-23', 'dividend_original': 6.5, 'dividend': 6.5, 'recording_date': '2026-06-24', 'cum_date': '2026-06-22', 'updated_on': '2026-12-20 20:23:50', 'payment_date': '2026-07-15'}
+2026-12-20 20:23:50 [INFO] - [AMOUNT] ESTI.JK 2026-06-23 raw=2.0 previous=1.0 ratio=2.000e+00 -> IDR
+2026-12-20 20:23:50 [INFO] - [FETCHING] {'symbol': 'ESTI.JK', 'date': '2026-06-23', 'dividend_original': 2.0, 'dividend': 2.0, 'recording_date': '2026-06-24', 'cum_date': '2026-06-22', 'updated_on': '2026-12-20 20:23:50', 'payment_date': '2026-07-15'}
+2026-12-20 20:23:50 [INFO] - [AMOUNT] HGII.JK 2026-06-23 raw=0.43 previous=0.7 ratio=6.143e-01 -> IDR
+2026-12-20 20:23:50 [INFO] - [FETCHING] {'symbol': 'HGII.JK', 'date': '2026-06-23', 'dividend_original': 0.43, 'dividend': 0.43, 'recording_date': '2026-06-24', 'cum_date': '2026-06-22', 'updated_on': '2026-12-20 20:23:50', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:50 [INFO] - [AMOUNT] MDIY.JK 2026-06-23 raw=17.62 no previous dividend, treated as IDR
+2026-12-20 20:23:50 [INFO] - [FETCHING] {'symbol': 'MDIY.JK', 'date': '2026-06-23', 'dividend_original': 17.62, 'dividend': 17.62, 'recording_date': '2026-06-24', 'cum_date': '2026-06-22', 'updated_on': '2026-12-20 20:23:50', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:50 [INFO] - [AMOUNT] MKPI.JK 2026-06-23 raw=950.0 previous=728.0 ratio=1.305e+00 -> IDR
+2026-12-20 20:23:50 [INFO] - [FETCHING] {'symbol': 'MKPI.JK', 'date': '2026-06-23', 'dividend_original': 950.0, 'dividend': 950.0, 'recording_date': '2026-06-24', 'cum_date': '2026-06-22', 'updated_on': '2026-12-20 20:23:50', 'payment_date': '2026-07-15'}
+2026-12-20 20:23:51 [INFO] - [AMOUNT] PEHA.JK 2026-06-23 raw=5.01 previous=13.37 ratio=3.747e-01 -> IDR
+2026-12-20 20:23:51 [INFO] - [FETCHING] {'symbol': 'PEHA.JK', 'date': '2026-06-23', 'dividend_original': 5.01, 'dividend': 5.01, 'recording_date': '2026-06-24', 'cum_date': '2026-06-22', 'updated_on': '2026-12-20 20:23:51', 'payment_date': '2026-07-15'}
+2026-12-20 20:23:51 [INFO] - [AMOUNT] PTBA.JK 2026-06-23 raw=114.508 previous=332.437 ratio=3.445e-01 -> IDR
+2026-12-20 20:23:51 [INFO] - [FETCHING] {'symbol': 'PTBA.JK', 'date': '2026-06-23', 'dividend_original': 114.508, 'dividend': 114.508, 'recording_date': '2026-06-24', 'cum_date': '2026-06-22', 'updated_on': '2026-12-20 20:23:51', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:51 [INFO] - [AMOUNT] PWON.JK 2026-06-23 raw=13.0 previous=13.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:51 [INFO] - [FETCHING] {'symbol': 'PWON.JK', 'date': '2026-06-23', 'dividend_original': 13.0, 'dividend': 13.0, 'recording_date': '2026-06-24', 'cum_date': '2026-06-22', 'updated_on': '2026-12-20 20:23:51', 'payment_date': '2026-07-15'}
+2026-12-20 20:23:51 [INFO] - [AMOUNT] SMRA.JK 2026-06-23 raw=5.0 previous=9.0 ratio=5.556e-01 -> IDR
+2026-12-20 20:23:51 [INFO] - [FETCHING] {'symbol': 'SMRA.JK', 'date': '2026-06-23', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-06-24', 'cum_date': '2026-06-22', 'updated_on': '2026-12-20 20:23:51', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:51 [INFO] - [AMOUNT] TIFA.JK 2026-06-23 raw=4.0 previous=18.0 ratio=2.222e-01 -> IDR
+2026-12-20 20:23:51 [INFO] - [FETCHING] {'symbol': 'TIFA.JK', 'date': '2026-06-23', 'dividend_original': 4.0, 'dividend': 4.0, 'recording_date': '2026-06-24', 'cum_date': '2026-06-22', 'updated_on': '2026-12-20 20:23:51', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:52 [INFO] - [AMOUNT] ACES.JK 2026-06-22 raw=32.01 previous=33.87 ratio=9.451e-01 -> IDR
+2026-12-20 20:23:52 [INFO] - [FETCHING] {'symbol': 'ACES.JK', 'date': '2026-06-22', 'dividend_original': 32.01, 'dividend': 32.01, 'recording_date': '2026-06-23', 'cum_date': '2026-06-19', 'updated_on': '2026-12-20 20:23:52', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:52 [INFO] - [AMOUNT] ANTM.JK 2026-06-22 raw=209.98867 previous=151.773 ratio=1.384e+00 -> IDR
+2026-12-20 20:23:52 [INFO] - [FETCHING] {'symbol': 'ANTM.JK', 'date': '2026-06-22', 'dividend_original': 209.98867, 'dividend': 209.98867, 'recording_date': '2026-06-23', 'cum_date': '2026-06-19', 'updated_on': '2026-12-20 20:23:52', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:52 [INFO] - [AMOUNT] ASBI.JK 2026-06-22 raw=5.7 previous=3.5 ratio=1.629e+00 -> IDR
+2026-12-20 20:23:52 [INFO] - [FETCHING] {'symbol': 'ASBI.JK', 'date': '2026-06-22', 'dividend_original': 5.7, 'dividend': 5.7, 'recording_date': '2026-06-23', 'cum_date': '2026-06-19', 'updated_on': '2026-12-20 20:23:52', 'payment_date': '2026-07-02'}
+2026-12-20 20:23:52 [INFO] - [AMOUNT] ASRI.JK 2026-06-22 raw=1.5 no previous dividend, treated as IDR
+2026-12-20 20:23:52 [INFO] - [FETCHING] {'symbol': 'ASRI.JK', 'date': '2026-06-22', 'dividend_original': 1.5, 'dividend': 1.5, 'recording_date': '2026-06-23', 'cum_date': '2026-06-19', 'updated_on': '2026-12-20 20:23:52', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:52 [INFO] - [AMOUNT] BYAN.JK 2026-06-22 raw=267.285 previous=194.84 ratio=1.372e+00 -> IDR
+2026-12-20 20:23:52 [INFO] - [FETCHING] {'symbol': 'BYAN.JK', 'date': '2026-06-22', 'dividend_original': 267.285, 'dividend': 267.285, 'recording_date': '2026-06-23', 'cum_date': '2026-06-19', 'updated_on': '2026-12-20 20:23:52', 'payment_date': '2026-07-08'}
+2026-12-20 20:23:52 [INFO] - [AMOUNT] IPCC.JK 2026-06-22 raw=86.6901 previous=26.1629 ratio=3.313e+00 -> IDR
+2026-12-20 20:23:52 [INFO] - [FETCHING] {'symbol': 'IPCC.JK', 'date': '2026-06-22', 'dividend_original': 86.6901, 'dividend': 86.6901, 'recording_date': '2026-06-23', 'cum_date': '2026-06-19', 'updated_on': '2026-12-20 20:23:52', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:53 [INFO] - [AMOUNT] MKTR.JK 2026-06-22 raw=1.86 previous=1.51 ratio=1.232e+00 -> IDR
+2026-12-20 20:23:53 [INFO] - [FETCHING] {'symbol': 'MKTR.JK', 'date': '2026-06-22', 'dividend_original': 1.86, 'dividend': 1.86, 'recording_date': '2026-06-23', 'cum_date': '2026-06-19', 'updated_on': '2026-12-20 20:23:53', 'payment_date': '2026-07-02'}
+2026-12-20 20:23:53 [INFO] - [AMOUNT] MLBI.JK 2026-06-22 raw=371.0 previous=190.0 ratio=1.953e+00 -> IDR
+2026-12-20 20:23:53 [INFO] - [FETCHING] {'symbol': 'MLBI.JK', 'date': '2026-06-22', 'dividend_original': 371.0, 'dividend': 371.0, 'recording_date': '2026-06-23', 'cum_date': '2026-06-19', 'updated_on': '2026-12-20 20:23:53', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:53 [INFO] - [AMOUNT] ASPR.JK 2026-06-19 raw=0.64 no previous dividend, treated as IDR
+2026-12-20 20:23:53 [INFO] - [FETCHING] {'symbol': 'ASPR.JK', 'date': '2026-06-19', 'dividend_original': 0.64, 'dividend': 0.64, 'recording_date': '2026-06-22', 'cum_date': '2026-06-18', 'updated_on': '2026-12-20 20:23:53', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:53 [INFO] - [AMOUNT] BBMD.JK 2026-06-19 raw=22.33 previous=34.25 ratio=6.520e-01 -> IDR
+2026-12-20 20:23:53 [INFO] - [FETCHING] {'symbol': 'BBMD.JK', 'date': '2026-06-19', 'dividend_original': 22.33, 'dividend': 22.33, 'recording_date': '2026-06-22', 'cum_date': '2026-06-18', 'updated_on': '2026-12-20 20:23:53', 'payment_date': '2026-07-09'}
+2026-12-20 20:23:53 [INFO] - [AMOUNT] BLES.JK 2026-06-19 raw=1.89 previous=3.6 ratio=5.250e-01 -> IDR
+2026-12-20 20:23:53 [INFO] - [FETCHING] {'symbol': 'BLES.JK', 'date': '2026-06-19', 'dividend_original': 1.89, 'dividend': 1.89, 'recording_date': '2026-06-22', 'cum_date': '2026-06-18', 'updated_on': '2026-12-20 20:23:53', 'payment_date': '2026-07-07'}
+2026-12-20 20:23:53 [INFO] - [AMOUNT] DAAZ.JK 2026-06-19 raw=39.0 previous=125.0 ratio=3.120e-01 -> IDR
+2026-12-20 20:23:53 [INFO] - [FETCHING] {'symbol': 'DAAZ.JK', 'date': '2026-06-19', 'dividend_original': 39.0, 'dividend': 39.0, 'recording_date': '2026-06-22', 'cum_date': '2026-06-18', 'updated_on': '2026-12-20 20:23:53', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:53 [INFO] - [AMOUNT] DSNG.JK 2026-06-19 raw=47.0 previous=24.0 ratio=1.958e+00 -> IDR
+2026-12-20 20:23:53 [INFO] - [FETCHING] {'symbol': 'DSNG.JK', 'date': '2026-06-19', 'dividend_original': 47.0, 'dividend': 47.0, 'recording_date': '2026-06-22', 'cum_date': '2026-06-18', 'updated_on': '2026-12-20 20:23:53', 'payment_date': '2026-07-08'}
+2026-12-20 20:23:54 [INFO] - [AMOUNT] HATM.JK 2026-06-19 raw=2.0 previous=5.66 ratio=3.534e-01 -> IDR
+2026-12-20 20:23:54 [INFO] - [FETCHING] {'symbol': 'HATM.JK', 'date': '2026-06-19', 'dividend_original': 2.0, 'dividend': 2.0, 'recording_date': '2026-06-22', 'cum_date': '2026-06-18', 'updated_on': '2026-12-20 20:23:54', 'payment_date': '2026-07-08'}
+2026-12-20 20:23:54 [INFO] - [AMOUNT] IGAR.JK 2026-06-19 raw=5.0 previous=5.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:54 [INFO] - [FETCHING] {'symbol': 'IGAR.JK', 'date': '2026-06-19', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-06-22', 'cum_date': '2026-06-18', 'updated_on': '2026-12-20 20:23:54', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:54 [INFO] - [AMOUNT] JSPT.JK 2026-06-19 raw=25.0 previous=20.0 ratio=1.250e+00 -> IDR
+2026-12-20 20:23:54 [INFO] - [FETCHING] {'symbol': 'JSPT.JK', 'date': '2026-06-19', 'dividend_original': 25.0, 'dividend': 25.0, 'recording_date': '2026-06-22', 'cum_date': '2026-06-18', 'updated_on': '2026-12-20 20:23:54', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:54 [INFO] - [AMOUNT] LAJU.JK 2026-06-19 raw=0.1488 previous=0.13 ratio=1.145e+00 -> IDR
+2026-12-20 20:23:54 [INFO] - [FETCHING] {'symbol': 'LAJU.JK', 'date': '2026-06-19', 'dividend_original': 0.1488, 'dividend': 0.1488, 'recording_date': '2026-06-22', 'cum_date': '2026-06-18', 'updated_on': '2026-12-20 20:23:54', 'payment_date': '2026-07-09'}
+2026-12-20 20:23:54 [INFO] - [AMOUNT] MFMI.JK 2026-06-19 raw=29.0 previous=34.0 ratio=8.529e-01 -> IDR
+2026-12-20 20:23:54 [INFO] - [FETCHING] {'symbol': 'MFMI.JK', 'date': '2026-06-19', 'dividend_original': 29.0, 'dividend': 29.0, 'recording_date': '2026-06-22', 'cum_date': '2026-06-18', 'updated_on': '2026-12-20 20:23:54', 'payment_date': '2026-06-26'}
+2026-12-20 20:23:55 [INFO] - [AMOUNT] MIKA.JK 2026-06-19 raw=43.0 previous=43.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:55 [INFO] - [FETCHING] {'symbol': 'MIKA.JK', 'date': '2026-06-19', 'dividend_original': 43.0, 'dividend': 43.0, 'recording_date': '2026-06-22', 'cum_date': '2026-06-18', 'updated_on': '2026-12-20 20:23:55', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:55 [INFO] - [AMOUNT] MOLI.JK 2026-06-19 raw=7.34 previous=3.67 ratio=2.000e+00 -> IDR
+2026-12-20 20:23:55 [INFO] - [FETCHING] {'symbol': 'MOLI.JK', 'date': '2026-06-19', 'dividend_original': 7.34, 'dividend': 7.34, 'recording_date': '2026-06-22', 'cum_date': '2026-06-18', 'updated_on': '2026-12-20 20:23:55', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:55 [INFO] - [AMOUNT] MTDL.JK 2026-06-19 raw=27.0 previous=24.0 ratio=1.125e+00 -> IDR
+2026-12-20 20:23:55 [INFO] - [FETCHING] {'symbol': 'MTDL.JK', 'date': '2026-06-19', 'dividend_original': 27.0, 'dividend': 27.0, 'recording_date': '2026-06-22', 'cum_date': '2026-06-18', 'updated_on': '2026-12-20 20:23:55', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:55 [INFO] - [AMOUNT] SCCO.JK 2026-06-19 raw=100.0 previous=100.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:23:55 [INFO] - [FETCHING] {'symbol': 'SCCO.JK', 'date': '2026-06-19', 'dividend_original': 100.0, 'dividend': 100.0, 'recording_date': '2026-06-22', 'cum_date': '2026-06-18', 'updated_on': '2026-12-20 20:23:55', 'payment_date': '2026-07-07'}
+2026-12-20 20:23:56 [INFO] - Fetching page 6...
+2026-12-20 20:23:58 [INFO] - [AMOUNT] SCNP.JK 2026-06-19 raw=4.33338442393 previous=1.08335 ratio=4.000e+00 -> IDR
+2026-12-20 20:23:58 [INFO] - [FETCHING] {'symbol': 'SCNP.JK', 'date': '2026-06-19', 'dividend_original': 4.33338442393, 'dividend': 4.33338442393, 'recording_date': '2026-06-22', 'cum_date': '2026-06-18', 'updated_on': '2026-12-20 20:23:58', 'payment_date': '2026-07-03'}
+2026-12-20 20:23:58 [INFO] - [AMOUNT] TBIG.JK 2026-06-19 raw=47.0 previous=23.73 ratio=1.981e+00 -> IDR
+2026-12-20 20:23:58 [INFO] - [FETCHING] {'symbol': 'TBIG.JK', 'date': '2026-06-19', 'dividend_original': 47.0, 'dividend': 47.0, 'recording_date': '2026-06-22', 'cum_date': '2026-06-18', 'updated_on': '2026-12-20 20:23:58', 'payment_date': '2026-07-09'}
+2026-12-20 20:23:58 [INFO] - [AMOUNT] ELSA.JK 2026-06-18 raw=44.29 previous=39.11 ratio=1.132e+00 -> IDR
+2026-12-20 20:23:58 [INFO] - [FETCHING] {'symbol': 'ELSA.JK', 'date': '2026-06-18', 'dividend_original': 44.29, 'dividend': 44.29, 'recording_date': '2026-06-19', 'cum_date': '2026-06-17', 'updated_on': '2026-12-20 20:23:58', 'payment_date': '2026-07-08'}
+2026-12-20 20:23:58 [INFO] - [AMOUNT] ISSP.JK 2026-06-18 raw=20.0 previous=16.0 ratio=1.250e+00 -> IDR
+2026-12-20 20:23:58 [INFO] - [FETCHING] {'symbol': 'ISSP.JK', 'date': '2026-06-18', 'dividend_original': 20.0, 'dividend': 20.0, 'recording_date': '2026-06-19', 'cum_date': '2026-06-17', 'updated_on': '2026-12-20 20:23:58', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:58 [INFO] - [AMOUNT] KBLM.JK 2026-06-18 raw=7.0 previous=20.0 ratio=3.500e-01 -> IDR
+2026-12-20 20:23:58 [INFO] - [FETCHING] {'symbol': 'KBLM.JK', 'date': '2026-06-18', 'dividend_original': 7.0, 'dividend': 7.0, 'recording_date': '2026-06-19', 'cum_date': '2026-06-17', 'updated_on': '2026-12-20 20:23:58', 'payment_date': '2026-07-08'}
+2026-12-20 20:23:59 [INFO] - [AMOUNT] OMED.JK 2026-06-18 raw=4.08 previous=3.57 ratio=1.143e+00 -> IDR
+2026-12-20 20:23:59 [INFO] - [FETCHING] {'symbol': 'OMED.JK', 'date': '2026-06-18', 'dividend_original': 4.08, 'dividend': 4.08, 'recording_date': '2026-06-19', 'cum_date': '2026-06-17', 'updated_on': '2026-12-20 20:23:59', 'payment_date': '2026-07-09'}
+2026-12-20 20:23:59 [INFO] - [AMOUNT] PTSN.JK 2026-06-18 raw=7.03521 previous=5.2176 ratio=1.348e+00 -> IDR
+2026-12-20 20:23:59 [INFO] - [FETCHING] {'symbol': 'PTSN.JK', 'date': '2026-06-18', 'dividend_original': 7.03521, 'dividend': 7.03521, 'recording_date': '2026-06-19', 'cum_date': '2026-06-17', 'updated_on': '2026-12-20 20:23:59', 'payment_date': '2026-06-26'}
+2026-12-20 20:23:59 [INFO] - [AMOUNT] TLKM.JK 2026-06-18 raw=223.1658777 previous=212.467 ratio=1.050e+00 -> IDR
+2026-12-20 20:23:59 [INFO] - [FETCHING] {'symbol': 'TLKM.JK', 'date': '2026-06-18', 'dividend_original': 223.1658777, 'dividend': 223.1658777, 'recording_date': '2026-06-19', 'cum_date': '2026-06-17', 'updated_on': '2026-12-20 20:23:59', 'payment_date': '2026-07-10'}
+2026-12-20 20:23:59 [INFO] - [AMOUNT] AMIN.JK 2026-06-17 raw=10.0 previous=8.0 ratio=1.250e+00 -> IDR
+2026-12-20 20:23:59 [INFO] - [FETCHING] {'symbol': 'AMIN.JK', 'date': '2026-06-17', 'dividend_original': 10.0, 'dividend': 10.0, 'recording_date': '2026-06-18', 'cum_date': '2026-06-15', 'updated_on': '2026-12-20 20:23:59', 'payment_date': '2026-07-08'}
+2026-12-20 20:23:59 [INFO] - [AMOUNT] BALI.JK 2026-06-17 raw=30.0 previous=50.0 ratio=6.000e-01 -> IDR
+2026-12-20 20:23:59 [INFO] - [FETCHING] {'symbol': 'BALI.JK', 'date': '2026-06-17', 'dividend_original': 30.0, 'dividend': 30.0, 'recording_date': '2026-06-18', 'cum_date': '2026-06-15', 'updated_on': '2026-12-20 20:23:59', 'payment_date': '2026-07-02'}
+2026-12-20 20:23:59 [INFO] - [AMOUNT] BBCA.JK 2026-06-17 raw=20.0 previous=281.0 ratio=7.117e-02 -> IDR
+2026-12-20 20:23:59 [INFO] - [FETCHING] {'symbol': 'BBCA.JK', 'date': '2026-06-17', 'dividend_original': 20.0, 'dividend': 20.0, 'recording_date': '2026-06-18', 'cum_date': '2026-06-15', 'updated_on': '2026-12-20 20:23:59', 'payment_date': '2026-06-26'}
+2026-12-20 20:23:59 [INFO] - [AMOUNT] BPII.JK 2026-06-17 raw=2.78 previous=4.2 ratio=6.619e-01 -> IDR
+2026-12-20 20:23:59 [INFO] - [FETCHING] {'symbol': 'BPII.JK', 'date': '2026-06-17', 'dividend_original': 2.78, 'dividend': 2.78, 'recording_date': '2026-06-18', 'cum_date': '2026-06-15', 'updated_on': '2026-12-20 20:23:59', 'payment_date': '2026-07-09'}
+2026-12-20 20:24:00 [INFO] - [AMOUNT] GHON.JK 2026-06-17 raw=178.0 previous=180.0 ratio=9.889e-01 -> IDR
+2026-12-20 20:24:00 [INFO] - [FETCHING] {'symbol': 'GHON.JK', 'date': '2026-06-17', 'dividend_original': 178.0, 'dividend': 178.0, 'recording_date': '2026-06-18', 'cum_date': '2026-06-15', 'updated_on': '2026-12-20 20:24:00', 'payment_date': '2026-06-24'}
+2026-12-20 20:24:00 [INFO] - [AMOUNT] IDEA.JK 2026-06-17 raw=0.5 previous=0.8 ratio=6.250e-01 -> IDR
+2026-12-20 20:24:00 [INFO] - [FETCHING] {'symbol': 'IDEA.JK', 'date': '2026-06-17', 'dividend_original': 0.5, 'dividend': 0.5, 'recording_date': '2026-06-18', 'cum_date': '2026-06-15', 'updated_on': '2026-12-20 20:24:00', 'payment_date': '2026-07-09'}
+2026-12-20 20:24:00 [INFO] - [AMOUNT] IFII.JK 2026-06-17 raw=6.0 previous=6.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:00 [INFO] - [FETCHING] {'symbol': 'IFII.JK', 'date': '2026-06-17', 'dividend_original': 6.0, 'dividend': 6.0, 'recording_date': '2026-06-18', 'cum_date': '2026-06-15', 'updated_on': '2026-12-20 20:24:00', 'payment_date': '2026-07-06'}
+2026-12-20 20:24:00 [INFO] - [AMOUNT] KIJA.JK 2026-06-17 raw=2.0349 previous=1.76685 ratio=1.152e+00 -> IDR
+2026-12-20 20:24:00 [INFO] - [FETCHING] {'symbol': 'KIJA.JK', 'date': '2026-06-17', 'dividend_original': 2.0349, 'dividend': 2.0349, 'recording_date': '2026-06-18', 'cum_date': '2026-06-15', 'updated_on': '2026-12-20 20:24:00', 'payment_date': '2026-07-09'}
+2026-12-20 20:24:00 [INFO] - [AMOUNT] SBMA.JK 2026-06-17 raw=1.0 previous=4.0 ratio=2.500e-01 -> IDR
+2026-12-20 20:24:00 [INFO] - [FETCHING] {'symbol': 'SBMA.JK', 'date': '2026-06-17', 'dividend_original': 1.0, 'dividend': 1.0, 'recording_date': '2026-06-18', 'cum_date': '2026-06-15', 'updated_on': '2026-12-20 20:24:00', 'payment_date': '2026-07-08'}
+2026-12-20 20:24:00 [INFO] - [AMOUNT] SMSM.JK 2026-06-17 raw=40.0 previous=25.0 ratio=1.600e+00 -> IDR
+2026-12-20 20:24:00 [INFO] - [FETCHING] {'symbol': 'SMSM.JK', 'date': '2026-06-17', 'dividend_original': 40.0, 'dividend': 40.0, 'recording_date': '2026-06-18', 'cum_date': '2026-06-15', 'updated_on': '2026-12-20 20:24:00', 'payment_date': '2026-07-02'}
+2026-12-20 20:24:00 [INFO] - [AMOUNT] TOSK.JK 2026-06-17 raw=0.45 previous=0.46 ratio=9.783e-01 -> IDR
+2026-12-20 20:24:00 [INFO] - [FETCHING] {'symbol': 'TOSK.JK', 'date': '2026-06-17', 'dividend_original': 0.45, 'dividend': 0.45, 'recording_date': '2026-06-18', 'cum_date': '2026-06-15', 'updated_on': '2026-12-20 20:24:00', 'payment_date': '2026-07-07'}
+2026-12-20 20:24:00 [INFO] - [AMOUNT] TSPC.JK 2026-06-17 raw=50.0 previous=100.0 ratio=5.000e-01 -> IDR
+2026-12-20 20:24:00 [INFO] - [FETCHING] {'symbol': 'TSPC.JK', 'date': '2026-06-17', 'dividend_original': 50.0, 'dividend': 50.0, 'recording_date': '2026-06-18', 'cum_date': '2026-06-15', 'updated_on': '2026-12-20 20:24:00', 'payment_date': '2026-07-09'}
+2026-12-20 20:24:00 [INFO] - [AMOUNT] AMRT.JK 2026-06-15 raw=41.5 previous=34.11 ratio=1.217e+00 -> IDR
+2026-12-20 20:24:00 [INFO] - [FETCHING] {'symbol': 'AMRT.JK', 'date': '2026-06-15', 'dividend_original': 41.5, 'dividend': 41.5, 'recording_date': '2026-06-17', 'cum_date': '2026-06-12', 'updated_on': '2026-12-20 20:24:00', 'payment_date': '2026-06-25'}
+2026-12-20 20:24:01 [INFO] - [AMOUNT] ATLA.JK 2026-06-15 raw=0.5645545831213 previous=0.898264 ratio=6.285e-01 -> IDR
+2026-12-20 20:24:01 [INFO] - [FETCHING] {'symbol': 'ATLA.JK', 'date': '2026-06-15', 'dividend_original': 0.5645545831213, 'dividend': 0.5645545831213, 'recording_date': '2026-06-17', 'cum_date': '2026-06-12', 'updated_on': '2026-12-20 20:24:01', 'payment_date': '2026-06-26'}
+2026-12-20 20:24:01 [INFO] - [AMOUNT] BLUE.JK 2026-06-15 raw=34.0 previous=23.0 ratio=1.478e+00 -> IDR
+2026-12-20 20:24:01 [INFO] - [FETCHING] {'symbol': 'BLUE.JK', 'date': '2026-06-15', 'dividend_original': 34.0, 'dividend': 34.0, 'recording_date': '2026-06-17', 'cum_date': '2026-06-12', 'updated_on': '2026-12-20 20:24:01', 'payment_date': '2026-06-23'}
+2026-12-20 20:24:01 [INFO] - [AMOUNT] BRAM.JK 2026-06-15 raw=200.0 previous=200.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:01 [INFO] - [FETCHING] {'symbol': 'BRAM.JK', 'date': '2026-06-15', 'dividend_original': 200.0, 'dividend': 200.0, 'recording_date': '2026-06-17', 'cum_date': '2026-06-12', 'updated_on': '2026-12-20 20:24:01', 'payment_date': '2026-06-22'}
+2026-12-20 20:24:01 [INFO] - [AMOUNT] CBDK.JK 2026-06-15 raw=5.0 previous=5.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:01 [INFO] - [FETCHING] {'symbol': 'CBDK.JK', 'date': '2026-06-15', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-06-17', 'cum_date': '2026-06-12', 'updated_on': '2026-12-20 20:24:01', 'payment_date': '2026-07-08'}
+2026-12-20 20:24:01 [INFO] - [AMOUNT] JRPT.JK 2026-06-15 raw=31.0 previous=27.0 ratio=1.148e+00 -> IDR
+2026-12-20 20:24:01 [INFO] - [FETCHING] {'symbol': 'JRPT.JK', 'date': '2026-06-15', 'dividend_original': 31.0, 'dividend': 31.0, 'recording_date': '2026-06-17', 'cum_date': '2026-06-12', 'updated_on': '2026-12-20 20:24:01', 'payment_date': '2026-07-03'}
+2026-12-20 20:24:02 [INFO] - [AMOUNT] KEEN.JK 2026-06-15 raw=8.22 previous=8.22 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:02 [INFO] - [FETCHING] {'symbol': 'KEEN.JK', 'date': '2026-06-15', 'dividend_original': 8.22, 'dividend': 8.22, 'recording_date': '2026-06-17', 'cum_date': '2026-06-12', 'updated_on': '2026-12-20 20:24:02', 'payment_date': '2026-07-03'}
+2026-12-20 20:24:02 [INFO] - [AMOUNT] MEDC.JK 2026-06-15 raw=32.252 previous=28.4459 ratio=1.134e+00 -> IDR
+2026-12-20 20:24:02 [INFO] - [FETCHING] {'symbol': 'MEDC.JK', 'date': '2026-06-15', 'dividend_original': 32.252, 'dividend': 32.252, 'recording_date': '2026-06-17', 'cum_date': '2026-06-12', 'updated_on': '2026-12-20 20:24:02', 'payment_date': '2026-07-03'}
+2026-12-20 20:24:02 [INFO] - [AMOUNT] MIDI.JK 2026-06-15 raw=11.85 previous=7.35 ratio=1.612e+00 -> IDR
+2026-12-20 20:24:02 [INFO] - [FETCHING] {'symbol': 'MIDI.JK', 'date': '2026-06-15', 'dividend_original': 11.85, 'dividend': 11.85, 'recording_date': '2026-06-17', 'cum_date': '2026-06-12', 'updated_on': '2026-12-20 20:24:02', 'payment_date': '2026-06-25'}
+2026-12-20 20:24:02 [INFO] - [AMOUNT] MUTU.JK 2026-06-15 raw=2.31 previous=2.3 ratio=1.004e+00 -> IDR
+2026-12-20 20:24:02 [INFO] - [FETCHING] {'symbol': 'MUTU.JK', 'date': '2026-06-15', 'dividend_original': 2.31, 'dividend': 2.31, 'recording_date': '2026-06-17', 'cum_date': '2026-06-12', 'updated_on': '2026-12-20 20:24:02', 'payment_date': '2026-07-08'}
+2026-12-20 20:24:02 [INFO] - [AMOUNT] MYOR.JK 2026-06-15 raw=60.0 previous=55.0 ratio=1.091e+00 -> IDR
+2026-12-20 20:24:02 [INFO] - [FETCHING] {'symbol': 'MYOR.JK', 'date': '2026-06-15', 'dividend_original': 60.0, 'dividend': 60.0, 'recording_date': '2026-06-17', 'cum_date': '2026-06-12', 'updated_on': '2026-12-20 20:24:02', 'payment_date': '2026-07-07'}
+2026-12-20 20:24:02 [INFO] - [AMOUNT] PANI.JK 2026-06-15 raw=5.0 previous=4.0 ratio=1.250e+00 -> IDR
+2026-12-20 20:24:02 [INFO] - [FETCHING] {'symbol': 'PANI.JK', 'date': '2026-06-15', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-06-17', 'cum_date': '2026-06-12', 'updated_on': '2026-12-20 20:24:02', 'payment_date': '2026-07-08'}
+2026-12-20 20:24:02 [INFO] - [AMOUNT] PUDP.JK 2026-06-15 raw=1.0 previous=5.0 ratio=2.000e-01 -> IDR
+2026-12-20 20:24:02 [INFO] - [FETCHING] {'symbol': 'PUDP.JK', 'date': '2026-06-15', 'dividend_original': 1.0, 'dividend': 1.0, 'recording_date': '2026-06-17', 'cum_date': '2026-06-12', 'updated_on': '2026-12-20 20:24:02', 'payment_date': '2026-07-01'}
+2026-12-20 20:24:02 [INFO] - [AMOUNT] UNVR.JK 2026-06-15 raw=114.0 previous=87.0 ratio=1.310e+00 -> IDR
+2026-12-20 20:24:02 [INFO] - [FETCHING] {'symbol': 'UNVR.JK', 'date': '2026-06-15', 'dividend_original': 114.0, 'dividend': 114.0, 'recording_date': '2026-06-17', 'cum_date': '2026-06-12', 'updated_on': '2026-12-20 20:24:02', 'payment_date': '2026-06-30'}
+2026-12-20 20:24:03 [INFO] - [AMOUNT] AKPI.JK 2026-06-12 raw=8.27 previous=8.2 ratio=1.009e+00 -> IDR
+2026-12-20 20:24:03 [INFO] - [FETCHING] {'symbol': 'AKPI.JK', 'date': '2026-06-12', 'dividend_original': 8.27, 'dividend': 8.27, 'recording_date': '2026-06-15', 'cum_date': '2026-06-11', 'updated_on': '2026-12-20 20:24:03', 'payment_date': '2026-07-03'}
+2026-12-20 20:24:03 [INFO] - [AMOUNT] FISH.JK 2026-06-12 raw=14.0 previous=15.0 ratio=9.333e-01 -> IDR
+2026-12-20 20:24:03 [INFO] - [FETCHING] {'symbol': 'FISH.JK', 'date': '2026-06-12', 'dividend_original': 14.0, 'dividend': 14.0, 'recording_date': '2026-06-15', 'cum_date': '2026-06-11', 'updated_on': '2026-12-20 20:24:03', 'payment_date': '2026-07-03'}
+2026-12-20 20:24:03 [INFO] - [AMOUNT] HRTA.JK 2026-06-12 raw=40.0 previous=21.0 ratio=1.905e+00 -> IDR
+2026-12-20 20:24:03 [INFO] - [FETCHING] {'symbol': 'HRTA.JK', 'date': '2026-06-12', 'dividend_original': 40.0, 'dividend': 40.0, 'recording_date': '2026-06-15', 'cum_date': '2026-06-11', 'updated_on': '2026-12-20 20:24:03', 'payment_date': '2026-07-03'}
+2026-12-20 20:24:03 [INFO] - [AMOUNT] JKON.JK 2026-06-12 raw=2.0 previous=3.25 ratio=6.154e-01 -> IDR
+2026-12-20 20:24:03 [INFO] - [FETCHING] {'symbol': 'JKON.JK', 'date': '2026-06-12', 'dividend_original': 2.0, 'dividend': 2.0, 'recording_date': '2026-06-15', 'cum_date': '2026-06-11', 'updated_on': '2026-12-20 20:24:03', 'payment_date': '2026-07-03'}
+2026-12-20 20:24:04 [INFO] - [AMOUNT] MTWI.JK 2026-06-12 raw=2.136736159 previous=2.73552 ratio=7.811e-01 -> IDR
+2026-12-20 20:24:04 [INFO] - [FETCHING] {'symbol': 'MTWI.JK', 'date': '2026-06-12', 'dividend_original': 2.136736159, 'dividend': 2.136736159, 'recording_date': '2026-06-15', 'cum_date': '2026-06-11', 'updated_on': '2026-12-20 20:24:04', 'payment_date': '2026-07-03'}
+2026-12-20 20:24:04 [INFO] - [AMOUNT] PSAB.JK 2026-06-12 raw=105.0 no previous dividend, treated as IDR
+2026-12-20 20:24:04 [INFO] - [FETCHING] {'symbol': 'PSAB.JK', 'date': '2026-06-12', 'dividend_original': 105.0, 'dividend': 105.0, 'recording_date': '2026-06-15', 'cum_date': '2026-06-11', 'updated_on': '2026-12-20 20:24:04', 'payment_date': '2026-06-30'}
+2026-12-20 20:24:04 [INFO] - [AMOUNT] TOTO.JK 2026-06-12 raw=13.0 previous=10.0 ratio=1.300e+00 -> IDR
+2026-12-20 20:24:04 [INFO] - [FETCHING] {'symbol': 'TOTO.JK', 'date': '2026-06-12', 'dividend_original': 13.0, 'dividend': 13.0, 'recording_date': '2026-06-15', 'cum_date': '2026-06-11', 'updated_on': '2026-12-20 20:24:04', 'payment_date': '2026-06-25'}
+2026-12-20 20:24:04 [INFO] - [AMOUNT] ZONE.JK 2026-06-12 raw=12.0 previous=16.15 ratio=7.430e-01 -> IDR
+2026-12-20 20:24:04 [INFO] - [FETCHING] {'symbol': 'ZONE.JK', 'date': '2026-06-12', 'dividend_original': 12.0, 'dividend': 12.0, 'recording_date': '2026-06-15', 'cum_date': '2026-06-11', 'updated_on': '2026-12-20 20:24:04', 'payment_date': '2026-06-26'}
+2026-12-20 20:24:04 [INFO] - [AMOUNT] BLOG.JK 2026-06-11 raw=21.0 no previous dividend, treated as IDR
+2026-12-20 20:24:04 [INFO] - [FETCHING] {'symbol': 'BLOG.JK', 'date': '2026-06-11', 'dividend_original': 21.0, 'dividend': 21.0, 'recording_date': '2026-06-12', 'cum_date': '2026-06-10', 'updated_on': '2026-12-20 20:24:04', 'payment_date': '2026-07-03'}
+2026-12-20 20:24:04 [INFO] - [AMOUNT] EURO.JK 2026-06-11 raw=0.8 previous=1.5 ratio=5.333e-01 -> IDR
+2026-12-20 20:24:04 [INFO] - [FETCHING] {'symbol': 'EURO.JK', 'date': '2026-06-11', 'dividend_original': 0.8, 'dividend': 0.8, 'recording_date': '2026-06-12', 'cum_date': '2026-06-10', 'updated_on': '2026-12-20 20:24:04', 'payment_date': '2026-07-01'}
+2026-12-20 20:24:04 [INFO] - [AMOUNT] GOLF.JK 2026-06-11 raw=0.53174 previous=0.7 ratio=7.596e-01 -> IDR
+2026-12-20 20:24:04 [INFO] - [FETCHING] {'symbol': 'GOLF.JK', 'date': '2026-06-11', 'dividend_original': 0.53174, 'dividend': 0.53174, 'recording_date': '2026-06-12', 'cum_date': '2026-06-10', 'updated_on': '2026-12-20 20:24:04', 'payment_date': '2026-06-29'}
+2026-12-20 20:24:05 [INFO] - [AMOUNT] INCO.JK 2026-06-11 raw=77.9 previous=53.4 ratio=1.459e+00 -> IDR
+2026-12-20 20:24:05 [INFO] - [FETCHING] {'symbol': 'INCO.JK', 'date': '2026-06-11', 'dividend_original': 77.9, 'dividend': 77.9, 'recording_date': '2026-06-12', 'cum_date': '2026-06-10', 'updated_on': '2026-12-20 20:24:05', 'payment_date': '2026-06-26'}
+2026-12-20 20:24:05 [INFO] - [AMOUNT] MDKI.JK 2026-06-11 raw=9.0 previous=8.0 ratio=1.125e+00 -> IDR
+2026-12-20 20:24:05 [INFO] - [FETCHING] {'symbol': 'MDKI.JK', 'date': '2026-06-11', 'dividend_original': 9.0, 'dividend': 9.0, 'recording_date': '2026-06-12', 'cum_date': '2026-06-10', 'updated_on': '2026-12-20 20:24:05', 'payment_date': '2026-07-03'}
+2026-12-20 20:24:05 [INFO] - [AMOUNT] SPTO.JK 2026-06-11 raw=35.0 previous=35.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:05 [INFO] - [FETCHING] {'symbol': 'SPTO.JK', 'date': '2026-06-11', 'dividend_original': 35.0, 'dividend': 35.0, 'recording_date': '2026-06-12', 'cum_date': '2026-06-10', 'updated_on': '2026-12-20 20:24:05', 'payment_date': '2026-06-24'}
+2026-12-20 20:24:05 [INFO] - [AMOUNT] TMAS.JK 2026-06-11 raw=4.0 previous=4.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:05 [INFO] - [FETCHING] {'symbol': 'TMAS.JK', 'date': '2026-06-11', 'dividend_original': 4.0, 'dividend': 4.0, 'recording_date': '2026-06-12', 'cum_date': '2026-06-10', 'updated_on': '2026-12-20 20:24:05', 'payment_date': '2026-07-03'}
+2026-12-20 20:24:05 [INFO] - [AMOUNT] GUNA.JK 2026-06-10 raw=7.46 previous=7.18 ratio=1.039e+00 -> IDR
+2026-12-20 20:24:05 [INFO] - [FETCHING] {'symbol': 'GUNA.JK', 'date': '2026-06-10', 'dividend_original': 7.46, 'dividend': 7.46, 'recording_date': '2026-06-11', 'cum_date': '2026-06-09', 'updated_on': '2026-12-20 20:24:05', 'payment_date': '2026-06-26'}
+2026-12-20 20:24:06 [INFO] - Fetching page 7...
+2026-12-20 20:24:07 [INFO] - [AMOUNT] JTPE.JK 2026-06-10 raw=31.0 previous=17.0 ratio=1.824e+00 -> IDR
+2026-12-20 20:24:07 [INFO] - [FETCHING] {'symbol': 'JTPE.JK', 'date': '2026-06-10', 'dividend_original': 31.0, 'dividend': 31.0, 'recording_date': '2026-06-11', 'cum_date': '2026-06-09', 'updated_on': '2026-12-20 20:24:07', 'payment_date': '2026-06-26'}
+2026-12-20 20:24:07 [INFO] - [AMOUNT] AXIO.JK 2026-06-09 raw=4.0 previous=5.0 ratio=8.000e-01 -> IDR
+2026-12-20 20:24:07 [INFO] - [FETCHING] {'symbol': 'AXIO.JK', 'date': '2026-06-09', 'dividend_original': 4.0, 'dividend': 4.0, 'recording_date': '2026-06-10', 'cum_date': '2026-06-08', 'updated_on': '2026-12-20 20:24:07', 'payment_date': '2026-07-02'}
+2026-12-20 20:24:07 [INFO] - [AMOUNT] BUAH.JK 2026-06-09 raw=12.5 previous=12.5 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:07 [INFO] - [FETCHING] {'symbol': 'BUAH.JK', 'date': '2026-06-09', 'dividend_original': 12.5, 'dividend': 12.5, 'recording_date': '2026-06-10', 'cum_date': '2026-06-08', 'updated_on': '2026-12-20 20:24:07', 'payment_date': '2026-06-26'}
+2026-12-20 20:24:07 [INFO] - [AMOUNT] CTBN.JK 2026-06-09 raw=465.0 previous=530.0 ratio=8.774e-01 -> IDR
+2026-12-20 20:24:07 [INFO] - [FETCHING] {'symbol': 'CTBN.JK', 'date': '2026-06-09', 'dividend_original': 465.0, 'dividend': 465.0, 'recording_date': '2026-06-10', 'cum_date': '2026-06-08', 'updated_on': '2026-12-20 20:24:07', 'payment_date': '2026-07-02'}
+2026-12-20 20:24:07 [INFO] - [AMOUNT] KOCI.JK 2026-06-09 raw=2.0 previous=3.0 ratio=6.667e-01 -> IDR
+2026-12-20 20:24:07 [INFO] - [FETCHING] {'symbol': 'KOCI.JK', 'date': '2026-06-09', 'dividend_original': 2.0, 'dividend': 2.0, 'recording_date': '2026-06-10', 'cum_date': '2026-06-08', 'updated_on': '2026-12-20 20:24:07', 'payment_date': '2026-07-02'}
+2026-12-20 20:24:07 [INFO] - [AMOUNT] META.JK 2026-06-09 raw=2.62 previous=2.63 ratio=9.962e-01 -> IDR
+2026-12-20 20:24:07 [INFO] - [FETCHING] {'symbol': 'META.JK', 'date': '2026-06-09', 'dividend_original': 2.62, 'dividend': 2.62, 'recording_date': '2026-06-10', 'cum_date': '2026-06-08', 'updated_on': '2026-12-20 20:24:07', 'payment_date': '2026-07-02'}
+2026-12-20 20:24:08 [INFO] - [AMOUNT] MPMX.JK 2026-06-09 raw=170.0 previous=120.0 ratio=1.417e+00 -> IDR
+2026-12-20 20:24:08 [INFO] - [FETCHING] {'symbol': 'MPMX.JK', 'date': '2026-06-09', 'dividend_original': 170.0, 'dividend': 170.0, 'recording_date': '2026-06-10', 'cum_date': '2026-06-08', 'updated_on': '2026-12-20 20:24:08', 'payment_date': '2026-06-25'}
+2026-12-20 20:24:08 [INFO] - [AMOUNT] MTLA.JK 2026-06-09 raw=9.7 previous=11.25 ratio=8.622e-01 -> IDR
+2026-12-20 20:24:08 [INFO] - [FETCHING] {'symbol': 'MTLA.JK', 'date': '2026-06-09', 'dividend_original': 9.7, 'dividend': 9.7, 'recording_date': '2026-06-10', 'cum_date': '2026-06-08', 'updated_on': '2026-12-20 20:24:08', 'payment_date': '2026-07-02'}
+2026-12-20 20:24:08 [INFO] - [AMOUNT] VICI.JK 2026-06-09 raw=5.0 previous=3.0 ratio=1.667e+00 -> IDR
+2026-12-20 20:24:08 [INFO] - [FETCHING] {'symbol': 'VICI.JK', 'date': '2026-06-09', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-06-10', 'cum_date': '2026-06-08', 'updated_on': '2026-12-20 20:24:08', 'payment_date': '2026-06-23'}
+2026-12-20 20:24:08 [INFO] - [AMOUNT] APLI.JK 2026-06-08 raw=44.03 previous=5.5 ratio=8.005e+00 -> IDR
+2026-12-20 20:24:08 [INFO] - [FETCHING] {'symbol': 'APLI.JK', 'date': '2026-06-08', 'dividend_original': 44.03, 'dividend': 44.03, 'recording_date': '2026-06-09', 'cum_date': '2026-06-05', 'updated_on': '2026-12-20 20:24:08', 'payment_date': '2026-06-26'}
+2026-12-20 20:24:08 [INFO] - [AMOUNT] MAIN.JK 2026-06-08 raw=52.0 previous=65.0 ratio=8.000e-01 -> IDR
+2026-12-20 20:24:08 [INFO] - [FETCHING] {'symbol': 'MAIN.JK', 'date': '2026-06-08', 'dividend_original': 52.0, 'dividend': 52.0, 'recording_date': '2026-06-09', 'cum_date': '2026-06-05', 'updated_on': '2026-12-20 20:24:08', 'payment_date': '2026-06-26'}
+2026-12-20 20:24:08 [INFO] - [AMOUNT] MERK.JK 2026-06-08 raw=275.0 previous=170.0 ratio=1.618e+00 -> IDR
+2026-12-20 20:24:08 [INFO] - [FETCHING] {'symbol': 'MERK.JK', 'date': '2026-06-08', 'dividend_original': 275.0, 'dividend': 275.0, 'recording_date': '2026-06-09', 'cum_date': '2026-06-05', 'updated_on': '2026-12-20 20:24:08', 'payment_date': '2026-06-24'}
+2026-12-20 20:24:08 [INFO] - [AMOUNT] MSTI.JK 2026-06-08 raw=106.0 previous=16.0 ratio=6.625e+00 -> IDR
+2026-12-20 20:24:08 [INFO] - [FETCHING] {'symbol': 'MSTI.JK', 'date': '2026-06-08', 'dividend_original': 106.0, 'dividend': 106.0, 'recording_date': '2026-06-09', 'cum_date': '2026-06-05', 'updated_on': '2026-12-20 20:24:08', 'payment_date': '2026-06-25'}
+2026-12-20 20:24:09 [INFO] - [AMOUNT] SDPC.JK 2026-06-08 raw=3.0 previous=2.0 ratio=1.500e+00 -> IDR
+2026-12-20 20:24:09 [INFO] - [FETCHING] {'symbol': 'SDPC.JK', 'date': '2026-06-08', 'dividend_original': 3.0, 'dividend': 3.0, 'recording_date': '2026-06-09', 'cum_date': '2026-06-05', 'updated_on': '2026-12-20 20:24:09', 'payment_date': '2026-06-26'}
+2026-12-20 20:24:09 [INFO] - [AMOUNT] AADI.JK 2026-06-05 raw=463.32 previous=538.08 ratio=8.611e-01 -> IDR
+2026-12-20 20:24:09 [INFO] - [FETCHING] {'symbol': 'AADI.JK', 'date': '2026-06-05', 'dividend_original': 463.32, 'dividend': 463.32, 'recording_date': '2026-06-08', 'cum_date': '2026-06-04', 'updated_on': '2026-12-20 20:24:09', 'payment_date': '2026-06-18'}
+2026-12-20 20:24:09 [INFO] - [AMOUNT] BISI.JK 2026-06-05 raw=26.0 previous=28.0 ratio=9.286e-01 -> IDR
+2026-12-20 20:24:09 [INFO] - [FETCHING] {'symbol': 'BISI.JK', 'date': '2026-06-05', 'dividend_original': 26.0, 'dividend': 26.0, 'recording_date': '2026-06-08', 'cum_date': '2026-06-04', 'updated_on': '2026-12-20 20:24:09', 'payment_date': '2026-06-15'}
+2026-12-20 20:24:09 [INFO] - [AMOUNT] EKAD.JK 2026-06-05 raw=9.0 previous=9.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:09 [INFO] - [FETCHING] {'symbol': 'EKAD.JK', 'date': '2026-06-05', 'dividend_original': 9.0, 'dividend': 9.0, 'recording_date': '2026-06-08', 'cum_date': '2026-06-04', 'updated_on': '2026-12-20 20:24:09', 'payment_date': '2026-06-25'}
+2026-12-20 20:24:09 [INFO] - [AMOUNT] GJTL.JK 2026-06-05 raw=80.0 previous=50.0 ratio=1.600e+00 -> IDR
+2026-12-20 20:24:09 [INFO] - [FETCHING] {'symbol': 'GJTL.JK', 'date': '2026-06-05', 'dividend_original': 80.0, 'dividend': 80.0, 'recording_date': '2026-06-08', 'cum_date': '2026-06-04', 'updated_on': '2026-12-20 20:24:09', 'payment_date': '2026-06-18'}
+2026-12-20 20:24:10 [INFO] - [AMOUNT] INCI.JK 2026-06-05 raw=20.0 previous=35.0 ratio=5.714e-01 -> IDR
+2026-12-20 20:24:10 [INFO] - [FETCHING] {'symbol': 'INCI.JK', 'date': '2026-06-05', 'dividend_original': 20.0, 'dividend': 20.0, 'recording_date': '2026-06-08', 'cum_date': '2026-06-04', 'updated_on': '2026-12-20 20:24:10', 'payment_date': '2026-06-23'}
+2026-12-20 20:24:10 [INFO] - [AMOUNT] MAHA.JK 2026-06-05 raw=12.0 previous=12.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:10 [INFO] - [FETCHING] {'symbol': 'MAHA.JK', 'date': '2026-06-05', 'dividend_original': 12.0, 'dividend': 12.0, 'recording_date': '2026-06-08', 'cum_date': '2026-06-04', 'updated_on': '2026-12-20 20:24:10', 'payment_date': '2026-06-24'}
+2026-12-20 20:24:10 [INFO] - [AMOUNT] NRCA.JK 2026-06-05 raw=40.0 previous=22.0 ratio=1.818e+00 -> IDR
+2026-12-20 20:24:10 [INFO] - [FETCHING] {'symbol': 'NRCA.JK', 'date': '2026-06-05', 'dividend_original': 40.0, 'dividend': 40.0, 'recording_date': '2026-06-08', 'cum_date': '2026-06-04', 'updated_on': '2026-12-20 20:24:10', 'payment_date': '2026-06-23'}
+2026-12-20 20:24:10 [INFO] - [AMOUNT] PGAS.JK 2026-06-05 raw=125.607435231667 previous=182.081 ratio=6.898e-01 -> IDR
+2026-12-20 20:24:10 [INFO] - [FETCHING] {'symbol': 'PGAS.JK', 'date': '2026-06-05', 'dividend_original': 125.607435231667, 'dividend': 125.607435231667, 'recording_date': '2026-06-08', 'cum_date': '2026-06-04', 'updated_on': '2026-12-20 20:24:10', 'payment_date': '2026-06-24'}
+2026-12-20 20:24:10 [INFO] - [AMOUNT] PSGO.JK 2026-06-05 raw=6.0 previous=8.0 ratio=7.500e-01 -> IDR
+2026-12-20 20:24:10 [INFO] - [FETCHING] {'symbol': 'PSGO.JK', 'date': '2026-06-05', 'dividend_original': 6.0, 'dividend': 6.0, 'recording_date': '2026-06-08', 'cum_date': '2026-06-04', 'updated_on': '2026-12-20 20:24:10', 'payment_date': '2026-06-19'}
+2026-12-20 20:24:10 [INFO] - [AMOUNT] SMAR.JK 2026-06-05 raw=270.0 previous=30.0 ratio=9.000e+00 -> IDR
+2026-12-20 20:24:10 [INFO] - [FETCHING] {'symbol': 'SMAR.JK', 'date': '2026-06-05', 'dividend_original': 270.0, 'dividend': 270.0, 'recording_date': '2026-06-08', 'cum_date': '2026-06-04', 'updated_on': '2026-12-20 20:24:10', 'payment_date': '2026-06-18'}
+2026-12-20 20:24:10 [INFO] - [AMOUNT] SMCB.JK 2026-06-05 raw=36.518 previous=41.3049 ratio=8.841e-01 -> IDR
+2026-12-20 20:24:10 [INFO] - [FETCHING] {'symbol': 'SMCB.JK', 'date': '2026-06-05', 'dividend_original': 36.518, 'dividend': 36.518, 'recording_date': '2026-06-08', 'cum_date': '2026-06-04', 'updated_on': '2026-12-20 20:24:10', 'payment_date': '2026-06-18'}
+2026-12-20 20:24:10 [INFO] - [AMOUNT] TAPG.JK 2026-06-05 raw=91.0 previous=50.0 ratio=1.820e+00 -> IDR
+2026-12-20 20:24:10 [INFO] - [FETCHING] {'symbol': 'TAPG.JK', 'date': '2026-06-05', 'dividend_original': 91.0, 'dividend': 91.0, 'recording_date': '2026-06-08', 'cum_date': '2026-06-04', 'updated_on': '2026-12-20 20:24:10', 'payment_date': '2026-06-19'}
+2026-12-20 20:24:10 [INFO] - [AMOUNT] BOBA.JK 2026-06-04 raw=6.0 previous=2.0 ratio=3.000e+00 -> IDR
+2026-12-20 20:24:10 [INFO] - [FETCHING] {'symbol': 'BOBA.JK', 'date': '2026-06-04', 'dividend_original': 6.0, 'dividend': 6.0, 'recording_date': '2026-06-05', 'cum_date': '2026-06-03', 'updated_on': '2026-12-20 20:24:10', 'payment_date': '2026-06-22'}
+2026-12-20 20:24:11 [INFO] - [AMOUNT] CRSN.JK 2026-06-04 raw=0.33 previous=2.33 ratio=1.416e-01 -> IDR
+2026-12-20 20:24:11 [INFO] - [FETCHING] {'symbol': 'CRSN.JK', 'date': '2026-06-04', 'dividend_original': 0.33, 'dividend': 0.33, 'recording_date': '2026-06-05', 'cum_date': '2026-06-03', 'updated_on': '2026-12-20 20:24:11', 'payment_date': '2026-06-24'}
+2026-12-20 20:24:11 [INFO] - [AMOUNT] EMTK.JK 2026-06-04 raw=5.0 previous=5.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:11 [INFO] - [FETCHING] {'symbol': 'EMTK.JK', 'date': '2026-06-04', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-06-05', 'cum_date': '2026-06-03', 'updated_on': '2026-12-20 20:24:11', 'payment_date': '2026-06-19'}
+2026-12-20 20:24:11 [INFO] - [AMOUNT] INTP.JK 2026-06-04 raw=468.0 previous=259.0 ratio=1.807e+00 -> IDR
+2026-12-20 20:24:11 [INFO] - [FETCHING] {'symbol': 'INTP.JK', 'date': '2026-06-04', 'dividend_original': 468.0, 'dividend': 468.0, 'recording_date': '2026-06-05', 'cum_date': '2026-06-03', 'updated_on': '2026-12-20 20:24:11', 'payment_date': '2026-06-19'}
+2026-12-20 20:24:11 [INFO] - [AMOUNT] KINO.JK 2026-06-04 raw=45.0 previous=32.0 ratio=1.406e+00 -> IDR
+2026-12-20 20:24:11 [INFO] - [FETCHING] {'symbol': 'KINO.JK', 'date': '2026-06-04', 'dividend_original': 45.0, 'dividend': 45.0, 'recording_date': '2026-06-05', 'cum_date': '2026-06-03', 'updated_on': '2026-12-20 20:24:11', 'payment_date': '2026-06-24'}
+2026-12-20 20:24:11 [INFO] - [AMOUNT] KLBF.JK 2026-06-04 raw=20.0 previous=36.0 ratio=5.556e-01 -> IDR
+2026-12-20 20:24:11 [INFO] - [FETCHING] {'symbol': 'KLBF.JK', 'date': '2026-06-04', 'dividend_original': 20.0, 'dividend': 20.0, 'recording_date': '2026-06-05', 'cum_date': '2026-06-03', 'updated_on': '2026-12-20 20:24:11', 'payment_date': '2026-06-24'}
+2026-12-20 20:24:11 [INFO] - [AMOUNT] KMDS.JK 2026-06-04 raw=26.0 previous=16.0 ratio=1.625e+00 -> IDR
+2026-12-20 20:24:11 [INFO] - [FETCHING] {'symbol': 'KMDS.JK', 'date': '2026-06-04', 'dividend_original': 26.0, 'dividend': 26.0, 'recording_date': '2026-06-05', 'cum_date': '2026-06-03', 'updated_on': '2026-12-20 20:24:11', 'payment_date': '2026-06-22'}
+2026-12-20 20:24:11 [INFO] - [AMOUNT] MYOH.JK 2026-06-04 raw=65.48 previous=59.08 ratio=1.108e+00 -> IDR
+2026-12-20 20:24:11 [INFO] - [FETCHING] {'symbol': 'MYOH.JK', 'date': '2026-06-04', 'dividend_original': 65.48, 'dividend': 65.48, 'recording_date': '2026-06-05', 'cum_date': '2026-06-03', 'updated_on': '2026-12-20 20:24:11', 'payment_date': '2026-06-24'}
+2026-12-20 20:24:12 [INFO] - [AMOUNT] PGUN.JK 2026-06-04 raw=6.97 previous=2.07 ratio=3.367e+00 -> IDR
+2026-12-20 20:24:12 [INFO] - [FETCHING] {'symbol': 'PGUN.JK', 'date': '2026-06-04', 'dividend_original': 6.97, 'dividend': 6.97, 'recording_date': '2026-06-05', 'cum_date': '2026-06-03', 'updated_on': '2026-12-20 20:24:12', 'payment_date': '2026-06-24'}
+2026-12-20 20:24:12 [INFO] - [AMOUNT] RMKE.JK 2026-06-04 raw=30.0 previous=0.7 ratio=4.286e+01 -> IDR
+2026-12-20 20:24:12 [INFO] - [FETCHING] {'symbol': 'RMKE.JK', 'date': '2026-06-04', 'dividend_original': 30.0, 'dividend': 30.0, 'recording_date': '2026-06-05', 'cum_date': '2026-06-03', 'updated_on': '2026-12-20 20:24:12', 'payment_date': '2026-06-24'}
+2026-12-20 20:24:12 [INFO] - [AMOUNT] SCMA.JK 2026-06-04 raw=12.0 previous=9.0 ratio=1.333e+00 -> IDR
+2026-12-20 20:24:12 [INFO] - [FETCHING] {'symbol': 'SCMA.JK', 'date': '2026-06-04', 'dividend_original': 12.0, 'dividend': 12.0, 'recording_date': '2026-06-05', 'cum_date': '2026-06-03', 'updated_on': '2026-12-20 20:24:12', 'payment_date': '2026-06-18'}
+2026-12-20 20:24:12 [INFO] - [AMOUNT] SMKL.JK 2026-06-04 raw=3.0 previous=3.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:12 [INFO] - [FETCHING] {'symbol': 'SMKL.JK', 'date': '2026-06-04', 'dividend_original': 3.0, 'dividend': 3.0, 'recording_date': '2026-06-05', 'cum_date': '2026-06-03', 'updated_on': '2026-12-20 20:24:12', 'payment_date': '2026-06-24'}
+2026-12-20 20:24:13 [INFO] - [AMOUNT] UVCR.JK 2026-06-04 raw=0.5 previous=0.347 ratio=1.441e+00 -> IDR
+2026-12-20 20:24:13 [INFO] - [FETCHING] {'symbol': 'UVCR.JK', 'date': '2026-06-04', 'dividend_original': 0.5, 'dividend': 0.5, 'recording_date': '2026-06-05', 'cum_date': '2026-06-03', 'updated_on': '2026-12-20 20:24:13', 'payment_date': '2026-06-24'}
+2026-12-20 20:24:13 [INFO] - [AMOUNT] ASRM.JK 2026-06-03 raw=3.0 previous=16.25 ratio=1.846e-01 -> IDR
+2026-12-20 20:24:13 [INFO] - [FETCHING] {'symbol': 'ASRM.JK', 'date': '2026-06-03', 'dividend_original': 3.0, 'dividend': 3.0, 'recording_date': '2026-06-04', 'cum_date': '2026-06-02', 'updated_on': '2026-12-20 20:24:13', 'payment_date': '2026-06-19'}
+2026-12-20 20:24:13 [INFO] - [AMOUNT] BFIN.JK 2026-06-03 raw=35.0 previous=35.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:13 [INFO] - [FETCHING] {'symbol': 'BFIN.JK', 'date': '2026-06-03', 'dividend_original': 35.0, 'dividend': 35.0, 'recording_date': '2026-06-04', 'cum_date': '2026-06-02', 'updated_on': '2026-12-20 20:24:13', 'payment_date': '2026-06-18'}
+2026-12-20 20:24:13 [INFO] - [AMOUNT] CPIN.JK 2026-06-03 raw=180.0 previous=108.0 ratio=1.667e+00 -> IDR
+2026-12-20 20:24:13 [INFO] - [FETCHING] {'symbol': 'CPIN.JK', 'date': '2026-06-03', 'dividend_original': 180.0, 'dividend': 180.0, 'recording_date': '2026-06-04', 'cum_date': '2026-06-02', 'updated_on': '2026-12-20 20:24:13', 'payment_date': '2026-06-12'}
+2026-12-20 20:24:13 [INFO] - [AMOUNT] GEMA.JK 2026-06-03 raw=2.0 previous=3.0 ratio=6.667e-01 -> IDR
+2026-12-20 20:24:13 [INFO] - [FETCHING] {'symbol': 'GEMA.JK', 'date': '2026-06-03', 'dividend_original': 2.0, 'dividend': 2.0, 'recording_date': '2026-06-04', 'cum_date': '2026-06-02', 'updated_on': '2026-12-20 20:24:13', 'payment_date': '2026-06-19'}
+2026-12-20 20:24:13 [INFO] - [AMOUNT] INDY.JK 2026-06-03 raw=10.24875 previous=15.9313 ratio=6.433e-01 -> IDR
+2026-12-20 20:24:13 [INFO] - [FETCHING] {'symbol': 'INDY.JK', 'date': '2026-06-03', 'dividend_original': 10.24875, 'dividend': 10.24875, 'recording_date': '2026-06-04', 'cum_date': '2026-06-02', 'updated_on': '2026-12-20 20:24:13', 'payment_date': '2026-06-19'}
+2026-12-20 20:24:14 [INFO] - [AMOUNT] INET.JK 2026-06-03 raw=0.04 previous=0.08 ratio=5.000e-01 -> IDR
+2026-12-20 20:24:14 [INFO] - [FETCHING] {'symbol': 'INET.JK', 'date': '2026-06-03', 'dividend_original': 0.04, 'dividend': 0.04, 'recording_date': '2026-06-04', 'cum_date': '2026-06-02', 'updated_on': '2026-12-20 20:24:14', 'payment_date': '2026-06-11'}
+2026-12-20 20:24:14 [INFO] - [AMOUNT] JATI.JK 2026-06-03 raw=1.913530524 previous=0.46694 ratio=4.098e+00 -> IDR
+2026-12-20 20:24:14 [INFO] - [FETCHING] {'symbol': 'JATI.JK', 'date': '2026-06-03', 'dividend_original': 1.913530524, 'dividend': 1.913530524, 'recording_date': '2026-06-04', 'cum_date': '2026-06-02', 'updated_on': '2026-12-20 20:24:14', 'payment_date': '2026-06-19'}
+2026-12-20 20:24:14 [INFO] - [AMOUNT] JSMR.JK 2026-06-03 raw=156.22919 previous=156.229 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:14 [INFO] - [FETCHING] {'symbol': 'JSMR.JK', 'date': '2026-06-03', 'dividend_original': 156.22919, 'dividend': 156.22919, 'recording_date': '2026-06-04', 'cum_date': '2026-06-02', 'updated_on': '2026-12-20 20:24:14', 'payment_date': '2026-06-19'}
+2026-12-20 20:24:14 [INFO] - [AMOUNT] LFLO.JK 2026-06-03 raw=4.5880857276508 previous=4.0 ratio=1.147e+00 -> IDR
+2026-12-20 20:24:14 [INFO] - [FETCHING] {'symbol': 'LFLO.JK', 'date': '2026-06-03', 'dividend_original': 4.5880857276508, 'dividend': 4.5880857276508, 'recording_date': '2026-06-04', 'cum_date': '2026-06-02', 'updated_on': '2026-12-20 20:24:14', 'payment_date': '2026-06-19'}
+2026-12-20 20:24:14 [INFO] - [AMOUNT] NELY.JK 2026-06-03 raw=10.0 previous=10.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:14 [INFO] - [FETCHING] {'symbol': 'NELY.JK', 'date': '2026-06-03', 'dividend_original': 10.0, 'dividend': 10.0, 'recording_date': '2026-06-04', 'cum_date': '2026-06-02', 'updated_on': '2026-12-20 20:24:14', 'payment_date': '2026-06-19'}
+2026-12-20 20:24:15 [INFO] - Fetching page 8...
+2026-12-20 20:24:16 [INFO] - [AMOUNT] RGAS.JK 2026-06-03 raw=1.1 no previous dividend, treated as IDR
+2026-12-20 20:24:16 [INFO] - [FETCHING] {'symbol': 'RGAS.JK', 'date': '2026-06-03', 'dividend_original': 1.1, 'dividend': 1.1, 'recording_date': '2026-06-04', 'cum_date': '2026-06-02', 'updated_on': '2026-12-20 20:24:16', 'payment_date': '2026-06-19'}
+2026-12-20 20:24:17 [INFO] - [AMOUNT] STAA.JK 2026-06-03 raw=75.0 previous=55.0 ratio=1.364e+00 -> IDR
+2026-12-20 20:24:17 [INFO] - [FETCHING] {'symbol': 'STAA.JK', 'date': '2026-06-03', 'dividend_original': 75.0, 'dividend': 75.0, 'recording_date': '2026-06-04', 'cum_date': '2026-06-02', 'updated_on': '2026-12-20 20:24:17', 'payment_date': '2026-06-11'}
+2026-12-20 20:24:17 [INFO] - [AMOUNT] TOWR.JK 2026-06-03 raw=6.89 previous=6.87 ratio=1.003e+00 -> IDR
+2026-12-20 20:24:17 [INFO] - [FETCHING] {'symbol': 'TOWR.JK', 'date': '2026-06-03', 'dividend_original': 6.89, 'dividend': 6.89, 'recording_date': '2026-06-04', 'cum_date': '2026-06-02', 'updated_on': '2026-12-20 20:24:17', 'payment_date': '2026-06-19'}
+2026-12-20 20:24:17 [INFO] - [AMOUNT] ASLC.JK 2026-06-02 raw=1.0 previous=1.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:17 [INFO] - [FETCHING] {'symbol': 'ASLC.JK', 'date': '2026-06-02', 'dividend_original': 1.0, 'dividend': 1.0, 'recording_date': '2026-06-03', 'cum_date': '2026-05-29', 'updated_on': '2026-12-20 20:24:17', 'payment_date': '2026-06-19'}
+2026-12-20 20:24:17 [INFO] - [AMOUNT] GEMS.JK 2026-06-02 raw=237.95 previous=277.0 ratio=8.590e-01 -> IDR
+2026-12-20 20:24:17 [INFO] - [FETCHING] {'symbol': 'GEMS.JK', 'date': '2026-06-02', 'dividend_original': 237.95, 'dividend': 237.95, 'recording_date': '2026-06-03', 'cum_date': '2026-05-29', 'updated_on': '2026-12-20 20:24:17', 'payment_date': '2026-06-11'}
+2026-12-20 20:24:17 [INFO] - [AMOUNT] PPGL.JK 2026-06-02 raw=39.5 previous=4.0 ratio=9.875e+00 -> IDR
+2026-12-20 20:24:17 [INFO] - [FETCHING] {'symbol': 'PPGL.JK', 'date': '2026-06-02', 'dividend_original': 39.5, 'dividend': 39.5, 'recording_date': '2026-06-03', 'cum_date': '2026-05-29', 'updated_on': '2026-12-20 20:24:17', 'payment_date': '2026-06-17'}
+2026-12-20 20:24:17 [INFO] - [AMOUNT] PTPS.JK 2026-06-02 raw=4.5 previous=3.5 ratio=1.286e+00 -> IDR
+2026-12-20 20:24:17 [INFO] - [FETCHING] {'symbol': 'PTPS.JK', 'date': '2026-06-02', 'dividend_original': 4.5, 'dividend': 4.5, 'recording_date': '2026-06-03', 'cum_date': '2026-05-29', 'updated_on': '2026-12-20 20:24:17', 'payment_date': '2026-06-11'}
+2026-12-20 20:24:17 [INFO] - [AMOUNT] SOHO.JK 2026-06-02 raw=39.5 previous=33.1 ratio=1.193e+00 -> IDR
+2026-12-20 20:24:17 [INFO] - [FETCHING] {'symbol': 'SOHO.JK', 'date': '2026-06-02', 'dividend_original': 39.5, 'dividend': 39.5, 'recording_date': '2026-06-03', 'cum_date': '2026-05-29', 'updated_on': '2026-12-20 20:24:17', 'payment_date': '2026-06-18'}
+2026-12-20 20:24:17 [INFO] - [AMOUNT] SRSN.JK 2026-06-02 raw=1.1 previous=1.0 ratio=1.100e+00 -> IDR
+2026-12-20 20:24:17 [INFO] - [FETCHING] {'symbol': 'SRSN.JK', 'date': '2026-06-02', 'dividend_original': 1.1, 'dividend': 1.1, 'recording_date': '2026-06-03', 'cum_date': '2026-05-29', 'updated_on': '2026-12-20 20:24:17', 'payment_date': '2026-06-19'}
+2026-12-20 20:24:18 [INFO] - [AMOUNT] TCID.JK 2026-06-02 raw=38.0 previous=94.0 ratio=4.043e-01 -> IDR
+2026-12-20 20:24:18 [INFO] - [FETCHING] {'symbol': 'TCID.JK', 'date': '2026-06-02', 'dividend_original': 38.0, 'dividend': 38.0, 'recording_date': '2026-06-03', 'cum_date': '2026-05-29', 'updated_on': '2026-12-20 20:24:18', 'payment_date': '2026-06-18'}
+2026-12-20 20:24:18 [INFO] - [AMOUNT] TPMA.JK 2026-06-02 raw=42.0 previous=80.0 ratio=5.250e-01 -> IDR
+2026-12-20 20:24:18 [INFO] - [FETCHING] {'symbol': 'TPMA.JK', 'date': '2026-06-02', 'dividend_original': 42.0, 'dividend': 42.0, 'recording_date': '2026-06-03', 'cum_date': '2026-05-29', 'updated_on': '2026-12-20 20:24:18', 'payment_date': '2026-06-18'}
+2026-12-20 20:24:18 [INFO] - [AMOUNT] BBLD.JK 2026-05-29 raw=2.5 previous=12.0 ratio=2.083e-01 -> IDR
+2026-12-20 20:24:18 [INFO] - [FETCHING] {'symbol': 'BBLD.JK', 'date': '2026-05-29', 'dividend_original': 2.5, 'dividend': 2.5, 'recording_date': '2026-06-02', 'cum_date': '2026-05-26', 'updated_on': '2026-12-20 20:24:18', 'payment_date': '2026-06-18'}
+2026-12-20 20:24:18 [INFO] - [AMOUNT] HMSP.JK 2026-05-29 raw=56.3 previous=56.2 ratio=1.002e+00 -> IDR
+2026-12-20 20:24:18 [INFO] - [FETCHING] {'symbol': 'HMSP.JK', 'date': '2026-05-29', 'dividend_original': 56.3, 'dividend': 56.3, 'recording_date': '2026-06-02', 'cum_date': '2026-05-26', 'updated_on': '2026-12-20 20:24:18', 'payment_date': '2026-06-19'}
+2026-12-20 20:24:18 [INFO] - [AMOUNT] IFSH.JK 2026-05-29 raw=26.0 previous=13.05 ratio=1.992e+00 -> IDR
+2026-12-20 20:24:18 [INFO] - [FETCHING] {'symbol': 'IFSH.JK', 'date': '2026-05-29', 'dividend_original': 26.0, 'dividend': 26.0, 'recording_date': '2026-06-02', 'cum_date': '2026-05-26', 'updated_on': '2026-12-20 20:24:18', 'payment_date': '2026-06-17'}
+2026-12-20 20:24:19 [INFO] - [AMOUNT] IRSX.JK 2026-05-29 raw=0.17 no previous dividend, treated as IDR
+2026-12-20 20:24:19 [INFO] - [FETCHING] {'symbol': 'IRSX.JK', 'date': '2026-05-29', 'dividend_original': 0.17, 'dividend': 0.17, 'recording_date': '2026-06-02', 'cum_date': '2026-05-26', 'updated_on': '2026-12-20 20:24:19', 'payment_date': '2026-06-10'}
+2026-12-20 20:24:19 [INFO] - [AMOUNT] SKRN.JK 2026-05-29 raw=18.0 previous=40.0 ratio=4.500e-01 -> IDR
+2026-12-20 20:24:19 [INFO] - [FETCHING] {'symbol': 'SKRN.JK', 'date': '2026-05-29', 'dividend_original': 18.0, 'dividend': 18.0, 'recording_date': '2026-06-02', 'cum_date': '2026-05-26', 'updated_on': '2026-12-20 20:24:19', 'payment_date': '2026-06-05'}
+2026-12-20 20:24:19 [INFO] - [AMOUNT] SMBR.JK 2026-05-29 raw=3.46185 previous=2.60264 ratio=1.330e+00 -> IDR
+2026-12-20 20:24:19 [INFO] - [FETCHING] {'symbol': 'SMBR.JK', 'date': '2026-05-29', 'dividend_original': 3.46185, 'dividend': 3.46185, 'recording_date': '2026-06-02', 'cum_date': '2026-05-26', 'updated_on': '2026-12-20 20:24:19', 'payment_date': '2026-06-17'}
+2026-12-20 20:24:19 [INFO] - [AMOUNT] SRTG.JK 2026-05-29 raw=103.3 previous=14.75 ratio=7.003e+00 -> IDR
+2026-12-20 20:24:19 [INFO] - [FETCHING] {'symbol': 'SRTG.JK', 'date': '2026-05-29', 'dividend_original': 103.3, 'dividend': 103.3, 'recording_date': '2026-06-02', 'cum_date': '2026-05-26', 'updated_on': '2026-12-20 20:24:19', 'payment_date': '2026-06-12'}
+2026-12-20 20:24:19 [INFO] - [AMOUNT] UNIC.JK 2026-05-29 raw=1447.0 previous=215.0 ratio=6.730e+00 -> IDR
+2026-12-20 20:24:19 [INFO] - [FETCHING] {'symbol': 'UNIC.JK', 'date': '2026-05-29', 'dividend_original': 1447.0, 'dividend': 1447.0, 'recording_date': '2026-06-02', 'cum_date': '2026-05-26', 'updated_on': '2026-12-20 20:24:19', 'payment_date': '2026-06-09'}
+2026-12-20 20:24:19 [INFO] - [AMOUNT] WIIM.JK 2026-05-29 raw=104.4 previous=64.8 ratio=1.611e+00 -> IDR
+2026-12-20 20:24:19 [INFO] - [FETCHING] {'symbol': 'WIIM.JK', 'date': '2026-05-29', 'dividend_original': 104.4, 'dividend': 104.4, 'recording_date': '2026-06-02', 'cum_date': '2026-05-26', 'updated_on': '2026-12-20 20:24:19', 'payment_date': '2026-06-12'}
+2026-12-20 20:24:20 [INFO] - [AMOUNT] GGRP.JK 2026-05-26 raw=28.0 previous=7.433 ratio=3.767e+00 -> IDR
+2026-12-20 20:24:20 [INFO] - [FETCHING] {'symbol': 'GGRP.JK', 'date': '2026-05-26', 'dividend_original': 28.0, 'dividend': 28.0, 'recording_date': '2026-05-29', 'cum_date': '2026-05-25', 'updated_on': '2026-12-20 20:24:20', 'payment_date': '2026-06-18'}
+2026-12-20 20:24:20 [INFO] - [AMOUNT] HYGN.JK 2026-05-26 raw=3.0 previous=2.4 ratio=1.250e+00 -> IDR
+2026-12-20 20:24:20 [INFO] - [FETCHING] {'symbol': 'HYGN.JK', 'date': '2026-05-26', 'dividend_original': 3.0, 'dividend': 3.0, 'recording_date': '2026-05-29', 'cum_date': '2026-05-25', 'updated_on': '2026-12-20 20:24:20', 'payment_date': '2026-06-18'}
+2026-12-20 20:24:20 [INFO] - [AMOUNT] NTBK.JK 2026-05-26 raw=0.0524 previous=0.0474 ratio=1.105e+00 -> IDR
+2026-12-20 20:24:20 [INFO] - [FETCHING] {'symbol': 'NTBK.JK', 'date': '2026-05-26', 'dividend_original': 0.0524, 'dividend': 0.0524, 'recording_date': '2026-05-29', 'cum_date': '2026-05-25', 'updated_on': '2026-12-20 20:24:20', 'payment_date': '2026-06-08'}
+2026-12-20 20:24:20 [INFO] - [AMOUNT] TPIA.JK 2026-05-26 raw=6.07341 previous=3.8427 ratio=1.581e+00 -> IDR
+2026-12-20 20:24:20 [INFO] - [FETCHING] {'symbol': 'TPIA.JK', 'date': '2026-05-26', 'dividend_original': 6.07341, 'dividend': 6.07341, 'recording_date': '2026-05-29', 'cum_date': '2026-05-25', 'updated_on': '2026-12-20 20:24:20', 'payment_date': '2026-06-17'}
+2026-12-20 20:24:20 [INFO] - [AMOUNT] WINS.JK 2026-05-26 raw=2.0 previous=5.0 ratio=4.000e-01 -> IDR
+2026-12-20 20:24:20 [INFO] - [FETCHING] {'symbol': 'WINS.JK', 'date': '2026-05-26', 'dividend_original': 2.0, 'dividend': 2.0, 'recording_date': '2026-05-29', 'cum_date': '2026-05-25', 'updated_on': '2026-12-20 20:24:20', 'payment_date': '2026-06-18'}
+2026-12-20 20:24:20 [INFO] - [AMOUNT] WTON.JK 2026-05-26 raw=0.46 previous=0.75 ratio=6.133e-01 -> IDR
+2026-12-20 20:24:20 [INFO] - [FETCHING] {'symbol': 'WTON.JK', 'date': '2026-05-26', 'dividend_original': 0.46, 'dividend': 0.46, 'recording_date': '2026-05-29', 'cum_date': '2026-05-25', 'updated_on': '2026-12-20 20:24:20', 'payment_date': '2026-06-12'}
+2026-12-20 20:24:21 [INFO] - [AMOUNT] CHEM.JK 2026-05-25 raw=0.33 previous=0.77 ratio=4.286e-01 -> IDR
+2026-12-20 20:24:21 [INFO] - [FETCHING] {'symbol': 'CHEM.JK', 'date': '2026-05-25', 'dividend_original': 0.33, 'dividend': 0.33, 'recording_date': '2026-05-26', 'cum_date': '2026-05-22', 'updated_on': '2026-12-20 20:24:21', 'payment_date': '2026-06-17'}
+2026-12-20 20:24:21 [INFO] - [AMOUNT] CITA.JK 2026-05-25 raw=351.0 previous=328.0 ratio=1.070e+00 -> IDR
+2026-12-20 20:24:21 [INFO] - [FETCHING] {'symbol': 'CITA.JK', 'date': '2026-05-25', 'dividend_original': 351.0, 'dividend': 351.0, 'recording_date': '2026-05-26', 'cum_date': '2026-05-22', 'updated_on': '2026-12-20 20:24:21', 'payment_date': '2026-06-12'}
+2026-12-20 20:24:21 [INFO] - [AMOUNT] MDLA.JK 2026-05-25 raw=12.6 previous=9.8 ratio=1.286e+00 -> IDR
+2026-12-20 20:24:21 [INFO] - [FETCHING] {'symbol': 'MDLA.JK', 'date': '2026-05-25', 'dividend_original': 12.6, 'dividend': 12.6, 'recording_date': '2026-05-26', 'cum_date': '2026-05-22', 'updated_on': '2026-12-20 20:24:21', 'payment_date': '2026-06-17'}
+2026-12-20 20:24:21 [INFO] - [AMOUNT] PLIN.JK 2026-05-25 raw=79.0 previous=76.0 ratio=1.039e+00 -> IDR
+2026-12-20 20:24:21 [INFO] - [FETCHING] {'symbol': 'PLIN.JK', 'date': '2026-05-25', 'dividend_original': 79.0, 'dividend': 79.0, 'recording_date': '2026-05-26', 'cum_date': '2026-05-22', 'updated_on': '2026-12-20 20:24:21', 'payment_date': '2026-06-04'}
+2026-12-20 20:24:21 [INFO] - [AMOUNT] TGKA.JK 2026-05-25 raw=285.0 previous=30.0 ratio=9.500e+00 -> IDR
+2026-12-20 20:24:21 [INFO] - [FETCHING] {'symbol': 'TGKA.JK', 'date': '2026-05-25', 'dividend_original': 285.0, 'dividend': 285.0, 'recording_date': '2026-05-26', 'cum_date': '2026-05-22', 'updated_on': '2026-12-20 20:24:21', 'payment_date': '2026-06-05'}
+2026-12-20 20:24:21 [INFO] - [AMOUNT] MCOL.JK 2026-05-22 raw=200.0 previous=80.0 ratio=2.500e+00 -> IDR
+2026-12-20 20:24:21 [INFO] - [FETCHING] {'symbol': 'MCOL.JK', 'date': '2026-05-22', 'dividend_original': 200.0, 'dividend': 200.0, 'recording_date': '2026-05-25', 'cum_date': '2026-05-21', 'updated_on': '2026-12-20 20:24:21', 'payment_date': '2026-06-08'}
+2026-12-20 20:24:21 [INFO] - [AMOUNT] OBAT.JK 2026-05-22 raw=7.548 previous=22.37 ratio=3.374e-01 -> IDR
+2026-12-20 20:24:21 [INFO] - [FETCHING] {'symbol': 'OBAT.JK', 'date': '2026-05-22', 'dividend_original': 7.548, 'dividend': 7.548, 'recording_date': '2026-05-25', 'cum_date': '2026-05-21', 'updated_on': '2026-12-20 20:24:21', 'payment_date': '2026-06-12'}
+2026-12-20 20:24:21 [INFO] - [AMOUNT] PMUI.JK 2026-05-22 raw=5.0 no previous dividend, treated as IDR
+2026-12-20 20:24:21 [INFO] - [FETCHING] {'symbol': 'PMUI.JK', 'date': '2026-05-22', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-05-25', 'cum_date': '2026-05-21', 'updated_on': '2026-12-20 20:24:21', 'payment_date': '2026-06-12'}
+2026-12-20 20:24:22 [INFO] - [AMOUNT] RALS.JK 2026-05-22 raw=50.0 previous=60.0 ratio=8.333e-01 -> IDR
+2026-12-20 20:24:22 [INFO] - [FETCHING] {'symbol': 'RALS.JK', 'date': '2026-05-22', 'dividend_original': 50.0, 'dividend': 50.0, 'recording_date': '2026-05-25', 'cum_date': '2026-05-21', 'updated_on': '2026-12-20 20:24:22', 'payment_date': '2026-06-12'}
+2026-12-20 20:24:22 [INFO] - [AMOUNT] CDIA.JK 2026-05-21 raw=5.563434 previous=1.34 ratio=4.152e+00 -> IDR
+2026-12-20 20:24:22 [INFO] - [FETCHING] {'symbol': 'CDIA.JK', 'date': '2026-05-21', 'dividend_original': 5.563434, 'dividend': 5.563434, 'recording_date': '2026-05-22', 'cum_date': '2026-05-20', 'updated_on': '2026-12-20 20:24:22', 'payment_date': '2026-06-09'}
+2026-12-20 20:24:22 [INFO] - [AMOUNT] PANR.JK 2026-05-21 raw=30.0 previous=60.0 ratio=5.000e-01 -> IDR
+2026-12-20 20:24:22 [INFO] - [FETCHING] {'symbol': 'PANR.JK', 'date': '2026-05-21', 'dividend_original': 30.0, 'dividend': 30.0, 'recording_date': '2026-05-22', 'cum_date': '2026-05-20', 'updated_on': '2026-12-20 20:24:22', 'payment_date': '2026-06-11'}
+2026-12-20 20:24:22 [INFO] - [AMOUNT] PBID.JK 2026-05-21 raw=53.0 previous=55.0 ratio=9.636e-01 -> IDR
+2026-12-20 20:24:22 [INFO] - [FETCHING] {'symbol': 'PBID.JK', 'date': '2026-05-21', 'dividend_original': 53.0, 'dividend': 53.0, 'recording_date': '2026-05-22', 'cum_date': '2026-05-20', 'updated_on': '2026-12-20 20:24:22', 'payment_date': '2026-06-04'}
+2026-12-20 20:24:22 [INFO] - [AMOUNT] PDES.JK 2026-05-21 raw=1.0 no previous dividend, treated as IDR
+2026-12-20 20:24:22 [INFO] - [FETCHING] {'symbol': 'PDES.JK', 'date': '2026-05-21', 'dividend_original': 1.0, 'dividend': 1.0, 'recording_date': '2026-05-22', 'cum_date': '2026-05-20', 'updated_on': '2026-12-20 20:24:22', 'payment_date': '2026-06-11'}
+2026-12-20 20:24:22 [INFO] - [AMOUNT] POWR.JK 2026-05-21 raw=49.5272 previous=24.2053 ratio=2.046e+00 -> IDR
+2026-12-20 20:24:22 [INFO] - [FETCHING] {'symbol': 'POWR.JK', 'date': '2026-05-21', 'dividend_original': 49.5272, 'dividend': 49.5272, 'recording_date': '2026-05-22', 'cum_date': '2026-05-20', 'updated_on': '2026-12-20 20:24:22', 'payment_date': '2026-06-05'}
+2026-12-20 20:24:23 [INFO] - [AMOUNT] PSSI.JK 2026-05-21 raw=5.0 previous=8.0 ratio=6.250e-01 -> IDR
+2026-12-20 20:24:23 [INFO] - [FETCHING] {'symbol': 'PSSI.JK', 'date': '2026-05-21', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2026-05-22', 'cum_date': '2026-05-20', 'updated_on': '2026-12-20 20:24:23', 'payment_date': '2026-06-11'}
+2026-12-20 20:24:23 [INFO] - [AMOUNT] SMGR.JK 2026-05-21 raw=28.33 previous=96.2152 ratio=2.944e-01 -> IDR
+2026-12-20 20:24:23 [INFO] - [FETCHING] {'symbol': 'SMGR.JK', 'date': '2026-05-21', 'dividend_original': 28.33, 'dividend': 28.33, 'recording_date': '2026-05-22', 'cum_date': '2026-05-20', 'updated_on': '2026-12-20 20:24:23', 'payment_date': '2026-06-11'}
+2026-12-20 20:24:23 [INFO] - [AMOUNT] WEHA.JK 2026-05-21 raw=6.0 previous=6.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:23 [INFO] - [FETCHING] {'symbol': 'WEHA.JK', 'date': '2026-05-21', 'dividend_original': 6.0, 'dividend': 6.0, 'recording_date': '2026-05-22', 'cum_date': '2026-05-20', 'updated_on': '2026-12-20 20:24:23', 'payment_date': '2026-06-11'}
+2026-12-20 20:24:23 [INFO] - [AMOUNT] ARCI.JK 2026-05-20 raw=20.69 previous=19.81 ratio=1.044e+00 -> IDR
+2026-12-20 20:24:23 [INFO] - [FETCHING] {'symbol': 'ARCI.JK', 'date': '2026-05-20', 'dividend_original': 20.69, 'dividend': 20.69, 'recording_date': '2026-05-21', 'cum_date': '2026-05-19', 'updated_on': '2026-12-20 20:24:23', 'payment_date': '2026-06-09'}
+2026-12-20 20:24:23 [INFO] - [AMOUNT] BAYU.JK 2026-05-20 raw=100.0 previous=100.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:23 [INFO] - [FETCHING] {'symbol': 'BAYU.JK', 'date': '2026-05-20', 'dividend_original': 100.0, 'dividend': 100.0, 'recording_date': '2026-05-21', 'cum_date': '2026-05-19', 'updated_on': '2026-12-20 20:24:23', 'payment_date': '2026-06-10'}
+2026-12-20 20:24:23 [INFO] - [AMOUNT] KUAS.JK 2026-05-20 raw=1.5 previous=1.5 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:23 [INFO] - [FETCHING] {'symbol': 'KUAS.JK', 'date': '2026-05-20', 'dividend_original': 1.5, 'dividend': 1.5, 'recording_date': '2026-05-21', 'cum_date': '2026-05-19', 'updated_on': '2026-12-20 20:24:23', 'payment_date': '2026-06-10'}
+2026-12-20 20:24:24 [INFO] - [AMOUNT] LTLS.JK 2026-05-20 raw=31.0 previous=45.0 ratio=6.889e-01 -> IDR
+2026-12-20 20:24:24 [INFO] - [FETCHING] {'symbol': 'LTLS.JK', 'date': '2026-05-20', 'dividend_original': 31.0, 'dividend': 31.0, 'recording_date': '2026-05-21', 'cum_date': '2026-05-19', 'updated_on': '2026-12-20 20:24:24', 'payment_date': '2026-05-29'}
+2026-12-20 20:24:24 [INFO] - [AMOUNT] MARK.JK 2026-05-20 raw=50.0 previous=20.0 ratio=2.500e+00 -> IDR
+2026-12-20 20:24:24 [INFO] - [FETCHING] {'symbol': 'MARK.JK', 'date': '2026-05-20', 'dividend_original': 50.0, 'dividend': 50.0, 'recording_date': '2026-05-21', 'cum_date': '2026-05-19', 'updated_on': '2026-12-20 20:24:24', 'payment_date': '2026-06-10'}
+2026-12-20 20:24:24 [INFO] - [AMOUNT] RATU.JK 2026-05-20 raw=45.0 previous=40.0 ratio=1.125e+00 -> IDR
+2026-12-20 20:24:24 [INFO] - [FETCHING] {'symbol': 'RATU.JK', 'date': '2026-05-20', 'dividend_original': 45.0, 'dividend': 45.0, 'recording_date': '2026-05-21', 'cum_date': '2026-05-19', 'updated_on': '2026-12-20 20:24:24', 'payment_date': '2026-06-10'}
+2026-12-20 20:24:24 [INFO] - [AMOUNT] BJTM.JK 2026-05-19 raw=56.62 previous=54.71 ratio=1.035e+00 -> IDR
+2026-12-20 20:24:24 [INFO] - [FETCHING] {'symbol': 'BJTM.JK', 'date': '2026-05-19', 'dividend_original': 56.62, 'dividend': 56.62, 'recording_date': '2026-05-20', 'cum_date': '2026-05-18', 'updated_on': '2026-12-20 20:24:24', 'payment_date': '2026-06-05'}
+2026-12-20 20:24:25 [INFO] - Fetching page 9...
+2026-12-20 20:24:26 [INFO] - [AMOUNT] SHIP.JK 2026-05-19 raw=35.0 previous=103.0 ratio=3.398e-01 -> IDR
+2026-12-20 20:24:26 [INFO] - [FETCHING] {'symbol': 'SHIP.JK', 'date': '2026-05-19', 'dividend_original': 35.0, 'dividend': 35.0, 'recording_date': '2026-05-20', 'cum_date': '2026-05-18', 'updated_on': '2026-12-20 20:24:26', 'payment_date': '2026-05-26'}
+2026-12-20 20:24:26 [INFO] - [AMOUNT] TOTL.JK 2026-05-19 raw=110.0 previous=75.0 ratio=1.467e+00 -> IDR
+2026-12-20 20:24:26 [INFO] - [FETCHING] {'symbol': 'TOTL.JK', 'date': '2026-05-19', 'dividend_original': 110.0, 'dividend': 110.0, 'recording_date': '2026-05-20', 'cum_date': '2026-05-18', 'updated_on': '2026-12-20 20:24:26', 'payment_date': '2026-06-05'}
+2026-12-20 20:24:26 [INFO] - [AMOUNT] YUPI.JK 2026-05-19 raw=16.5742141148 previous=35.1104 ratio=4.721e-01 -> IDR
+2026-12-20 20:24:26 [INFO] - [FETCHING] {'symbol': 'YUPI.JK', 'date': '2026-05-19', 'dividend_original': 16.5742141148, 'dividend': 16.5742141148, 'recording_date': '2026-05-20', 'cum_date': '2026-05-18', 'updated_on': '2026-12-20 20:24:26', 'payment_date': '2026-05-29'}
+2026-12-20 20:24:26 [INFO] - [AMOUNT] BRIS.JK 2026-05-18 raw=32.810077 previous=22.7813 ratio=1.440e+00 -> IDR
+2026-12-20 20:24:26 [INFO] - [FETCHING] {'symbol': 'BRIS.JK', 'date': '2026-05-18', 'dividend_original': 32.810077, 'dividend': 32.810077, 'recording_date': '2026-05-19', 'cum_date': '2026-05-13', 'updated_on': '2026-12-20 20:24:26', 'payment_date': '2026-06-05'}
+2026-12-20 20:24:27 [INFO] - [AMOUNT] ISAT.JK 2026-05-18 raw=111.0 previous=83.8 ratio=1.325e+00 -> IDR
+2026-12-20 20:24:27 [INFO] - [FETCHING] {'symbol': 'ISAT.JK', 'date': '2026-05-18', 'dividend_original': 111.0, 'dividend': 111.0, 'recording_date': '2026-05-19', 'cum_date': '2026-05-13', 'updated_on': '2026-12-20 20:24:27', 'payment_date': '2026-06-05'}
+2026-12-20 20:24:27 [INFO] - [AMOUNT] NICL.JK 2026-05-13 raw=6.0 previous=15.0 ratio=4.000e-01 -> IDR
+2026-12-20 20:24:27 [INFO] - [FETCHING] {'symbol': 'NICL.JK', 'date': '2026-05-13', 'dividend_original': 6.0, 'dividend': 6.0, 'recording_date': '2026-05-18', 'cum_date': '2026-05-12', 'updated_on': '2026-12-20 20:24:27', 'payment_date': '2026-05-26'}
+2026-12-20 20:24:27 [INFO] - [AMOUNT] MSJA.JK 2026-05-12 raw=15.0 previous=12.0 ratio=1.250e+00 -> IDR
+2026-12-20 20:24:27 [INFO] - [FETCHING] {'symbol': 'MSJA.JK', 'date': '2026-05-12', 'dividend_original': 15.0, 'dividend': 15.0, 'recording_date': '2026-05-13', 'cum_date': '2026-05-11', 'updated_on': '2026-12-20 20:24:27', 'payment_date': '2026-06-04'}
+2026-12-20 20:24:27 [INFO] - [AMOUNT] SSMS.JK 2026-05-12 raw=83.99 previous=47.24 ratio=1.778e+00 -> IDR
+2026-12-20 20:24:27 [INFO] - [FETCHING] {'symbol': 'SSMS.JK', 'date': '2026-05-12', 'dividend_original': 83.99, 'dividend': 83.99, 'recording_date': '2026-05-13', 'cum_date': '2026-05-11', 'updated_on': '2026-12-20 20:24:27', 'payment_date': '2026-06-04'}
+2026-12-20 20:24:27 [INFO] - [AMOUNT] ABMM.JK 2026-05-11 raw=97.0 previous=153.0 ratio=6.340e-01 -> IDR
+2026-12-20 20:24:27 [INFO] - [FETCHING] {'symbol': 'ABMM.JK', 'date': '2026-05-11', 'dividend_original': 97.0, 'dividend': 97.0, 'recording_date': '2026-05-12', 'cum_date': '2026-05-08', 'updated_on': '2026-12-20 20:24:27', 'payment_date': '2026-05-26'}
+2026-12-20 20:24:27 [INFO] - [AMOUNT] BMRI.JK 2026-05-11 raw=376.956938949 previous=100.0 ratio=3.770e+00 -> IDR
+2026-12-20 20:24:27 [INFO] - [FETCHING] {'symbol': 'BMRI.JK', 'date': '2026-05-11', 'dividend_original': 376.956938949, 'dividend': 376.956938949, 'recording_date': '2026-05-12', 'cum_date': '2026-05-08', 'updated_on': '2026-12-20 20:24:27', 'payment_date': '2026-05-25'}
+2026-12-20 20:24:27 [INFO] - [AMOUNT] JPFA.JK 2026-05-11 raw=140.0 previous=70.0 ratio=2.000e+00 -> IDR
+2026-12-20 20:24:27 [INFO] - [FETCHING] {'symbol': 'JPFA.JK', 'date': '2026-05-11', 'dividend_original': 140.0, 'dividend': 140.0, 'recording_date': '2026-05-12', 'cum_date': '2026-05-08', 'updated_on': '2026-12-20 20:24:27', 'payment_date': '2026-05-19'}
+2026-12-20 20:24:27 [INFO] - [AMOUNT] LPGI.JK 2026-05-11 raw=10.0 previous=6.0 ratio=1.667e+00 -> IDR
+2026-12-20 20:24:27 [INFO] - [FETCHING] {'symbol': 'LPGI.JK', 'date': '2026-05-11', 'dividend_original': 10.0, 'dividend': 10.0, 'recording_date': '2026-05-12', 'cum_date': '2026-05-08', 'updated_on': '2026-12-20 20:24:27', 'payment_date': '2026-05-29'}
+2026-12-20 20:24:27 [INFO] - [AMOUNT] MLPT.JK 2026-05-11 raw=80.0 previous=2.14 ratio=3.738e+01 -> IDR
+2026-12-20 20:24:27 [INFO] - [FETCHING] {'symbol': 'MLPT.JK', 'date': '2026-05-11', 'dividend_original': 80.0, 'dividend': 80.0, 'recording_date': '2026-05-12', 'cum_date': '2026-05-08', 'updated_on': '2026-12-20 20:24:27', 'payment_date': '2026-06-03'}
+2026-12-20 20:24:28 [INFO] - [AMOUNT] PZZA.JK 2026-05-11 raw=1.66 previous=19.9635 ratio=8.315e-02 -> IDR
+2026-12-20 20:24:28 [INFO] - [FETCHING] {'symbol': 'PZZA.JK', 'date': '2026-05-11', 'dividend_original': 1.66, 'dividend': 1.66, 'recording_date': '2026-05-12', 'cum_date': '2026-05-08', 'updated_on': '2026-12-20 20:24:28', 'payment_date': '2026-06-03'}
+2026-12-20 20:24:28 [INFO] - [AMOUNT] SMSM.JK 2026-05-11 raw=25.0 previous=40.0 ratio=6.250e-01 -> IDR
+2026-12-20 20:24:28 [INFO] - [FETCHING] {'symbol': 'SMSM.JK', 'date': '2026-05-11', 'dividend_original': 25.0, 'dividend': 25.0, 'recording_date': '2026-05-12', 'cum_date': '2026-05-08', 'updated_on': '2026-12-20 20:24:28', 'payment_date': '2026-05-26'}
+2026-12-20 20:24:28 [INFO] - [AMOUNT] TUGU.JK 2026-05-11 raw=99.991764 previous=78.8457 ratio=1.268e+00 -> IDR
+2026-12-20 20:24:28 [INFO] - [FETCHING] {'symbol': 'TUGU.JK', 'date': '2026-05-11', 'dividend_original': 99.991764, 'dividend': 99.991764, 'recording_date': '2026-05-12', 'cum_date': '2026-05-08', 'updated_on': '2026-12-20 20:24:28', 'payment_date': '2026-06-03'}
+2026-12-20 20:24:28 [INFO] - [AMOUNT] ZYRX.JK 2026-05-11 raw=4.9 previous=1.71 ratio=2.865e+00 -> IDR
+2026-12-20 20:24:28 [INFO] - [FETCHING] {'symbol': 'ZYRX.JK', 'date': '2026-05-11', 'dividend_original': 4.9, 'dividend': 4.9, 'recording_date': '2026-05-12', 'cum_date': '2026-05-08', 'updated_on': '2026-12-20 20:24:28', 'payment_date': '2026-05-29'}
+2026-12-20 20:24:28 [INFO] - [AMOUNT] BJBR.JK 2026-05-08 raw=85.54 previous=85.25 ratio=1.003e+00 -> IDR
+2026-12-20 20:24:28 [INFO] - [FETCHING] {'symbol': 'BJBR.JK', 'date': '2026-05-08', 'dividend_original': 85.54, 'dividend': 85.54, 'recording_date': '2026-05-11', 'cum_date': '2026-05-07', 'updated_on': '2026-12-20 20:24:28', 'payment_date': '2026-05-26'}
+2026-12-20 20:24:28 [INFO] - [AMOUNT] EAST.JK 2026-05-08 raw=3.8 previous=5.6 ratio=6.786e-01 -> IDR
+2026-12-20 20:24:28 [INFO] - [FETCHING] {'symbol': 'EAST.JK', 'date': '2026-05-08', 'dividend_original': 3.8, 'dividend': 3.8, 'recording_date': '2026-05-11', 'cum_date': '2026-05-07', 'updated_on': '2026-12-20 20:24:28', 'payment_date': '2026-05-22'}
+2026-12-20 20:24:29 [INFO] - [AMOUNT] LIFE.JK 2026-05-08 raw=96.0 previous=160.0 ratio=6.000e-01 -> IDR
+2026-12-20 20:24:29 [INFO] - [FETCHING] {'symbol': 'LIFE.JK', 'date': '2026-05-08', 'dividend_original': 96.0, 'dividend': 96.0, 'recording_date': '2026-05-11', 'cum_date': '2026-05-07', 'updated_on': '2026-12-20 20:24:29', 'payment_date': '2026-05-26'}
+2026-12-20 20:24:29 [INFO] - [AMOUNT] LPIN.JK 2026-05-08 raw=45.0 previous=45.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:29 [INFO] - [FETCHING] {'symbol': 'LPIN.JK', 'date': '2026-05-08', 'dividend_original': 45.0, 'dividend': 45.0, 'recording_date': '2026-05-11', 'cum_date': '2026-05-07', 'updated_on': '2026-12-20 20:24:29', 'payment_date': '2026-05-25'}
+2026-12-20 20:24:29 [INFO] - [AMOUNT] SKLT.JK 2026-05-08 raw=8.0 previous=9.0 ratio=8.889e-01 -> IDR
+2026-12-20 20:24:29 [INFO] - [FETCHING] {'symbol': 'SKLT.JK', 'date': '2026-05-08', 'dividend_original': 8.0, 'dividend': 8.0, 'recording_date': '2026-05-11', 'cum_date': '2026-05-07', 'updated_on': '2026-12-20 20:24:29', 'payment_date': '2026-05-29'}
+2026-12-20 20:24:29 [INFO] - [AMOUNT] AKRA.JK 2026-05-07 raw=50.0 previous=50.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:29 [INFO] - [FETCHING] {'symbol': 'AKRA.JK', 'date': '2026-05-07', 'dividend_original': 50.0, 'dividend': 50.0, 'recording_date': '2026-05-08', 'cum_date': '2026-05-06', 'updated_on': '2026-12-20 20:24:29', 'payment_date': '2026-05-21'}
+2026-12-20 20:24:29 [INFO] - [AMOUNT] AMAG.JK 2026-05-07 raw=30.0 previous=40.0 ratio=7.500e-01 -> IDR
+2026-12-20 20:24:29 [INFO] - [FETCHING] {'symbol': 'AMAG.JK', 'date': '2026-05-07', 'dividend_original': 30.0, 'dividend': 30.0, 'recording_date': '2026-05-08', 'cum_date': '2026-05-06', 'updated_on': '2026-12-20 20:24:29', 'payment_date': '2026-05-26'}
+2026-12-20 20:24:29 [INFO] - [AMOUNT] ASJT.JK 2026-05-07 raw=0.9574 no previous dividend, treated as IDR
+2026-12-20 20:24:29 [INFO] - [FETCHING] {'symbol': 'ASJT.JK', 'date': '2026-05-07', 'dividend_original': 0.9574, 'dividend': 0.9574, 'recording_date': '2026-05-08', 'cum_date': '2026-05-06', 'updated_on': '2026-12-20 20:24:29', 'payment_date': '2026-05-26'}
+2026-12-20 20:24:30 [INFO] - [AMOUNT] BOLT.JK 2026-05-07 raw=50.0 previous=20.0 ratio=2.500e+00 -> IDR
+2026-12-20 20:24:30 [INFO] - [FETCHING] {'symbol': 'BOLT.JK', 'date': '2026-05-07', 'dividend_original': 50.0, 'dividend': 50.0, 'recording_date': '2026-05-08', 'cum_date': '2026-05-06', 'updated_on': '2026-12-20 20:24:30', 'payment_date': '2026-05-26'}
+2026-12-20 20:24:30 [INFO] - [AMOUNT] GMTD.JK 2026-05-06 raw=4.0378971419568 previous=3.8 ratio=1.063e+00 -> IDR
+2026-12-20 20:24:30 [INFO] - [FETCHING] {'symbol': 'GMTD.JK', 'date': '2026-05-06', 'dividend_original': 4.0378971419568, 'dividend': 4.0378971419568, 'recording_date': '2026-05-07', 'cum_date': '2026-05-05', 'updated_on': '2026-12-20 20:24:30', 'payment_date': '2026-05-22'}
+2026-12-20 20:24:30 [INFO] - [AMOUNT] ASII.JK 2026-05-05 raw=292.0 previous=98.0 ratio=2.980e+00 -> IDR
+2026-12-20 20:24:30 [INFO] - [FETCHING] {'symbol': 'ASII.JK', 'date': '2026-05-05', 'dividend_original': 292.0, 'dividend': 292.0, 'recording_date': '2026-05-06', 'cum_date': '2026-05-04', 'updated_on': '2026-12-20 20:24:30', 'payment_date': '2026-05-25'}
+2026-12-20 20:24:30 [INFO] - [AMOUNT] BTPN.JK 2026-05-05 raw=9.497638609 previous=52.8461 ratio=1.797e-01 -> IDR
+2026-12-20 20:24:30 [INFO] - [FETCHING] {'symbol': 'BTPN.JK', 'date': '2026-05-05', 'dividend_original': 9.497638609, 'dividend': 9.497638609, 'recording_date': '2026-05-06', 'cum_date': '2026-05-04', 'updated_on': '2026-12-20 20:24:30', 'payment_date': '2026-05-22'}
+2026-12-20 20:24:30 [INFO] - [AMOUNT] GOOD.JK 2026-05-05 raw=9.5 previous=9.5 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:30 [INFO] - [FETCHING] {'symbol': 'GOOD.JK', 'date': '2026-05-05', 'dividend_original': 9.5, 'dividend': 9.5, 'recording_date': '2026-05-06', 'cum_date': '2026-05-04', 'updated_on': '2026-12-20 20:24:30', 'payment_date': '2026-05-20'}
+2026-12-20 20:24:31 [INFO] - [AMOUNT] HEAL.JK 2026-05-05 raw=13.5 previous=10.5 ratio=1.286e+00 -> IDR
+2026-12-20 20:24:31 [INFO] - [FETCHING] {'symbol': 'HEAL.JK', 'date': '2026-05-05', 'dividend_original': 13.5, 'dividend': 13.5, 'recording_date': '2026-05-06', 'cum_date': '2026-05-04', 'updated_on': '2026-12-20 20:24:31', 'payment_date': '2026-05-22'}
+2026-12-20 20:24:31 [INFO] - [AMOUNT] PRDA.JK 2026-05-05 raw=162.683020846719 previous=34.5852 ratio=4.704e+00 -> IDR
+2026-12-20 20:24:31 [INFO] - [FETCHING] {'symbol': 'PRDA.JK', 'date': '2026-05-05', 'dividend_original': 162.683020846719, 'dividend': 162.683020846719, 'recording_date': '2026-05-06', 'cum_date': '2026-05-04', 'updated_on': '2026-12-20 20:24:31', 'payment_date': '2026-05-22'}
+2026-12-20 20:24:31 [INFO] - [AMOUNT] TRIS.JK 2026-05-05 raw=7.74436 previous=2.27759 ratio=3.400e+00 -> IDR
+2026-12-20 20:24:31 [INFO] - [FETCHING] {'symbol': 'TRIS.JK', 'date': '2026-05-05', 'dividend_original': 7.74436, 'dividend': 7.74436, 'recording_date': '2026-05-06', 'cum_date': '2026-05-04', 'updated_on': '2026-12-20 20:24:31', 'payment_date': '2026-05-29'}
+2026-12-20 20:24:31 [INFO] - [AMOUNT] BELL.JK 2026-05-04 raw=1.38 previous=0.69 ratio=2.000e+00 -> IDR
+2026-12-20 20:24:31 [INFO] - [FETCHING] {'symbol': 'BELL.JK', 'date': '2026-05-04', 'dividend_original': 1.38, 'dividend': 1.38, 'recording_date': '2026-05-05', 'cum_date': '2026-04-30', 'updated_on': '2026-12-20 20:24:31', 'payment_date': '2026-05-22'}
+2026-12-20 20:24:31 [INFO] - [AMOUNT] CINT.JK 2026-05-04 raw=13.7775 previous=10.0 ratio=1.378e+00 -> IDR
+2026-12-20 20:24:31 [INFO] - [FETCHING] {'symbol': 'CINT.JK', 'date': '2026-05-04', 'dividend_original': 13.7775, 'dividend': 13.7775, 'recording_date': '2026-05-05', 'cum_date': '2026-04-30', 'updated_on': '2026-12-20 20:24:31', 'payment_date': '2026-05-25'}
+2026-12-20 20:24:31 [INFO] - [AMOUNT] DKFT.JK 2026-05-04 raw=35.0 previous=25.0 ratio=1.400e+00 -> IDR
+2026-12-20 20:24:31 [INFO] - [FETCHING] {'symbol': 'DKFT.JK', 'date': '2026-05-04', 'dividend_original': 35.0, 'dividend': 35.0, 'recording_date': '2026-05-05', 'cum_date': '2026-04-30', 'updated_on': '2026-12-20 20:24:31', 'payment_date': '2026-05-12'}
+2026-12-20 20:24:31 [INFO] - [AMOUNT] KDSI.JK 2026-05-04 raw=20.0 previous=37.0 ratio=5.405e-01 -> IDR
+2026-12-20 20:24:31 [INFO] - [FETCHING] {'symbol': 'KDSI.JK', 'date': '2026-05-04', 'dividend_original': 20.0, 'dividend': 20.0, 'recording_date': '2026-05-05', 'cum_date': '2026-04-30', 'updated_on': '2026-12-20 20:24:31', 'payment_date': '2026-05-22'}
+2026-12-20 20:24:32 [INFO] - [AMOUNT] MINE.JK 2026-05-04 raw=14.75 no previous dividend, treated as IDR
+2026-12-20 20:24:32 [INFO] - [FETCHING] {'symbol': 'MINE.JK', 'date': '2026-05-04', 'dividend_original': 14.75, 'dividend': 14.75, 'recording_date': '2026-05-05', 'cum_date': '2026-04-30', 'updated_on': '2026-12-20 20:24:32', 'payment_date': '2026-05-22'}
+2026-12-20 20:24:32 [INFO] - [AMOUNT] ULTJ.JK 2026-05-04 raw=130.0 previous=45.0 ratio=2.889e+00 -> IDR
+2026-12-20 20:24:32 [INFO] - [FETCHING] {'symbol': 'ULTJ.JK', 'date': '2026-05-04', 'dividend_original': 130.0, 'dividend': 130.0, 'recording_date': '2026-05-05', 'cum_date': '2026-04-30', 'updated_on': '2026-12-20 20:24:32', 'payment_date': '2026-05-22'}
+2026-12-20 20:24:32 [INFO] - [AMOUNT] KEJU.JK 2026-04-30 raw=16.0 previous=13.0 ratio=1.231e+00 -> IDR
+2026-12-20 20:24:32 [INFO] - [FETCHING] {'symbol': 'KEJU.JK', 'date': '2026-04-30', 'dividend_original': 16.0, 'dividend': 16.0, 'recording_date': '2026-05-04', 'cum_date': '2026-04-29', 'updated_on': '2026-12-20 20:24:32', 'payment_date': '2026-05-13'}
+2026-12-20 20:24:32 [INFO] - [AMOUNT] NAIK.JK 2026-04-30 raw=3.0 previous=3.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:32 [INFO] - [FETCHING] {'symbol': 'NAIK.JK', 'date': '2026-04-30', 'dividend_original': 3.0, 'dividend': 3.0, 'recording_date': '2026-05-04', 'cum_date': '2026-04-29', 'updated_on': '2026-12-20 20:24:32', 'payment_date': '2026-05-22'}
+2026-12-20 20:24:32 [INFO] - [AMOUNT] PGEO.JK 2026-04-30 raw=49.4423 previous=53.0937 ratio=9.312e-01 -> IDR
+2026-12-20 20:24:32 [INFO] - [FETCHING] {'symbol': 'PGEO.JK', 'date': '2026-04-30', 'dividend_original': 49.4423, 'dividend': 49.4423, 'recording_date': '2026-05-04', 'cum_date': '2026-04-29', 'updated_on': '2026-12-20 20:24:32', 'payment_date': '2026-05-22'}
+2026-12-20 20:24:32 [INFO] - [AMOUNT] ADMR.JK 2026-04-28 raw=50.62 previous=47.82 ratio=1.059e+00 -> IDR
+2026-12-20 20:24:32 [INFO] - [FETCHING] {'symbol': 'ADMR.JK', 'date': '2026-04-28', 'dividend_original': 50.62, 'dividend': 50.62, 'recording_date': '2026-04-29', 'cum_date': '2026-04-27', 'updated_on': '2026-12-20 20:24:32', 'payment_date': '2026-05-06'}
+2026-12-20 20:24:32 [INFO] - [AMOUNT] ADRO.JK 2026-04-28 raw=118.26 previous=145.14 ratio=8.148e-01 -> IDR
+2026-12-20 20:24:32 [INFO] - [FETCHING] {'symbol': 'ADRO.JK', 'date': '2026-04-28', 'dividend_original': 118.26, 'dividend': 118.26, 'recording_date': '2026-04-29', 'cum_date': '2026-04-27', 'updated_on': '2026-12-20 20:24:32', 'payment_date': '2026-05-08'}
+2026-12-20 20:24:32 [INFO] - [AMOUNT] AUTO.JK 2026-04-28 raw=170.0 previous=59.0 ratio=2.881e+00 -> IDR
+2026-12-20 20:24:32 [INFO] - [FETCHING] {'symbol': 'AUTO.JK', 'date': '2026-04-28', 'dividend_original': 170.0, 'dividend': 170.0, 'recording_date': '2026-04-29', 'cum_date': '2026-04-27', 'updated_on': '2026-12-20 20:24:32', 'payment_date': '2026-05-18'}
+2026-12-20 20:24:32 [INFO] - [AMOUNT] BNGA.JK 2026-04-28 raw=161.77 previous=155.73 ratio=1.039e+00 -> IDR
+2026-12-20 20:24:32 [INFO] - [FETCHING] {'symbol': 'BNGA.JK', 'date': '2026-04-28', 'dividend_original': 161.77, 'dividend': 161.77, 'recording_date': '2026-04-29', 'cum_date': '2026-04-27', 'updated_on': '2026-12-20 20:24:32', 'payment_date': '2026-05-13'}
+2026-12-20 20:24:33 [INFO] - [AMOUNT] BNII.JK 2026-04-28 raw=7.61106 previous=5.85691 ratio=1.300e+00 -> IDR
+2026-12-20 20:24:33 [INFO] - [FETCHING] {'symbol': 'BNII.JK', 'date': '2026-04-28', 'dividend_original': 7.61106, 'dividend': 7.61106, 'recording_date': '2026-04-29', 'cum_date': '2026-04-27', 'updated_on': '2026-12-20 20:24:33', 'payment_date': '2026-05-13'}
+2026-12-20 20:24:33 [INFO] - [AMOUNT] DRMA.JK 2026-04-28 raw=70.0 previous=43.0 ratio=1.628e+00 -> IDR
+2026-12-20 20:24:33 [INFO] - [FETCHING] {'symbol': 'DRMA.JK', 'date': '2026-04-28', 'dividend_original': 70.0, 'dividend': 70.0, 'recording_date': '2026-04-29', 'cum_date': '2026-04-27', 'updated_on': '2026-12-20 20:24:33', 'payment_date': '2026-05-07'}
+2026-12-20 20:24:34 [INFO] - Fetching page 10...
+2026-12-20 20:24:35 [INFO] - [AMOUNT] ITMG.JK 2026-04-28 raw=992.0 previous=738.0 ratio=1.344e+00 -> IDR
+2026-12-20 20:24:35 [INFO] - [FETCHING] {'symbol': 'ITMG.JK', 'date': '2026-04-28', 'dividend_original': 992.0, 'dividend': 992.0, 'recording_date': '2026-04-29', 'cum_date': '2026-04-27', 'updated_on': '2026-12-20 20:24:35', 'payment_date': '2026-05-19'}
+2026-12-20 20:24:35 [INFO] - [AMOUNT] BTPS.JK 2026-04-27 raw=46.2 previous=39.5 ratio=1.170e+00 -> IDR
+2026-12-20 20:24:35 [INFO] - [FETCHING] {'symbol': 'BTPS.JK', 'date': '2026-04-27', 'dividend_original': 46.2, 'dividend': 46.2, 'recording_date': '2026-04-28', 'cum_date': '2026-04-24', 'updated_on': '2026-12-20 20:24:35', 'payment_date': '2026-05-19'}
+2026-12-20 20:24:35 [INFO] - [AMOUNT] TLDN.JK 2026-04-27 raw=38.65 previous=15.5 ratio=2.494e+00 -> IDR
+2026-12-20 20:24:35 [INFO] - [FETCHING] {'symbol': 'TLDN.JK', 'date': '2026-04-27', 'dividend_original': 38.65, 'dividend': 38.65, 'recording_date': '2026-04-28', 'cum_date': '2026-04-24', 'updated_on': '2026-12-20 20:24:35', 'payment_date': '2026-05-19'}
+2026-12-20 20:24:35 [INFO] - [AMOUNT] TOBA.JK 2026-04-27 raw=18.56484882 previous=20.2416 ratio=9.172e-01 -> IDR
+2026-12-20 20:24:35 [INFO] - [FETCHING] {'symbol': 'TOBA.JK', 'date': '2026-04-27', 'dividend_original': 18.56484882, 'dividend': 18.56484882, 'recording_date': '2026-04-28', 'cum_date': '2026-04-24', 'updated_on': '2026-12-20 20:24:35', 'payment_date': '2026-05-20'}
+2026-12-20 20:24:35 [INFO] - [AMOUNT] UNTR.JK 2026-04-27 raw=1096.0 previous=567.0 ratio=1.933e+00 -> IDR
+2026-12-20 20:24:35 [INFO] - [FETCHING] {'symbol': 'UNTR.JK', 'date': '2026-04-27', 'dividend_original': 1096.0, 'dividend': 1096.0, 'recording_date': '2026-04-28', 'cum_date': '2026-04-24', 'updated_on': '2026-12-20 20:24:35', 'payment_date': '2026-05-18'}
+2026-12-20 20:24:35 [INFO] - [AMOUNT] AALI.JK 2026-04-24 raw=335.0 previous=123.0 ratio=2.724e+00 -> IDR
+2026-12-20 20:24:35 [INFO] - [FETCHING] {'symbol': 'AALI.JK', 'date': '2026-04-24', 'dividend_original': 335.0, 'dividend': 335.0, 'recording_date': '2026-04-27', 'cum_date': '2026-04-23', 'updated_on': '2026-12-20 20:24:35', 'payment_date': '2026-05-13'}
+2026-12-20 20:24:35 [INFO] - [AMOUNT] ASGR.JK 2026-04-24 raw=211.0 previous=30.0 ratio=7.033e+00 -> IDR
+2026-12-20 20:24:35 [INFO] - [FETCHING] {'symbol': 'ASGR.JK', 'date': '2026-04-24', 'dividend_original': 211.0, 'dividend': 211.0, 'recording_date': '2026-04-27', 'cum_date': '2026-04-23', 'updated_on': '2026-12-20 20:24:35', 'payment_date': '2026-05-13'}
+2026-12-20 20:24:35 [INFO] - [AMOUNT] LPPF.JK 2026-04-24 raw=250.0 previous=300.0 ratio=8.333e-01 -> IDR
+2026-12-20 20:24:35 [INFO] - [FETCHING] {'symbol': 'LPPF.JK', 'date': '2026-04-24', 'dividend_original': 250.0, 'dividend': 250.0, 'recording_date': '2026-04-27', 'cum_date': '2026-04-23', 'updated_on': '2026-12-20 20:24:35', 'payment_date': '2026-05-04'}
+2026-12-20 20:24:36 [INFO] - [AMOUNT] PJAA.JK 2026-04-23 raw=26.05 previous=24.0 ratio=1.085e+00 -> IDR
+2026-12-20 20:24:36 [INFO] - [FETCHING] {'symbol': 'PJAA.JK', 'date': '2026-04-23', 'dividend_original': 26.05, 'dividend': 26.05, 'recording_date': '2026-04-24', 'cum_date': '2026-04-22', 'updated_on': '2026-12-20 20:24:36', 'payment_date': '2026-05-13'}
+2026-12-20 20:24:36 [INFO] - [AMOUNT] BBRI.JK 2026-04-21 raw=209.0 previous=137.0 ratio=1.526e+00 -> IDR
+2026-12-20 20:24:36 [INFO] - [FETCHING] {'symbol': 'BBRI.JK', 'date': '2026-04-21', 'dividend_original': 209.0, 'dividend': 209.0, 'recording_date': '2026-04-22', 'cum_date': '2026-04-20', 'updated_on': '2026-12-20 20:24:36', 'payment_date': '2026-05-08'}
+2026-12-20 20:24:36 [INFO] - [AMOUNT] YULE.JK 2026-04-21 raw=10.0 previous=8.0 ratio=1.250e+00 -> IDR
+2026-12-20 20:24:36 [INFO] - [FETCHING] {'symbol': 'YULE.JK', 'date': '2026-04-21', 'dividend_original': 10.0, 'dividend': 10.0, 'recording_date': '2026-04-22', 'cum_date': '2026-04-20', 'updated_on': '2026-12-20 20:24:36', 'payment_date': '2026-05-13'}
+2026-12-20 20:24:36 [INFO] - [AMOUNT] AVIA.JK 2026-04-20 raw=12.0 previous=11.0 ratio=1.091e+00 -> IDR
+2026-12-20 20:24:36 [INFO] - [FETCHING] {'symbol': 'AVIA.JK', 'date': '2026-04-20', 'dividend_original': 12.0, 'dividend': 12.0, 'recording_date': '2026-04-21', 'cum_date': '2026-04-17', 'updated_on': '2026-12-20 20:24:36', 'payment_date': '2026-04-28'}
+2026-12-20 20:24:36 [INFO] - [AMOUNT] CMRY.JK 2026-04-20 raw=100.0 previous=100.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:36 [INFO] - [FETCHING] {'symbol': 'CMRY.JK', 'date': '2026-04-20', 'dividend_original': 100.0, 'dividend': 100.0, 'recording_date': '2026-04-21', 'cum_date': '2026-04-17', 'updated_on': '2026-12-20 20:24:36', 'payment_date': '2026-04-30'}
+2026-12-20 20:24:36 [INFO] - [AMOUNT] NISP.JK 2026-04-20 raw=45.0 previous=106.0 ratio=4.245e-01 -> IDR
+2026-12-20 20:24:36 [INFO] - [FETCHING] {'symbol': 'NISP.JK', 'date': '2026-04-20', 'dividend_original': 45.0, 'dividend': 45.0, 'recording_date': '2026-04-21', 'cum_date': '2026-04-17', 'updated_on': '2026-12-20 20:24:36', 'payment_date': '2026-05-04'}
+2026-12-20 20:24:36 [INFO] - [AMOUNT] SICO.JK 2026-04-20 raw=2.0 previous=3.0 ratio=6.667e-01 -> IDR
+2026-12-20 20:24:36 [INFO] - [FETCHING] {'symbol': 'SICO.JK', 'date': '2026-04-20', 'dividend_original': 2.0, 'dividend': 2.0, 'recording_date': '2026-04-21', 'cum_date': '2026-04-17', 'updated_on': '2026-12-20 20:24:36', 'payment_date': '2026-05-08'}
+2026-12-20 20:24:36 [INFO] - [AMOUNT] SIDO.JK 2026-04-20 raw=15.0 previous=22.0 ratio=6.818e-01 -> IDR
+2026-12-20 20:24:36 [INFO] - [FETCHING] {'symbol': 'SIDO.JK', 'date': '2026-04-20', 'dividend_original': 15.0, 'dividend': 15.0, 'recording_date': '2026-04-21', 'cum_date': '2026-04-17', 'updated_on': '2026-12-20 20:24:36', 'payment_date': '2026-05-07'}
+2026-12-20 20:24:37 [INFO] - [AMOUNT] ARNA.JK 2026-04-17 raw=45.0 previous=43.0 ratio=1.047e+00 -> IDR
+2026-12-20 20:24:37 [INFO] - [FETCHING] {'symbol': 'ARNA.JK', 'date': '2026-04-17', 'dividend_original': 45.0, 'dividend': 45.0, 'recording_date': '2026-04-20', 'cum_date': '2026-04-16', 'updated_on': '2026-12-20 20:24:37', 'payment_date': '2026-04-28'}
+2026-12-20 20:24:37 [INFO] - [AMOUNT] NIKL.JK 2026-04-17 raw=1.99392 previous=10.0159 ratio=1.991e-01 -> IDR
+2026-12-20 20:24:37 [INFO] - [FETCHING] {'symbol': 'NIKL.JK', 'date': '2026-04-17', 'dividend_original': 1.99392, 'dividend': 1.99392, 'recording_date': '2026-04-20', 'cum_date': '2026-04-16', 'updated_on': '2026-12-20 20:24:37', 'payment_date': '2026-05-08'}
+2026-12-20 20:24:37 [INFO] - [AMOUNT] BNLI.JK 2026-04-16 raw=35.0 previous=30.0 ratio=1.167e+00 -> IDR
+2026-12-20 20:24:37 [INFO] - [FETCHING] {'symbol': 'BNLI.JK', 'date': '2026-04-16', 'dividend_original': 35.0, 'dividend': 35.0, 'recording_date': '2026-04-17', 'cum_date': '2026-04-15', 'updated_on': '2026-12-20 20:24:37', 'payment_date': '2026-05-07'}
+2026-12-20 20:24:37 [INFO] - [AMOUNT] ROTI.JK 2026-04-16 raw=80.04 previous=79.44 ratio=1.008e+00 -> IDR
+2026-12-20 20:24:37 [INFO] - [FETCHING] {'symbol': 'ROTI.JK', 'date': '2026-04-16', 'dividend_original': 80.04, 'dividend': 80.04, 'recording_date': '2026-04-17', 'cum_date': '2026-04-15', 'updated_on': '2026-12-20 20:24:37', 'payment_date': '2026-04-24'}
+2026-12-20 20:24:37 [INFO] - [AMOUNT] ADMF.JK 2026-04-15 raw=630.0 previous=703.0 ratio=8.962e-01 -> IDR
+2026-12-20 20:24:37 [INFO] - [FETCHING] {'symbol': 'ADMF.JK', 'date': '2026-04-15', 'dividend_original': 630.0, 'dividend': 630.0, 'recording_date': '2026-04-16', 'cum_date': '2026-04-14', 'updated_on': '2026-12-20 20:24:37', 'payment_date': '2026-04-30'}
+2026-12-20 20:24:37 [INFO] - [AMOUNT] CNMA.JK 2026-04-15 raw=7.0 previous=5.0 ratio=1.400e+00 -> IDR
+2026-12-20 20:24:37 [INFO] - [FETCHING] {'symbol': 'CNMA.JK', 'date': '2026-04-15', 'dividend_original': 7.0, 'dividend': 7.0, 'recording_date': '2026-04-16', 'cum_date': '2026-04-14', 'updated_on': '2026-12-20 20:24:37', 'payment_date': '2026-04-28'}
+2026-12-20 20:24:38 [INFO] - [AMOUNT] BDMN.JK 2026-04-10 raw=142.19 previous=113.85 ratio=1.249e+00 -> IDR
+2026-12-20 20:24:38 [INFO] - [FETCHING] {'symbol': 'BDMN.JK', 'date': '2026-04-10', 'dividend_original': 142.19, 'dividend': 142.19, 'recording_date': '2026-04-13', 'cum_date': '2026-04-09', 'updated_on': '2026-12-20 20:24:38', 'payment_date': '2026-04-30'}
+2026-12-20 20:24:38 [INFO] - [AMOUNT] MEGA.JK 2026-04-10 raw=171.947293 previous=89.6352 ratio=1.918e+00 -> IDR
+2026-12-20 20:24:38 [INFO] - [FETCHING] {'symbol': 'MEGA.JK', 'date': '2026-04-10', 'dividend_original': 171.947293, 'dividend': 171.947293, 'recording_date': '2026-04-13', 'cum_date': '2026-04-09', 'updated_on': '2026-12-20 20:24:38', 'payment_date': '2026-04-30'}
+2026-12-20 20:24:38 [INFO] - [AMOUNT] TEBE.JK 2026-04-09 raw=156.0 previous=20.0 ratio=7.800e+00 -> IDR
+2026-12-20 20:24:38 [INFO] - [FETCHING] {'symbol': 'TEBE.JK', 'date': '2026-04-09', 'dividend_original': 156.0, 'dividend': 156.0, 'recording_date': '2026-04-10', 'cum_date': '2026-04-08', 'updated_on': '2026-12-20 20:24:38', 'payment_date': '2026-04-24'}
+2026-12-20 20:24:38 [INFO] - [AMOUNT] WOMF.JK 2026-04-09 raw=12.28 previous=22.66 ratio=5.419e-01 -> IDR
+2026-12-20 20:24:38 [INFO] - [FETCHING] {'symbol': 'WOMF.JK', 'date': '2026-04-09', 'dividend_original': 12.28, 'dividend': 12.28, 'recording_date': '2026-04-10', 'cum_date': '2026-04-08', 'updated_on': '2026-12-20 20:24:38', 'payment_date': '2026-04-30'}
+2026-12-20 20:24:38 [INFO] - [AMOUNT] BBCA.JK 2026-03-30 raw=281.0 previous=55.0 ratio=5.109e+00 -> IDR
+2026-12-20 20:24:38 [INFO] - [FETCHING] {'symbol': 'BBCA.JK', 'date': '2026-03-30', 'dividend_original': 281.0, 'dividend': 281.0, 'recording_date': '2026-03-31', 'cum_date': '2026-03-27', 'updated_on': '2026-12-20 20:24:38', 'payment_date': '2026-04-08'}
+2026-12-20 20:24:38 [INFO] - [AMOUNT] HAIS.JK 2026-03-26 raw=9.95 previous=15.37 ratio=6.474e-01 -> IDR
+2026-12-20 20:24:38 [INFO] - [FETCHING] {'symbol': 'HAIS.JK', 'date': '2026-03-26', 'dividend_original': 9.95, 'dividend': 9.95, 'recording_date': '2026-03-27', 'cum_date': '2026-03-25', 'updated_on': '2026-12-20 20:24:38', 'payment_date': '2026-04-10'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] BBNI.JK 2026-03-25 raw=349.4133654 previous=374.057 ratio=9.341e-01 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'BBNI.JK', 'date': '2026-03-25', 'dividend_original': 349.4133654, 'dividend': 349.4133654, 'recording_date': '2026-03-26', 'cum_date': '2026-03-17', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-04-07'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] ELPI.JK 2026-03-25 raw=17.0 previous=13.5 ratio=1.259e+00 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'ELPI.JK', 'date': '2026-03-25', 'dividend_original': 17.0, 'dividend': 17.0, 'recording_date': '2026-03-26', 'cum_date': '2026-03-17', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-04-09'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] AMOR.JK 2026-02-11 raw=13.0 previous=18.5 ratio=7.027e-01 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'AMOR.JK', 'date': '2026-02-11', 'dividend_original': 13.0, 'dividend': 13.0, 'recording_date': '2026-02-12', 'cum_date': '2026-02-10', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-02-24'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] PNGO.JK 2026-01-15 raw=90.0 previous=130.0 ratio=6.923e-01 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'PNGO.JK', 'date': '2026-01-15', 'dividend_original': 90.0, 'dividend': 90.0, 'recording_date': '2026-01-19', 'cum_date': '2026-01-14', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-01-27'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] CDIA.JK 2026-01-12 raw=1.34 no previous dividend, treated as IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'CDIA.JK', 'date': '2026-01-12', 'dividend_original': 1.34, 'dividend': 1.34, 'recording_date': '2026-01-13', 'cum_date': '2026-01-09', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-01-29'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] RAJA.JK 2026-01-09 raw=25.0 previous=12.0 ratio=2.083e+00 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'RAJA.JK', 'date': '2026-01-09', 'dividend_original': 25.0, 'dividend': 25.0, 'recording_date': '2026-01-12', 'cum_date': '2026-01-08', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-01-28'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] RDTX.JK 2026-01-09 raw=200.0 previous=13.9 ratio=1.439e+01 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'RDTX.JK', 'date': '2026-01-09', 'dividend_original': 200.0, 'dividend': 200.0, 'recording_date': '2026-01-12', 'cum_date': '2026-01-08', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-01-21'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] GDST.JK 2026-01-08 raw=2.5 previous=7.5 ratio=3.333e-01 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'GDST.JK', 'date': '2026-01-08', 'dividend_original': 2.5, 'dividend': 2.5, 'recording_date': '2026-01-09', 'cum_date': '2026-01-07', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-01-23'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] EAST.JK 2026-01-07 raw=5.6 previous=2.2 ratio=2.545e+00 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'EAST.JK', 'date': '2026-01-07', 'dividend_original': 5.6, 'dividend': 5.6, 'recording_date': '2026-01-08', 'cum_date': '2026-01-06', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-01-22'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] SOHO.JK 2026-01-07 raw=33.1 previous=23.7 ratio=1.397e+00 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'SOHO.JK', 'date': '2026-01-07', 'dividend_original': 33.1, 'dividend': 33.1, 'recording_date': '2026-01-08', 'cum_date': '2026-01-06', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-01-13'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] BMRI.JK 2026-01-06 raw=100.0 previous=466.184 ratio=2.145e-01 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'BMRI.JK', 'date': '2026-01-06', 'dividend_original': 100.0, 'dividend': 100.0, 'recording_date': '2026-01-07', 'cum_date': '2026-01-05', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-01-14'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] BSSR.JK 2026-01-05 raw=127.41448 previous=222.587 ratio=5.724e-01 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'BSSR.JK', 'date': '2026-01-05', 'dividend_original': 127.41448, 'dividend': 127.41448, 'recording_date': '2026-01-06', 'cum_date': '2026-01-02', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-01-15'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] IPCM.JK 2026-01-05 raw=4.4 previous=19.92 ratio=2.209e-01 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'IPCM.JK', 'date': '2026-01-05', 'dividend_original': 4.4, 'dividend': 4.4, 'recording_date': '2026-01-06', 'cum_date': '2026-01-02', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-01-15'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] ADRO.JK 2025-12-30 raw=145.14 previous=166.69 ratio=8.707e-01 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'ADRO.JK', 'date': '2025-12-30', 'dividend_original': 145.14, 'dividend': 145.14, 'recording_date': '2026-01-02', 'cum_date': '2025-12-29', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-01-15'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] BBRI.JK 2025-12-30 raw=137.0 previous=208.4 ratio=6.574e-01 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'BBRI.JK', 'date': '2025-12-30', 'dividend_original': 137.0, 'dividend': 137.0, 'recording_date': '2026-01-02', 'cum_date': '2025-12-29', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-01-15'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] AMAR.JK 2025-12-23 raw=1.54 previous=3.2 ratio=4.813e-01 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'AMAR.JK', 'date': '2025-12-23', 'dividend_original': 1.54, 'dividend': 1.54, 'recording_date': '2025-12-24', 'cum_date': '2025-12-22', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-01-09'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] KKGI.JK 2025-12-23 raw=17.0 previous=15.0 ratio=1.133e+00 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'KKGI.JK', 'date': '2025-12-23', 'dividend_original': 17.0, 'dividend': 17.0, 'recording_date': '2025-12-24', 'cum_date': '2025-12-22', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-01-14'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] IPCC.JK 2025-12-17 raw=26.1629 previous=68.9434 ratio=3.795e-01 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'IPCC.JK', 'date': '2025-12-17', 'dividend_original': 26.1629, 'dividend': 26.1629, 'recording_date': '2025-12-18', 'cum_date': '2025-12-16', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2026-01-07'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] UNVR.JK 2025-12-15 raw=87.0 previous=47.0 ratio=1.851e+00 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'UNVR.JK', 'date': '2025-12-15', 'dividend_original': 87.0, 'dividend': 87.0, 'recording_date': '2025-12-16', 'cum_date': '2025-12-12', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2025-12-30'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] ARCI.JK 2025-12-11 raw=19.81 no previous dividend, treated as IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'ARCI.JK', 'date': '2025-12-11', 'dividend_original': 19.81, 'dividend': 19.81, 'recording_date': '2025-12-12', 'cum_date': '2025-12-10', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2025-12-17'}
+2026-12-20 20:24:39 [INFO] - [AMOUNT] BFIN.JK 2025-12-11 raw=35.0 previous=32.0 ratio=1.094e+00 -> IDR
+2026-12-20 20:24:39 [INFO] - [FETCHING] {'symbol': 'BFIN.JK', 'date': '2025-12-11', 'dividend_original': 35.0, 'dividend': 35.0, 'recording_date': '2025-12-12', 'cum_date': '2025-12-10', 'updated_on': '2026-12-20 20:24:39', 'payment_date': '2025-12-18'}
+2026-12-20 20:24:40 [INFO] - Fetching page 11...
+2026-12-20 20:24:41 [INFO] - [AMOUNT] MSTI.JK 2025-12-11 raw=16.0 previous=118.0 ratio=1.356e-01 -> IDR
+2026-12-20 20:24:41 [INFO] - [FETCHING] {'symbol': 'MSTI.JK', 'date': '2025-12-11', 'dividend_original': 16.0, 'dividend': 16.0, 'recording_date': '2025-12-12', 'cum_date': '2025-12-10', 'updated_on': '2026-12-20 20:24:41', 'payment_date': '2025-12-29'}
+2026-12-20 20:24:41 [INFO] - [AMOUNT] TOWR.JK 2025-12-10 raw=6.87 previous=9.9 ratio=6.939e-01 -> IDR
+2026-12-20 20:24:41 [INFO] - [FETCHING] {'symbol': 'TOWR.JK', 'date': '2025-12-10', 'dividend_original': 6.87, 'dividend': 6.87, 'recording_date': '2025-12-11', 'cum_date': '2025-12-09', 'updated_on': '2026-12-20 20:24:41', 'payment_date': '2025-12-23'}
+2026-12-20 20:24:41 [INFO] - [AMOUNT] KMDS.JK 2025-12-05 raw=16.0 previous=23.0 ratio=6.957e-01 -> IDR
+2026-12-20 20:24:41 [INFO] - [FETCHING] {'symbol': 'KMDS.JK', 'date': '2025-12-05', 'dividend_original': 16.0, 'dividend': 16.0, 'recording_date': '2025-12-08', 'cum_date': '2025-12-04', 'updated_on': '2026-12-20 20:24:41', 'payment_date': '2025-12-19'}
+2026-12-20 20:24:41 [INFO] - [AMOUNT] YUPI.JK 2025-12-04 raw=35.1103513075 previous=187.255 ratio=1.875e-01 -> IDR
+2026-12-20 20:24:41 [INFO] - [FETCHING] {'symbol': 'YUPI.JK', 'date': '2025-12-04', 'dividend_original': 35.1103513075, 'dividend': 35.1103513075, 'recording_date': '2025-12-05', 'cum_date': '2025-12-03', 'updated_on': '2026-12-20 20:24:41', 'payment_date': '2025-12-18'}
+2026-12-20 20:24:41 [INFO] - [AMOUNT] BBCA.JK 2025-12-03 raw=55.0 previous=250.0 ratio=2.200e-01 -> IDR
+2026-12-20 20:24:41 [INFO] - [FETCHING] {'symbol': 'BBCA.JK', 'date': '2025-12-03', 'dividend_original': 55.0, 'dividend': 55.0, 'recording_date': '2025-12-04', 'cum_date': '2025-12-02', 'updated_on': '2026-12-20 20:24:41', 'payment_date': '2025-12-22'}
+2026-12-20 20:24:41 [INFO] - [AMOUNT] EXCL.JK 2025-12-02 raw=159.0 previous=85.7 ratio=1.855e+00 -> IDR
+2026-12-20 20:24:41 [INFO] - [FETCHING] {'symbol': 'EXCL.JK', 'date': '2025-12-02', 'dividend_original': 159.0, 'dividend': 159.0, 'recording_date': '2025-12-03', 'cum_date': '2025-12-01', 'updated_on': '2026-12-20 20:24:41', 'payment_date': '2025-12-11'}
+2026-12-20 20:24:41 [INFO] - [AMOUNT] SICO.JK 2025-12-02 raw=3.0 previous=3.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:41 [INFO] - [FETCHING] {'symbol': 'SICO.JK', 'date': '2025-12-02', 'dividend_original': 3.0, 'dividend': 3.0, 'recording_date': '2025-12-03', 'cum_date': '2025-12-01', 'updated_on': '2026-12-20 20:24:41', 'payment_date': '2025-12-11'}
+2026-12-20 20:24:41 [INFO] - [AMOUNT] BTPS.JK 2025-11-28 raw=39.5 previous=34.5 ratio=1.145e+00 -> IDR
+2026-12-20 20:24:41 [INFO] - [FETCHING] {'symbol': 'BTPS.JK', 'date': '2025-11-28', 'dividend_original': 39.5, 'dividend': 39.5, 'recording_date': '2025-12-01', 'cum_date': '2025-11-27', 'updated_on': '2026-12-20 20:24:41', 'payment_date': '2025-12-18'}
+2026-12-20 20:24:42 [INFO] - [AMOUNT] DWGL.JK 2025-11-28 raw=8.5 no previous dividend, treated as IDR
+2026-12-20 20:24:42 [INFO] - [FETCHING] {'symbol': 'DWGL.JK', 'date': '2025-11-28', 'dividend_original': 8.5, 'dividend': 8.5, 'recording_date': '2025-12-01', 'cum_date': '2025-11-27', 'updated_on': '2026-12-20 20:24:42', 'payment_date': '2025-12-19'}
+2026-12-20 20:24:42 [INFO] - [AMOUNT] PTPS.JK 2025-11-28 raw=3.5 previous=3.0 ratio=1.167e+00 -> IDR
+2026-12-20 20:24:42 [INFO] - [FETCHING] {'symbol': 'PTPS.JK', 'date': '2025-11-28', 'dividend_original': 3.5, 'dividend': 3.5, 'recording_date': '2025-12-01', 'cum_date': '2025-11-27', 'updated_on': '2026-12-20 20:24:42', 'payment_date': '2025-12-15'}
+2026-12-20 20:24:42 [INFO] - [AMOUNT] MCOL.JK 2025-11-27 raw=80.0 previous=195.0 ratio=4.103e-01 -> IDR
+2026-12-20 20:24:42 [INFO] - [FETCHING] {'symbol': 'MCOL.JK', 'date': '2025-11-27', 'dividend_original': 80.0, 'dividend': 80.0, 'recording_date': '2025-11-28', 'cum_date': '2025-11-26', 'updated_on': '2026-12-20 20:24:42', 'payment_date': '2025-12-15'}
+2026-12-20 20:24:42 [INFO] - [AMOUNT] TGKA.JK 2025-11-27 raw=30.0 previous=300.0 ratio=1.000e-01 -> IDR
+2026-12-20 20:24:42 [INFO] - [FETCHING] {'symbol': 'TGKA.JK', 'date': '2025-11-27', 'dividend_original': 30.0, 'dividend': 30.0, 'recording_date': '2025-11-28', 'cum_date': '2025-11-26', 'updated_on': '2026-12-20 20:24:42', 'payment_date': '2025-12-12'}
+2026-12-20 20:24:42 [INFO] - [AMOUNT] IDEA.JK 2025-11-26 raw=0.8 previous=0.5 ratio=1.600e+00 -> IDR
+2026-12-20 20:24:42 [INFO] - [FETCHING] {'symbol': 'IDEA.JK', 'date': '2025-11-26', 'dividend_original': 0.8, 'dividend': 0.8, 'recording_date': '2025-11-27', 'cum_date': '2025-11-25', 'updated_on': '2026-12-20 20:24:42', 'payment_date': '2025-12-17'}
+2026-12-20 20:24:42 [INFO] - [AMOUNT] TOTO.JK 2025-11-26 raw=10.0 previous=12.0 ratio=8.333e-01 -> IDR
+2026-12-20 20:24:42 [INFO] - [FETCHING] {'symbol': 'TOTO.JK', 'date': '2025-11-26', 'dividend_original': 10.0, 'dividend': 10.0, 'recording_date': '2025-11-27', 'cum_date': '2025-11-25', 'updated_on': '2026-12-20 20:24:42', 'payment_date': '2025-12-16'}
+2026-12-20 20:24:42 [INFO] - [AMOUNT] WINS.JK 2025-11-26 raw=5.0 previous=2.0 ratio=2.500e+00 -> IDR
+2026-12-20 20:24:42 [INFO] - [FETCHING] {'symbol': 'WINS.JK', 'date': '2025-11-26', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2025-11-27', 'cum_date': '2025-11-25', 'updated_on': '2026-12-20 20:24:42', 'payment_date': '2025-12-11'}
+2026-12-20 20:24:42 [INFO] - [AMOUNT] MLBI.JK 2025-11-25 raw=190.0 previous=352.0 ratio=5.398e-01 -> IDR
+2026-12-20 20:24:42 [INFO] - [FETCHING] {'symbol': 'MLBI.JK', 'date': '2025-11-25', 'dividend_original': 190.0, 'dividend': 190.0, 'recording_date': '2025-11-26', 'cum_date': '2025-11-24', 'updated_on': '2026-12-20 20:24:42', 'payment_date': '2025-12-12'}
+2026-12-20 20:24:42 [INFO] - [AMOUNT] POWR.JK 2025-11-25 raw=24.20528 previous=45.5806 ratio=5.310e-01 -> IDR
+2026-12-20 20:24:42 [INFO] - [FETCHING] {'symbol': 'POWR.JK', 'date': '2025-11-25', 'dividend_original': 24.20528, 'dividend': 24.20528, 'recording_date': '2025-11-26', 'cum_date': '2025-11-24', 'updated_on': '2026-12-20 20:24:42', 'payment_date': '2025-12-12'}
+2026-12-20 20:24:42 [INFO] - [AMOUNT] SPTO.JK 2025-11-25 raw=35.0 previous=35.0 ratio=1.000e+00 -> IDR
+2026-12-20 20:24:42 [INFO] - [FETCHING] {'symbol': 'SPTO.JK', 'date': '2025-11-25', 'dividend_original': 35.0, 'dividend': 35.0, 'recording_date': '2025-11-26', 'cum_date': '2025-11-24', 'updated_on': '2026-12-20 20:24:42', 'payment_date': '2025-12-12'}
+2026-12-20 20:24:42 [INFO] - [AMOUNT] BUDI.JK 2025-11-21 raw=7.0 previous=2.0 ratio=3.500e+00 -> IDR
+2026-12-20 20:24:42 [INFO] - [FETCHING] {'symbol': 'BUDI.JK', 'date': '2025-11-21', 'dividend_original': 7.0, 'dividend': 7.0, 'recording_date': '2025-11-24', 'cum_date': '2025-11-20', 'updated_on': '2026-12-20 20:24:42', 'payment_date': '2025-12-11'}
+2026-12-20 20:24:42 [INFO] - [AMOUNT] EMTK.JK 2025-11-20 raw=5.0 previous=33.0 ratio=1.515e-01 -> IDR
+2026-12-20 20:24:42 [INFO] - [FETCHING] {'symbol': 'EMTK.JK', 'date': '2025-11-20', 'dividend_original': 5.0, 'dividend': 5.0, 'recording_date': '2025-11-21', 'cum_date': '2025-11-19', 'updated_on': '2026-12-20 20:24:42', 'payment_date': '2025-12-11'}
+2026-12-20 20:24:42 [INFO] - [AMOUNT] META.JK 2025-11-19 raw=2.63 previous=2.0 ratio=1.315e+00 -> IDR
+2026-12-20 20:24:42 [INFO] - [FETCHING] {'symbol': 'META.JK', 'date': '2025-11-19', 'dividend_original': 2.63, 'dividend': 2.63, 'recording_date': '2025-11-20', 'cum_date': '2025-11-18', 'updated_on': '2026-12-20 20:24:42', 'payment_date': '2025-12-03'}
+2026-12-20 20:24:42 [INFO] - [AMOUNT] SCMA.JK 2025-11-19 raw=9.0 previous=18.0 ratio=5.000e-01 -> IDR
+2026-12-20 20:24:42 [INFO] - [FETCHING] {'symbol': 'SCMA.JK', 'date': '2025-11-19', 'dividend_original': 9.0, 'dividend': 9.0, 'recording_date': '2025-11-20', 'cum_date': '2025-11-18', 'updated_on': '2026-12-20 20:24:42', 'payment_date': '2025-12-09'}
+2026-12-20 20:24:42 [INFO] - [AMOUNT] AADI.JK 2025-11-18 raw=538.08 no previous dividend, treated as IDR
+2026-12-20 20:24:42 [INFO] - [FETCHING] {'symbol': 'AADI.JK', 'date': '2025-11-18', 'dividend_original': 538.08, 'dividend': 538.08, 'recording_date': '2025-11-19', 'cum_date': '2025-11-17', 'updated_on': '2026-12-20 20:24:42', 'payment_date': '2025-11-27'}
+2026-12-20 20:24:42 [INFO] - Stop condition met: Found Ex-Date 2025-11-14 which is older than start date 2025-11-17.
+2026-12-20 20:24:45 [INFO] - Successfully upserted 498 data to database, updated 8 split-adjusted rows without touching dividend
+2026-12-20 20:24:46 [INFO] - [SYNC] VAST.JK 2026-12-04 1.64 -> 1.63627
+2026-12-20 20:25:07 [INFO] - [YIELD] priced 182/185 symbol-years from idx_daily_data
+2026-12-20 20:25:07 [INFO] - [YIELD] targets=207 {'split': 201, 'null': 6} written=2 no_price=4
+2026-12-20 20:25:07 [INFO] - update 2026-12-20 dividend data
