@@ -23,6 +23,13 @@ STALE_STATE_PATH = "state/stale_missing.json"
 MAX_SCRAPE_ATTEMPTS = 5
 RETRY_BACKOFF_SECONDS = 5
 SOURCE_HEADERS = {
+    # No UA let requests announce itself as python-requests, which the WAF
+    # challenges; a browser UA was accepted on the same IP.
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/131.0.0.0 Safari/537.36"
+    ),
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7",
     "Referer": "https://www.new.sahamidx.com/",
@@ -535,7 +542,7 @@ class DividendChecker:
             LOGGER.info(f"Processing page {page}...")
 
             try:
-                response = requests.get(current_url, timeout=15)
+                response = requests.get(current_url, headers=SOURCE_HEADERS, timeout=15)
                 if response.status_code != 200:
                     LOGGER.info(f"Error fetching page {page}, status code {response.status_code}. Stopping.")
                     break
