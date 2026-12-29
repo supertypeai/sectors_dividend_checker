@@ -17259,3 +17259,36 @@
 2026-12-29 01:27:45 [INFO] - [YIELD] priced 183/186 symbol-years from idx_daily_data
 2026-12-29 01:27:48 [INFO] - [YIELD] targets=208 {'split': 201, 'null': 7} written=10 no_price=4
 2026-12-29 01:27:48 [INFO] - update 2026-12-29 dividend data
+2026-12-29 01:39:05,726 - INFO: Program started
+2026-12-29 01:39:06,619 - INFO: HTTP Request: GET https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_company_profile?select=symbol "HTTP/2 200 OK"
+2026-12-29 01:39:06,622 - INFO: Scrape for start date: 2026-12-29 and end date: 2027-01-12
+2026-12-29 01:39:06,622 - INFO: Fetching page 1...
+2026-12-29 01:39:08,123 - INFO: HTTP Request: GET https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_dividend?select=date%2Cdividend&symbol=eq.IBST.JK&order=date.desc "HTTP/2 200 OK"
+2026-12-29 01:39:08,125 - INFO: [AMOUNT] IBST.JK 2027-01-07 raw=111.04 previous=618.0 ratio=1.797e-01 -> IDR
+2026-12-29 01:39:08,125 - INFO: [FETCHING] {'symbol': 'IBST.JK', 'date': '2027-01-07', 'dividend_original': 111.04, 'dividend': 111.04, 'recording_date': '2027-01-08', 'cum_date': '2027-01-06', 'updated_on': '2026-12-29 01:39:08', 'payment_date': '2027-01-13'}
+2026-12-29 01:39:08,899 - INFO: HTTP Request: GET https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_dividend?select=date%2Cdividend&symbol=eq.KDSI.JK&order=date.desc "HTTP/2 200 OK"
+2026-12-29 01:39:08,899 - INFO: [AMOUNT] KDSI.JK 2027-01-07 raw=25.0 previous=20.0 ratio=1.250e+00 -> IDR
+2026-12-29 01:39:08,900 - INFO: [FETCHING] {'symbol': 'KDSI.JK', 'date': '2027-01-07', 'dividend_original': 25.0, 'dividend': 25.0, 'recording_date': '2027-01-08', 'cum_date': '2027-01-06', 'updated_on': '2026-12-29 01:39:08', 'payment_date': '2027-01-20'}
+2026-12-29 01:39:09,171 - INFO: HTTP Request: GET https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_dividend?select=date%2Cdividend&symbol=eq.BBRI.JK&order=date.desc "HTTP/2 200 OK"
+2026-12-29 01:39:09,172 - INFO: [AMOUNT] BBRI.JK 2027-01-04 raw=140.0 previous=209.0 ratio=6.699e-01 -> IDR
+2026-12-29 01:39:09,172 - INFO: [FETCHING] {'symbol': 'BBRI.JK', 'date': '2027-01-04', 'dividend_original': 140.0, 'dividend': 140.0, 'recording_date': '2027-01-06', 'cum_date': '2026-12-30', 'updated_on': '2026-12-29 01:39:09', 'payment_date': '2027-01-15'}
+2026-12-29 01:39:09,960 - INFO: HTTP Request: GET https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_dividend?select=date%2Cdividend&symbol=eq.BMRI.JK&order=date.desc "HTTP/2 200 OK"
+2026-12-29 01:39:09,961 - INFO: [AMOUNT] BMRI.JK 2027-01-04 raw=129.0 previous=66.0 ratio=1.955e+00 -> IDR
+2026-12-29 01:39:09,961 - INFO: [FETCHING] {'symbol': 'BMRI.JK', 'date': '2027-01-04', 'dividend_original': 129.0, 'dividend': 129.0, 'recording_date': '2027-01-06', 'cum_date': '2026-12-30', 'updated_on': '2026-12-29 01:39:09', 'payment_date': '2027-01-15'}
+2026-12-29 01:39:10,758 - INFO: HTTP Request: GET https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_dividend?select=date%2Cdividend&symbol=eq.IMPC.JK&order=date.desc "HTTP/2 200 OK"
+2026-12-29 01:39:10,759 - INFO: [AMOUNT] IMPC.JK 2027-01-04 raw=4.4 previous=5.0 ratio=8.800e-01 -> IDR
+2026-12-29 01:39:10,759 - INFO: [FETCHING] {'symbol': 'IMPC.JK', 'date': '2027-01-04', 'dividend_original': 4.4, 'dividend': 4.4, 'recording_date': '2027-01-06', 'cum_date': '2026-12-30', 'updated_on': '2026-12-29 01:39:10', 'payment_date': '2027-01-15'}
+2026-12-29 01:39:11,047 - INFO: HTTP Request: GET https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_dividend?select=date%2Cdividend&symbol=eq.AMAR.JK&order=date.desc "HTTP/2 200 OK"
+2026-12-29 01:39:11,048 - INFO: [AMOUNT] AMAR.JK 2026-12-29 raw=2.28 previous=3.9 ratio=5.846e-01 -> IDR
+2026-12-29 01:39:11,048 - INFO: [FETCHING] {'symbol': 'AMAR.JK', 'date': '2026-12-29', 'dividend_original': 2.28, 'dividend': 2.28, 'recording_date': '2026-12-30', 'cum_date': '2026-12-28', 'updated_on': '2026-12-29 01:39:11', 'payment_date': '2027-01-15'}
+2026-12-29 01:39:11,321 - INFO: HTTP Request: GET https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_dividend?select=date%2Cdividend&symbol=eq.GDST.JK&order=date.desc "HTTP/2 200 OK"
+2026-12-29 01:39:11,321 - INFO: [AMOUNT] GDST.JK 2026-12-29 raw=5.2 previous=2.5 ratio=2.080e+00 -> IDR
+2026-12-29 01:39:11,322 - INFO: [FETCHING] {'symbol': 'GDST.JK', 'date': '2026-12-29', 'dividend_original': 5.2, 'dividend': 5.2, 'recording_date': '2026-12-30', 'cum_date': '2026-12-28', 'updated_on': '2026-12-29 01:39:11', 'payment_date': '2027-01-15'}
+2026-12-29 01:39:11,590 - INFO: HTTP Request: GET https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_dividend?select=date%2Cdividend&symbol=eq.LPIN.JK&order=date.desc "HTTP/2 200 OK"
+2026-12-29 01:39:11,590 - INFO: [AMOUNT] LPIN.JK 2026-12-29 raw=68.0 previous=45.0 ratio=1.511e+00 -> IDR
+2026-12-29 01:39:11,591 - INFO: [FETCHING] {'symbol': 'LPIN.JK', 'date': '2026-12-29', 'dividend_original': 68.0, 'dividend': 68.0, 'recording_date': '2026-12-30', 'cum_date': '2026-12-28', 'updated_on': '2026-12-29 01:39:11', 'payment_date': '2027-01-13'}
+2026-12-29 01:39:11,591 - INFO: Stop condition met: Found Ex-Date 2026-12-23 which is older than start date 2026-12-29.
+2026-12-29 01:39:12,873 - INFO: HTTP Request: POST https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_upcoming_dividend?on_conflict=symbol%2Cpayment_date&columns=%22cum_date%22%2C%22updated_on%22%2C%22symbol%22%2C%22payment_date%22%2C%22dividend_amount%22%2C%22ex_date%22%2C%22recording_date%22 "HTTP/2 201 Created"
+2026-12-29 01:39:12,873 - INFO: Successfully upserted 8 data to database
+2026-12-29 01:39:13,637 - INFO: HTTP Request: DELETE https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_upcoming_dividend?payment_date=lt.2026-12-15 "HTTP/2 200 OK"
+2026-12-29 01:39:13,638 - INFO: update 2026-12-29 upcoming dividend data
