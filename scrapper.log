@@ -17526,3 +17526,16 @@
 2027-01-01 23:16:15 [INFO] - [YIELD] updated 400/452
 2027-01-01 23:16:29 [INFO] - [YIELD] targets=657 {'prior-year': 452, 'split': 201, 'null': 4} written=452 no_price=4
 2027-01-01 23:16:29 [INFO] - update 2027-01-01 dividend data
+2027-01-01 23:25:32,263 - INFO: Program started
+2027-01-01 23:25:33,180 - INFO: HTTP Request: GET https://rfiycxgjbnkefczvbosm.supabase.co/rest/v1/idx_company_profile?select=symbol "HTTP/2 200 OK"
+2027-01-01 23:25:33,183 - INFO: Scrape for start date: 2027-01-02 and end date: 2027-01-16
+2027-01-01 23:25:33,183 - INFO: Fetching page 1...
+2027-01-01 23:25:34,373 - ERROR: 	[FAILED] Failed after 1 attempt(s). Retrying after 5 seconds... | Source served anti-bot JS challenge page (status=200 len=12263 preview='<!DOCTYPE html>\\n<html lang="en">\\n<head>\\n  <meta charset="utf8">\\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\\n  <script nonce="Fn91WSW')
+2027-01-01 23:25:39,373 - INFO: Fetching page 1...
+2027-01-01 23:25:40,675 - ERROR: 	[FAILED] Failed after 2 attempt(s). Retrying after 10 seconds... | Source served anti-bot JS challenge page (status=200 len=12233 preview='<!DOCTYPE html>\\n<html lang="en">\\n<head>\\n  <meta charset="utf8">\\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\\n  <script nonce="CPXx4dw')
+2027-01-01 23:25:50,676 - INFO: Fetching page 1...
+2027-01-01 23:25:51,835 - ERROR: 	[FAILED] Failed after 3 attempt(s). Retrying after 15 seconds... | Source served anti-bot JS challenge page (status=200 len=12162 preview='<!DOCTYPE html>\\n<html lang="en">\\n<head>\\n  <meta charset="utf8">\\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\\n  <script nonce="i9uFnBZ')
+2027-01-01 23:26:06,835 - INFO: Fetching page 1...
+2027-01-01 23:26:08,019 - ERROR: 	[FAILED] Failed after 4 attempt(s). Retrying after 20 seconds... | Source served anti-bot JS challenge page (status=200 len=12180 preview='<!DOCTYPE html>\\n<html lang="en">\\n<head>\\n  <meta charset="utf8">\\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\\n  <script nonce="Q6iTGJS')
+2027-01-01 23:26:28,019 - INFO: Fetching page 1...
+2027-01-01 23:26:29,314 - ERROR: 	[ATTEMPTS FAILED] Failed after 5 attempts. | Source served anti-bot JS challenge page (status=200 len=12146 preview='<!DOCTYPE html>\\n<html lang="en">\\n<head>\\n  <meta charset="utf8">\\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\\n  <script nonce="2ieCiFE')
